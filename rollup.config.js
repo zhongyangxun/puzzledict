@@ -81,6 +81,10 @@ export default [
             dest: 'dist',
           },
           {
+            src: '_locales',
+            dest: 'dist',
+          },
+          {
             src: 'popup.html',
             dest: 'dist',
             transform: (contents) => {
