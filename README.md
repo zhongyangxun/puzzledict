@@ -1,124 +1,125 @@
-**中文** | [English](./README.en.md)
+**English** | [中文](./README.zh-CN.md)
 
 # puzzledict
 
-支持词根拆解的 Chrome 划词翻译插件。
+A Chrome extension for translating selected text, with word-root analysis.
 
-## 为什么做？
+## Why I built it?
 
-我常用划词翻译插件阅读英文文档，但常见插件都没有词根拆解，于是我做了 puzzledict。
+I usually use selected-text-translate extensions to read English documents, but there is no word-root analysis in common extensions, so I developed this extension.
 
-### 词根是什么？
+### What is word-root?
 
-一个单词一般可拆为词根与词缀。例如 transport 可拆解为前缀 trans（跨越） 与 port（搬运）。前缀与词根组成了单词，它们的意义组合也组成了单词的意义——“运输”。
+A word can generally be broken down into a root and affixes. For example, transport can be decomposed into the prefix "trans"(across) and the root "port"(to carry). The combination of the prefix and the root forms the word, and the combination of their respective meanings yields the meaning of the word itself - "to take goods or people from one place to another".
 
-记住一个词根，加上词缀的辅助，就可以理解同根的一系列词汇。例如 import 和 export 是 transport 的同根词，它们可分别这样拆：
+Remembering one root, together with its affixes, lets you understand a family of words. For example, import and export share a root with transport:
 
-- import = `im`（进入）+ `port`（搬运）-> 进口；导入
-- export = `ex`（向外）+ `port`（搬运）-> 出口；导出
+- import = `im`(into, in) + `port`(to carry) ->
+  'bring (goods or services) into a country from abroad for sale.'
+- export = `ex`(out, away) + `port`(to carry) -> 'send (goods or services) to another country for sale.'
 
-所以学习词根能够加深我们对单词的理解，提升英语学习效率。
+So learning word-roots can deepen our understanding of English words, and improve English learning efficiency.
 
-## 功能特点
+## Features
 
-### 查词与翻译
+### Dictionary and translate
 
-- 本地内置了 10000 高频词，高频词查询无需等待
-- 词根库覆盖半数以上高频词，并在持续扩充中
-- 查词结果展示释义、音标，支持发音
-- 翻译结果支持发音、复制
-- 查词结果与翻译结果皆提供本地缓存，重复查询快速反应
+- 10,000 high-frequency words are built in locally, allowing for instant lookups
+- The root database covers more than half of all high-frequency words and is continuously expanding
+- Word lookup results display definitions and phonetic symbols, with support for pronunciation
+- Translation results support pronunciation and copying
+- Both word lookups and translations are cached locally, ensuring rapid response for repeated queries
 
-### 其它特性
+### Other features
 
-- 完全免费
-- 无需登录或注册
-- 界面随浏览器或站点切换浅色或深色模式
+- Totally free
+- No login or registration required
+- Switches to light or dark mode based on host sites or system preferences
 
-## 使用方法
+## How to use?
 
-1.  在网页上选中英文单词或句子
-2.  点击选区旁出现的 puzzledict 图标
-3.  在弹出面板中查看查词或翻译结果
+1. Select English words or sentences in web pages
+2. Click the puzzledict icon that appears beside selection
+3. View the result of word lookup or translation in the popped up panel
 
-### 使用示例截图
+### Screenshots
 
-词根拆解
+Root breakdown
 
-<img src="./docs/images/readme/word-root.png" alt="词根拆解" width="640">
+<img src="./docs/images/readme/word-root.png" alt="root breakdown" width="640">
 
-查词
+Lookup word
 
-<img src="./docs/images/readme/how-to-use.gif" alt="查词" width="640">
+<img src="./docs/images/readme/how-to-use.gif" alt="lookup word" width="640">
 
-翻译示例
+Translation
 
-<img src="./docs/images/readme/how-to-translate.gif" alt="翻译示例" width="640">
+<img src="./docs/images/readme/how-to-translate.gif" alt="translation" width="640">
 
-夜间模式 - 查词
+Dark mode - lookup word
 
-<img src="./docs/images/readme/query-word-interesting-dark.png" alt="夜间模式 - 查词" width="640">
+<img src="./docs/images/readme/query-word-interesting-dark.png" alt="dark mode - lookup word" width="640">
 
-夜间模式 - 翻译
+Dark mode - translation
 
-<img src="./docs/images/readme/translate-sentence-dark.png" alt="夜间模式 - 翻译" width="640">
+<img src="./docs/images/readme/translate-sentence-dark.png" alt="Dark mode - translation" width="640">
 
-### 安装
+### Installation
 
-- [Chrome 商店](https://chromewebstore.google.com/detail/puzzledict/fjnbhpmpglmpaaehjpjajflmhnifjjoi?utm_source=github&utm_medium=referral)
-- [发布页](https://github.com/zhongyangxun/puzzledict/releases)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/puzzledict/fjnbhpmpglmpaaehjpjajflmhnifjjoi?utm_source=github&utm_medium=referral)
+- [Release Page](https://github.com/zhongyangxun/puzzledict/releases)
 
-## 技术栈
+## Tech stack
 
-- JavaScript + HTML + CSS，无前端框架
-- Rollup：模块构建与打包
-- Chrome Extension APIs：service worker 及本地存储等
-- ESLint + Prettier：代码规范检查和格式化
-- lint-staged + husky + commitlint：提交相关检查
+- JavaScript + HTML + CSS, no front-end framework
+- Rollup: module construction and packaging
+- Chrome Extension APIs: service worker, local storage, etc.
+- ESLint + Prettier: code linting and formatting
+- lint-staged + husky + commitlint: commit-related checks
 
-## 架构
+## Architecture
 
-**选中文本**
+**Selecting text**
 
-1. 判断是否以拉丁字母为主。
-2. 若是，弹出图标，并发送节流的预热请求。
-3. 用户点击图标后，按单词数进入查词或翻译。
+1. Check whether the text is mostly Latin letters.
+2. If so, show an icon and send a throttled warmup request.
+3. After the user clicks the icon, use the word count to choose a lookup or a translation.
 
-**查词**
+**Lookup**
 
-1. 依次尝试本地高频词库、接口缓存、查词接口、翻译接口，命中即停。
-2. 查词接口或翻译接口命中时，写入对应缓存。
-3. 再匹配本地词根库。
-4. 展示释义、音标、发音按钮，以及词根拆解（若有）。
+1. Try the local high-frequency word list, the API cache, the dictionary API, and the translation API, in that order, and stop at the first hit.
+2. When the dictionary API or the translation API hits, write the result to that API's cache.
+3. Then match the local word-root data.
+4. Show the definition, phonetic transcription, a pronunciation button, and the word-root breakdown when one exists.
 
-**翻译**
+**Translation**
 
-1. 依次尝试本地接口缓存、翻译接口，命中即停。
-2. 翻译接口命中时，写入翻译缓存。
-3. 展示译文、发音按钮和复制按钮。
+1. Try the local API cache and then the translation API, and stop at the first hit.
+2. When the translation API hits, write the result to the translation API cache.
+3. Show the translation, a pronunciation button, and a copy button.
 
-### 服务端仓库
+### Server repository
 
-后端 monorepo：[web-services](https://github.com/zhongyangxun/web-services)
+Backend monorepo: [web-services](https://github.com/zhongyangxun/web-services)
 
-- 词典接口子仓：[dict-api](https://github.com/zhongyangxun/web-services/tree/main/packages/dict-api)
-- 翻译接口子仓：[translate-gateway](https://github.com/zhongyangxun/web-services/tree/main/packages/translate-gateway)
+- dictionary API package: [dict-api](https://github.com/zhongyangxun/web-services/tree/main/packages/dict-api)
+- translation package: [translate-gateway](https://github.com/zhongyangxun/web-services/tree/main/packages/translate-gateway)
 
-## 署名
+## Attribution
 
-- [ECDICT](https://github.com/skywind3000/ECDICT) — 本地词典数据与 dict-api 词库（MIT）
-- [Wikipedia: Greek and Latin roots](https://en.wikipedia.org/wiki/List_of_Greek_and_Latin_roots_in_English) — 词根参考数据
-- `word_roots.json` 中的词根标注 — 本项目原创
+- [ECDICT](https://github.com/skywind3000/ECDICT) — local dictionary data and dict-api word database (MIT)
+- [Wikipedia: Greek and Latin roots](https://en.wikipedia.org/wiki/List_of_Greek_and_Latin_roots_in_English) — root reference data
+- Word root annotations in `word_roots.json` — original to this project
 
-许可证正文见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
+See [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for license texts.
 
-## 许可证
+## License
 
-源代码采用 [MIT License](./LICENSE)。
+Source code is licensed under the [MIT License](./LICENSE).
 
-随附的词典与词根数据保留其原有许可证；
-见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
+Bundled dictionary and word-root data keep their original licenses;
+see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 
 ## Pull Requests
 
-本项目为个人项目，暂不接受外部 Pull Request。
+External pull requests are not accepted at this time.
