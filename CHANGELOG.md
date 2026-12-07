@@ -9,6 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Move items here into a new version section when cutting a release. -->
 
+## [1.1.0] - 2026-12-07
+
+### Added
+
+- Display the irregular past tense and past participle forms of verbs in the query panel
+
+### Changed
+
+- Add an English listing name and description for the Chrome Web Store, with Chinese kept as the default locale
+- Use English as the default README and keep the Chinese copy in `README.zh-CN.md`
+- Link the privacy policy contact section to the feedback form
+
 ## [1.0.9] - 2026-11-13
 
 ### Fixed
@@ -100,7 +112,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Show word roots and affixes
 - Pronunciation
 
-[Unreleased]: https://github.com/zhongyangxun/puzzledict/compare/v1.0.9...HEAD
+[Unreleased]: https://github.com/zhongyangxun/puzzledict/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/zhongyangxun/puzzledict/compare/v1.0.9...v1.1.0
 [1.0.9]: https://github.com/zhongyangxun/puzzledict/compare/v1.0.8...v1.0.9
 [1.0.8]: https://github.com/zhongyangxun/puzzledict/compare/v1.0.7...v1.0.8
 [1.0.7]: https://github.com/zhongyangxun/puzzledict/compare/v1.0.6...v1.0.7
