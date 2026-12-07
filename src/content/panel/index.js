@@ -6,6 +6,11 @@ import {
 import { createShadowHost } from '../../lib/shadow-host.js';
 import { detectDarkMode, initThemeObserver } from '../../lib/theme.js';
 import {
+  formatIrregularVerbForms,
+  verbFormsForLookup,
+  withVerbFormRow,
+} from '../../lib/verb-forms.js';
+import {
   clearSelection,
   calculateShowPosition,
   getSelectionEndPointRect,
@@ -67,6 +72,13 @@ function pickEnglishVoice(voices) {
 
 function isValidPOS(pos) {
   return VALID_POS_TAGS.has(pos);
+}
+
+function escapeFormLabel(label) {
+  return label
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
 }
 
 export default class Panel {
@@ -353,16 +365,27 @@ export default class Panel {
     });
   }
 
-  generateDefSectionHTML(translations) {
-    return translations
-      .map(
-        ({ pos, text }) => `
+  generateDefSectionHTML(rows) {
+    return rows
+      .map((row, index) => {
+        if (row.type === 'forms') {
+          const spacer = rows[index - 1].pos;
+          return `
+      <div class="forms-row">
+        <div class="pos-label">${spacer}</div>
+        <div class="forms-text">${escapeFormLabel(row.text)}</div>
+      </div>
+    `;
+        }
+
+        const { pos, text } = row;
+        return `
       <div class="def-row">
         ${pos && `<div class="pos-label">${pos}</div>`}
         <div class="def-text">${text}</div>
       </div>
-    `,
-      )
+    `;
+      })
       .join('');
   }
 
@@ -432,13 +455,19 @@ export default class Panel {
     if (definition) {
       const { phonetic, translation } = definition;
       const translations = this.processTranslation(translation);
+      const forms = verbFormsForLookup({
+        word,
+        exchange: definition.exchange,
+        variantLemma: variantInfo?.exchangeWord,
+      });
+      const formsLabel = formatIrregularVerbForms(forms);
+      const rows = withVerbFormRow(translations, formsLabel);
       const phoneticText = this.getPhoneticText(phonetic);
 
-      this.#definitionSectionEl.innerHTML =
-        this.generateDefSectionHTML(translations);
+      this.#definitionSectionEl.innerHTML = this.generateDefSectionHTML(rows);
       this.#phoneticEl.textContent = phoneticText;
 
-      if (variantInfo) {
+      if (variantInfo && !forms) {
         const { exchangeWord, typeNames } = variantInfo;
         this.#variantInfoEl.textContent = `${exchangeWord} 的${typeNames.join('/')}`;
       } else {
