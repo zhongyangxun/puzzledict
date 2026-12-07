@@ -4,7 +4,7 @@
   "short_name": "puzzledict",
   "description": "__MSG_extDescription__",
   "default_locale": "zh_CN",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "icons": {
     "16": "icons/icon-16.png",
     "48": "icons/icon-48.png",
