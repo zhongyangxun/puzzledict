@@ -353,7 +353,8 @@ async function handleQueryDictionary(text) {
     return {
       isSuccess: true,
       data: {
-        lookupKey,
+        // API data includes `definition.word`; local dict entries do not, so fall back to `lookupKey`.
+        displayWord: definition.word || lookupKey,
         definition,
         root,
         variantInfo,
