@@ -116,7 +116,7 @@ const handlePanelQuery = async (trimed, mode, sessionId) => {
     }
 
     const {
-      lookupKey = trimed,
+      displayWord = trimed,
       definition,
       root,
       variantInfo,
@@ -124,7 +124,7 @@ const handlePanelQuery = async (trimed, mode, sessionId) => {
     } = data || {};
 
     panel.stopLoading().setDictContent({
-      word: lookupKey,
+      word: displayWord,
       definition,
       root,
       variantInfo,
