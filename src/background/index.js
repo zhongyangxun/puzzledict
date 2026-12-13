@@ -1,6 +1,6 @@
 import { initLogger } from './remote-log-client.js';
 import { FORCE_API } from '../lib/build-env.js';
-import { EXCHANGES } from '../lib/exchanges.js';
+import { EXCHANGES, filterVariantInfo } from '../lib/exchanges.js';
 import {
   PRECONNECT,
   QUERY_DICT,
@@ -141,7 +141,7 @@ async function loadReverseIndexImpl() {
   return reverseIndex;
 }
 
-function cleanVariantInfo(translation) {
+function cleanTranslation(translation) {
   const variants = [
     ...new Set([...Object.values(EXCHANGES).map((x) => x.name), '复数']),
   ];
@@ -181,7 +181,7 @@ function cleanDefinition(definition) {
   if (!definition) return null;
 
   const { translation } = definition;
-  let newTranslation = cleanVariantInfo(translation);
+  let newTranslation = cleanTranslation(translation);
   if (newTranslation && newTranslation !== translation) {
     return {
       ...definition,
@@ -228,7 +228,7 @@ async function handleQueryDictionary(text) {
   if (definition) {
     // 清洗`translation` 中可能包含的变体信息（变体信息应只由 `variantInfo` 提供）
     const { translation } = definition;
-    let newTranslation = cleanVariantInfo(translation);
+    let newTranslation = cleanTranslation(translation);
     // 如果清洗后，`translation` 为空，则尝试使用原型词的 `translation`
     if (!newTranslation && variantInfo) {
       const exchangeWordDefinition = dict[exchangeWord];
@@ -245,9 +245,21 @@ async function handleQueryDictionary(text) {
     }
   }
 
-  // 本地词库未命中，尝试通过变体信息查原型词
+  // 本地词库未命中，尝试使用原型词的本地释义
   if (!definition && variantInfo) {
     definition = dict[exchangeWord];
+
+    if (definition) {
+      // 如果这里能查询到定义，意味着面板需要展示该词为其原型词某种词性的变体
+      // 需要检查词典原型词释义中是否有该词性
+      // 例如 bicycled 为 bicyle 的过去式，但本地词典 bicycle 的释义中没有动词词性，则不能用该释义
+      variantInfo = filterVariantInfo(definition, variantInfo);
+
+      // 如原型释义中没有该词性，则不能使用该释义
+      if (!variantInfo) {
+        definition = null;
+      }
+    }
   }
 
   // 查询词典 API 缓存
