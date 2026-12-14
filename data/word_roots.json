@@ -3,7 +3,7 @@
     "description": "高频词词根词缀标注",
     "version": "3.1.0",
     "totalWords": 10000,
-    "annotatedWords": 5954,
+    "annotatedWords": 6054,
     "checkedNoRoots": [
       "the",
       "be",
@@ -154,7 +154,6 @@
       "call",
       "hand",
       "much",
-      "something",
       "small",
       "why",
       "each",
@@ -212,7 +211,6 @@
       "believe",
       "already",
       "allow",
-      "nothing",
       "meet",
       "big",
       "yet",
@@ -231,7 +229,6 @@
       "almost",
       "friend",
       "road",
-      "himself",
       "far",
       "together",
       "talk",
@@ -244,7 +241,6 @@
       "since",
       "mother",
       "full",
-      "anything",
       "towards",
       "low",
       "let",
@@ -272,8 +268,6 @@
       "mind",
       "win",
       "understand",
-      "themselves",
-      "itself",
       "around",
       "open",
       "reach",
@@ -286,7 +280,6 @@
       "build",
       "including",
       "among",
-      "building",
       "likely",
       "staff",
       "black",
@@ -300,7 +293,6 @@
       "morning",
       "whole",
       "ground",
-      "meeting",
       "walk",
       "foot",
       "rather",
@@ -346,8 +338,6 @@
       "wife",
       "sir",
       "indeed",
-      "someone",
-      "everything",
       "cut",
       "story",
       "pound",
@@ -363,7 +353,6 @@
       "wall",
       "join",
       "eight",
-      "herself",
       "bit",
       "wish",
       "scheme",
@@ -403,7 +392,6 @@
       "p",
       "page",
       "fine",
-      "anyone",
       "pick",
       "music",
       "hair",
@@ -447,9 +435,7 @@
       "following",
       "cup",
       "nice",
-      "everyone",
       "please",
-      "whatever",
       "Scotland",
       "thank",
       "cell",
@@ -467,12 +453,10 @@
       "floor",
       "ST",
       "red",
-      "feeling",
       "note",
       "hall",
       "skill",
       "horse",
-      "myself",
       "user",
       "answer",
       "nor",
@@ -487,7 +471,6 @@
       "brother",
       "France",
       "season",
-      "anyway",
       "bill",
       "glass",
       "duty",
@@ -498,10 +481,7 @@
       "park",
       "title",
       "treat",
-      "outside",
       "summer",
-      "throughout",
-      "chairman",
       "throw",
       "baby",
       "sorry",
@@ -531,7 +511,6 @@
       "de",
       "Germany",
       "goal",
-      "yourself",
       "HON",
       "October",
       "affair",
@@ -565,7 +544,6 @@
       "richard",
       "star",
       "thirty",
-      "western",
       "york",
       "mouth",
       "ah",
@@ -587,7 +565,6 @@
       "hot",
       "weight",
       "budget",
-      "software",
       "bear",
       "fear",
       "hang",
@@ -602,7 +579,6 @@
       "target",
       "match",
       "charles",
-      "network",
       "lack",
       "fly",
       "race",
@@ -671,14 +647,12 @@
       "alone",
       "sight",
       "winter",
-      "inside",
       "boat",
       "wine",
       "ring",
       "henry",
       "dad",
       "clothes",
-      "somebody",
       "hole",
       "mary",
       "nevertheless",
@@ -687,11 +661,9 @@
       "eg",
       "warm",
       "ship",
-      "somewhere",
       "middle",
       "threat",
       "fresh",
-      "background",
       "yard",
       "touch",
       "stuff",
@@ -743,14 +715,12 @@
       "bright",
       "average",
       "thanks",
-      "nobody",
       "egg",
       "onto",
       "worry",
       "stick",
       "ought",
       "Paris",
-      "everybody",
       "x",
       "bottom",
       "working",
@@ -767,7 +737,6 @@
       "store",
       "bottle",
       "wave",
-      "teaching",
       "birth",
       "shout",
       "Irish",
@@ -779,12 +748,10 @@
       "lunch",
       "fee",
       "Friday",
-      "writing",
       "lovely",
       "fourth",
       "leading",
       "beside",
-      "elsewhere",
       "block",
       "brain",
       "household",
@@ -808,9 +775,7 @@
       "Darlington",
       "wild",
       "heat",
-      "reading",
       "daily",
-      "southern",
       "gun",
       "gate",
       "tom",
@@ -823,13 +788,11 @@
       "spot",
       "narrow",
       "earn",
-      "opening",
       "empty",
       "fifteen",
       "tool",
       "troop",
       "upper",
-      "learning",
       "North",
       "tooth",
       "hell",
@@ -871,7 +834,6 @@
       "Australia",
       "Manchester",
       "hate",
-      "anybody",
       "tony",
       "iii",
       "stephen",
@@ -905,11 +867,9 @@
       "brian",
       "chris",
       "Christ",
-      "ourselves",
       "amongst",
       "grass",
       "via",
-      "somehow",
       "odd",
       "least",
       "gap",
@@ -929,7 +889,6 @@
       "UN",
       "DEC",
       "ref",
-      "thinking",
       "taste",
       "alive",
       "angry",
@@ -956,7 +915,6 @@
       "glasgow",
       "spokesman",
       "UNIX",
-      "anywhere",
       "inch",
       "depth",
       "tough",
@@ -967,12 +925,9 @@
       "yellow",
       "wheel",
       "boot",
-      "framework",
       "wake",
       "rose",
       "glad",
-      "unlike",
-      "setting",
       "net",
       "glance",
       "Italian",
@@ -1061,14 +1016,12 @@
       "spending",
       "bend",
       "apple",
-      "landlord",
       "throat",
       "breach",
       "lad",
       "cheek",
       "Sarah",
       "eh",
-      "overcome",
       "behave",
       "rank",
       "stream",
@@ -1078,7 +1031,6 @@
       "Spanish",
       "cool",
       "swing",
-      "hearing",
       "Rome",
       "mail",
       "anger",
@@ -1109,10 +1061,8 @@
       "Washington",
       "aunt",
       "gloucester",
-      "whenever",
       "split",
       "altogether",
-      "everywhere",
       "proud",
       "seed",
       "mad",
@@ -1125,7 +1075,6 @@
       "Israel",
       "earnings",
       "R",
-      "widespread",
       "whisper",
       "Iraq",
       "sept",
@@ -1167,7 +1116,6 @@
       "lend",
       "proof",
       "plain",
-      "shopping",
       "label",
       "stake",
       "tunnel",
@@ -1232,7 +1180,6 @@
       "howard",
       "dave",
       "Berlin",
-      "thereby",
       "D",
       "lucy",
       "Maggie",
@@ -1264,7 +1211,6 @@
       "leather",
       "button",
       "Gordon",
-      "midland",
       "zealand",
       "album",
       "B",
@@ -1452,7 +1398,6 @@
       "float",
       "widow",
       "flag",
-      "heating",
       "fade",
       "naked",
       "hint",
@@ -1566,7 +1511,6 @@
       "skilled",
       "equip",
       "flying",
-      "heading",
       "breeding",
       "timing",
       "shower",
@@ -1646,10 +1590,8 @@
       "limb",
       "cling",
       "toe",
-      "swimming",
       "hunting",
       "holding",
-      "lighting",
       "starting",
       "walking",
       "striking",
@@ -1813,7 +1755,6 @@
       "basin",
       "plea",
       "dawn",
-      "parking",
       "tile",
       "mining",
       "embassy",
@@ -1895,7 +1836,6 @@
       "Netherlands",
       "bias",
       "racial",
-      "booking",
       "dwelling",
       "planned",
       "sack",
@@ -2022,7 +1962,6 @@
       "smoking",
       "selling",
       "cleaning",
-      "gathering",
       "bargain",
       "fond",
       "spur",
@@ -2107,7 +2046,6 @@
       "bargaining",
       "grouping",
       "rising",
-      "ending",
       "coming",
       "frozen",
       "harvest",
@@ -2298,7 +2236,6 @@
       "socket",
       "disco",
       "stain",
-      "spelling",
       "ram",
       "telecom",
       "kettle",
@@ -2335,10 +2272,8 @@
       "spray",
       "chop",
       "sailing",
-      "drainage",
       "litre",
       "catering",
-      "listing",
       "soar",
       "slap",
       "trench",
@@ -2411,7 +2346,6 @@
       "trim",
       "plug",
       "scrape",
-      "knitting",
       "bacon",
       "jeremy",
       "Danish",
@@ -2434,7 +2368,6 @@
       "sleeping",
       "freezing",
       "floating",
-      "wording",
       "ageing",
       "robbery",
       "travelling",
@@ -2620,7 +2553,6 @@
       "gauge",
       "grove",
       "meadow",
-      "greeting",
       "wounded",
       "stocking",
       "raised",
@@ -3012,7 +2944,6 @@
       "guiding",
       "taking",
       "stark",
-      "saying",
       "ripe",
       "con",
       "nearer",
@@ -3028,7 +2959,6 @@
       "stifle",
       "pluck",
       "buck",
-      "harassment",
       "Mars",
       "talking",
       "blur",
@@ -3048,7 +2978,6 @@
       "Midlands",
       "drunken",
       "storey",
-      "filling",
       "dub",
       "pinch",
       "boiling",
@@ -3093,7 +3022,6 @@
       "racist",
       "attic",
       "hyde",
-      "coating",
       "gum",
       "cot",
       "woods",
@@ -3270,7 +3198,6 @@
       "Alton",
       "kgb",
       "Ashdown",
-      "goodnight",
       "Banbury",
       "benny",
       "Beth",
@@ -3358,7 +3285,6 @@
       "greedy",
       "gifted",
       "sturdy",
-      "starvation",
       "understandably",
       "clamp",
       "bachelor",
@@ -3461,7 +3387,6 @@
       "groom",
       "perry",
       "flute",
-      "slavery",
       "shuttle",
       "fry",
       "hooligan",
@@ -3475,7 +3400,6 @@
       "bun",
       "barge",
       "mcdonald",
-      "thereof",
       "leon",
       "playing",
       "edwardian",
@@ -3504,7 +3428,6 @@
       "Normandy",
       "GILLIAN",
       "Beethoven",
-      "cookery",
       "hugo",
       "bert",
       "massage",
@@ -3532,7 +3455,6 @@
       "philips",
       "juan",
       "skiing",
-      "sportsman",
       "slipper",
       "faded",
       "stevenson",
@@ -3550,7 +3472,6 @@
       "snooker",
       "AA",
       "mann",
-      "anyhow",
       "Parsons",
       "lass",
       "HQ",
@@ -3628,7 +3549,6 @@
       "Burma",
       "joanne",
       "tee",
-      "budgetary",
       "Byrne",
       "sony",
       "cathy",
@@ -3669,7 +3589,6 @@
       "chopped",
       "mortimer",
       "Algeria",
-      "grandma",
       "Hilda",
       "fiver",
       "Madeleine",
@@ -3729,7 +3648,6 @@
       "Fergus",
       "gina",
       "Alexei",
-      "online",
       "doo",
       "jess",
       "wwf",
@@ -3765,7 +3683,6 @@
       "eqn",
       "nome",
       "Ronni",
-      "offline",
       "USL",
       "Burun",
       "Molla",
@@ -3775,7 +3692,6 @@
       "lag",
       "utmost",
       "footing",
-      "unravel",
       "sealed",
       "calibre",
       "wasted",
@@ -3792,12 +3708,9 @@
       "chore",
       "linked",
       "firing",
-      "bedding",
       "gloss",
-      "unwise",
       "quicker",
       "bestow",
-      "unfit",
       "shifting",
       "mourn",
       "stubborn",
@@ -3825,7 +3738,6 @@
       "buoyant",
       "amazingly",
       "unto",
-      "unease",
       "touching",
       "covering",
       "barren",
@@ -3838,7 +3750,6 @@
       "brew",
       "beaten",
       "afield",
-      "unleash",
       "parting",
       "nip",
       "maze",
@@ -3850,7 +3761,6 @@
       "guided",
       "buying",
       "lest",
-      "unsafe",
       "ghastly",
       "ware",
       "timely",
@@ -3860,7 +3770,6 @@
       "lighter",
       "jumble",
       "cradle",
-      "untidy",
       "flawed",
       "stately",
       "puff",
@@ -3868,7 +3777,6 @@
       "vogue",
       "thrilled",
       "Irishman",
-      "awesome",
       "stout",
       "en",
       "blessed",
@@ -3878,7 +3786,6 @@
       "fencing",
       "casting",
       "broom",
-      "tradesman",
       "Scandinavian",
       "ordering",
       "plum",
@@ -3908,8 +3815,6 @@
       "limp",
       "dummy",
       "crow",
-      "wreckage",
-      "bereavement",
       "hub",
       "tow",
       "topple",
@@ -3917,18 +3822,14 @@
       "rugged",
       "thrilling",
       "skim",
-      "clergyman",
       "ass",
-      "sewing",
       "scheduled",
       "railing",
       "herring",
       "Wight",
       "soda",
-      "hostess",
       "Waterloo",
       "ordnance",
-      "allotment",
       "dizzy",
       "spawn",
       "staggering",
@@ -3952,7 +3853,6 @@
       "heavenly",
       "hawk",
       "mafia",
-      "therein",
       "tarmac",
       "patterned",
       "fleeting",
@@ -88399,6 +88299,1310 @@
         }
       ],
       "composition": "tank（储液罐） + -er → 装有大容量储罐、运输液体的船或车辆 → 油轮、罐车"
+    },
+    "something": {
+      "roots": [
+        {
+          "root": "some",
+          "meaning": "某个"
+        },
+        {
+          "root": "thing",
+          "meaning": "事物"
+        }
+      ],
+      "composition": "some（某个） + thing（事物） → 某件事、某样东西，指未具体说明的事物"
+    },
+    "anything": {
+      "roots": [
+        {
+          "root": "any",
+          "meaning": "任何"
+        },
+        {
+          "root": "thing",
+          "meaning": "事物"
+        }
+      ],
+      "composition": "any（任何） + thing（事物） → 任何事物，疑问句中也可表示“什么东西”"
+    },
+    "nothing": {
+      "roots": [
+        {
+          "root": "no",
+          "meaning": "没有"
+        },
+        {
+          "root": "thing",
+          "meaning": "事物"
+        }
+      ],
+      "composition": "no（没有） + thing（事物） → 没有任何东西、什么也没有"
+    },
+    "everything": {
+      "roots": [
+        {
+          "root": "every",
+          "meaning": "每一个"
+        },
+        {
+          "root": "thing",
+          "meaning": "事物"
+        }
+      ],
+      "composition": "every（每一个） + thing（事物） → 所有事物 → 一切"
+    },
+    "somebody": {
+      "roots": [
+        {
+          "root": "some",
+          "meaning": "某个"
+        },
+        {
+          "root": "body",
+          "meaning": "人"
+        }
+      ],
+      "composition": "some（某个） + body（人） → 某个人、有人，作名词也可指有头有脸的人物"
+    },
+    "anybody": {
+      "roots": [
+        {
+          "root": "any",
+          "meaning": "任何"
+        },
+        {
+          "root": "body",
+          "meaning": "人"
+        }
+      ],
+      "composition": "any（任何） + body（人） → 任何人，疑问句中也可表示“有人”"
+    },
+    "nobody": {
+      "roots": [
+        {
+          "root": "no",
+          "meaning": "没有"
+        },
+        {
+          "root": "body",
+          "meaning": "人"
+        }
+      ],
+      "composition": "no（没有） + body（人） → 没有人，作名词也可指无名小卒"
+    },
+    "everybody": {
+      "roots": [
+        {
+          "root": "every",
+          "meaning": "每一个"
+        },
+        {
+          "root": "body",
+          "meaning": "人"
+        }
+      ],
+      "composition": "every（每一个） + body（人） → 每个人、大家"
+    },
+    "someone": {
+      "roots": [
+        {
+          "root": "some",
+          "meaning": "某个"
+        },
+        {
+          "root": "one",
+          "meaning": "人"
+        }
+      ],
+      "composition": "some（某个） + one（人） → 某人、有人，指未指明身份的人"
+    },
+    "anyone": {
+      "roots": [
+        {
+          "root": "any",
+          "meaning": "任何"
+        },
+        {
+          "root": "one",
+          "meaning": "人"
+        }
+      ],
+      "composition": "any（任何） + one（人） → 任何人。Does anyone know? 意为“有人知道吗？”"
+    },
+    "everyone": {
+      "roots": [
+        {
+          "root": "every",
+          "meaning": "每一个"
+        },
+        {
+          "root": "one",
+          "meaning": "人"
+        }
+      ],
+      "composition": "every（每一个） + one（人） → 人人、所有人"
+    },
+    "somewhere": {
+      "roots": [
+        {
+          "root": "some",
+          "meaning": "某个"
+        },
+        {
+          "root": "where",
+          "meaning": "地方"
+        }
+      ],
+      "composition": "some（某个） + where（地方） → 在某处、到某处"
+    },
+    "anywhere": {
+      "roots": [
+        {
+          "root": "any",
+          "meaning": "任何"
+        },
+        {
+          "root": "where",
+          "meaning": "地方"
+        }
+      ],
+      "composition": "any（任何） + where（地方） → 在任何地方、到任何地方"
+    },
+    "everywhere": {
+      "roots": [
+        {
+          "root": "every",
+          "meaning": "每一个"
+        },
+        {
+          "root": "where",
+          "meaning": "地方"
+        }
+      ],
+      "composition": "every（每一个） + where（地方） → 每个地方 → 到处、处处"
+    },
+    "elsewhere": {
+      "roots": [
+        {
+          "root": "else",
+          "meaning": "另外的"
+        },
+        {
+          "root": "where",
+          "meaning": "地方"
+        }
+      ],
+      "composition": "else（另外的） + where（地方） → 在别处、到别处"
+    },
+    "somehow": {
+      "roots": [
+        {
+          "root": "some",
+          "meaning": "某种"
+        },
+        {
+          "root": "how",
+          "meaning": "方式"
+        }
+      ],
+      "composition": "some（某种） + how（方式） → 以某种方式、设法，也可表示“不知为何”"
+    },
+    "anyhow": {
+      "roots": [
+        {
+          "root": "any",
+          "meaning": "任何"
+        },
+        {
+          "root": "how",
+          "meaning": "方式"
+        }
+      ],
+      "composition": "any（任何） + how（方式） → 无论如何、总之，也可指随随便便地"
+    },
+    "anyway": {
+      "roots": [
+        {
+          "root": "any",
+          "meaning": "任何"
+        },
+        {
+          "root": "way",
+          "meaning": "方式"
+        }
+      ],
+      "composition": "any（任何） + way（方式） → 不管怎样、反正，也可用于转回话题"
+    },
+    "whenever": {
+      "roots": [
+        {
+          "root": "when",
+          "meaning": "何时"
+        },
+        {
+          "root": "-ever",
+          "meaning": "无论、每逢"
+        }
+      ],
+      "composition": "when（何时） + -ever → 无论何时、每当"
+    },
+    "whatever": {
+      "roots": [
+        {
+          "root": "what",
+          "meaning": "什么"
+        },
+        {
+          "root": "-ever",
+          "meaning": "无论"
+        }
+      ],
+      "composition": "what（什么） + -ever → 无论什么、任何…的事物"
+    },
+    "myself": {
+      "roots": [
+        {
+          "root": "my",
+          "meaning": "我的"
+        },
+        {
+          "root": "-self",
+          "meaning": "自己"
+        }
+      ],
+      "composition": "my（我的） + -self → 我自己，强调时表示“我亲自”"
+    },
+    "yourself": {
+      "roots": [
+        {
+          "root": "your",
+          "meaning": "你的"
+        },
+        {
+          "root": "-self",
+          "meaning": "自己"
+        }
+      ],
+      "composition": "your（你的） + -self → 你自己，强调时表示“你亲自”"
+    },
+    "himself": {
+      "roots": [
+        {
+          "root": "him",
+          "meaning": "他"
+        },
+        {
+          "root": "-self",
+          "meaning": "自己"
+        }
+      ],
+      "composition": "him（他） + -self → 他自己，强调时表示“他本人”"
+    },
+    "herself": {
+      "roots": [
+        {
+          "root": "her",
+          "meaning": "她"
+        },
+        {
+          "root": "-self",
+          "meaning": "自己"
+        }
+      ],
+      "composition": "her（她） + -self → 她自己，强调时表示“她本人”"
+    },
+    "itself": {
+      "roots": [
+        {
+          "root": "it",
+          "meaning": "它"
+        },
+        {
+          "root": "-self",
+          "meaning": "自己"
+        }
+      ],
+      "composition": "it（它） + -self → 它自己、事物本身"
+    },
+    "ourselves": {
+      "roots": [
+        {
+          "root": "our",
+          "meaning": "我们的"
+        },
+        {
+          "root": "-selves",
+          "meaning": "自己（复数）"
+        }
+      ],
+      "composition": "our（我们的） + -selves → 我们自己，强调时表示“我们亲自”"
+    },
+    "themselves": {
+      "roots": [
+        {
+          "root": "them",
+          "meaning": "他们、她们、它们"
+        },
+        {
+          "root": "-selves",
+          "meaning": "自己（复数）"
+        }
+      ],
+      "composition": "them（他们、她们、它们） + -selves → 他们自己、她们自己、它们自己，也可与单数 they 呼应"
+    },
+    "chairman": {
+      "roots": [
+        {
+          "root": "chair",
+          "meaning": "主席职位"
+        },
+        {
+          "root": "man",
+          "meaning": "人"
+        }
+      ],
+      "composition": "chair（主席职位） + man（人） → 担任会议或组织主席的人 → 主席、董事长"
+    },
+    "western": {
+      "roots": [
+        {
+          "root": "west",
+          "meaning": "西方"
+        },
+        {
+          "root": "-ern",
+          "meaning": "…方向的"
+        }
+      ],
+      "composition": "west（西方） + -ern → 西部的、西方的，作名词也指美国西部片或西部小说"
+    },
+    "landlord": {
+      "roots": [
+        {
+          "root": "land",
+          "meaning": "土地"
+        },
+        {
+          "root": "lord",
+          "meaning": "主人"
+        }
+      ],
+      "composition": "land（土地） + lord（主人） → 拥有并出租土地或房屋的人 → 地主、房东"
+    },
+    "background": {
+      "roots": [
+        {
+          "root": "back",
+          "meaning": "后面的"
+        },
+        {
+          "root": "ground",
+          "meaning": "地面、场景"
+        }
+      ],
+      "composition": "back（后面的） + ground（地面、场景） → 画面中靠后的部分 → 背景，也指个人经历或事件背景"
+    },
+    "framework": {
+      "roots": [
+        {
+          "root": "frame",
+          "meaning": "框架"
+        },
+        {
+          "root": "work",
+          "meaning": "构造、结构"
+        }
+      ],
+      "composition": "frame（框架） + work（构造、结构） → 支撑整体的骨架 → 构架，也指理论或制度的框架"
+    },
+    "network": {
+      "roots": [
+        {
+          "root": "net",
+          "meaning": "网"
+        },
+        {
+          "root": "work",
+          "meaning": "构造、系统"
+        }
+      ],
+      "composition": "net（网） + work（构造、系统） → 像网一样相互连接的系统 → 网络、关系网"
+    },
+    "software": {
+      "roots": [
+        {
+          "root": "soft",
+          "meaning": "软的"
+        },
+        {
+          "root": "ware",
+          "meaning": "制品"
+        }
+      ],
+      "composition": "soft（软的） + ware（制品） → 仿照 hardware（硬件）构成，指计算机上运行的程序等 → 软件"
+    },
+    "southern": {
+      "roots": [
+        {
+          "root": "south",
+          "meaning": "南方"
+        },
+        {
+          "root": "-ern",
+          "meaning": "…方向的"
+        }
+      ],
+      "composition": "south（南方） + -ern → 位于南部的、来自南方的"
+    },
+    "widespread": {
+      "roots": [
+        {
+          "root": "wide",
+          "meaning": "广泛地"
+        },
+        {
+          "root": "spread",
+          "meaning": "分布、传播"
+        }
+      ],
+      "composition": "wide（广泛地） + spread（分布、传播） → 分布范围很广的 → 广泛的、普遍的"
+    },
+    "midland": {
+      "roots": [
+        {
+          "root": "mid-",
+          "meaning": "中间的"
+        },
+        {
+          "root": "land",
+          "meaning": "陆地、地区"
+        }
+      ],
+      "composition": "mid-（中间的） + land（陆地、地区） → 一片地域的中部 → 中部地区、内陆地区"
+    },
+    "sportsman": {
+      "roots": [
+        {
+          "root": "sports",
+          "meaning": "体育运动"
+        },
+        {
+          "root": "man",
+          "meaning": "男子"
+        }
+      ],
+      "composition": "sports（体育运动） + man（男子） → 从事体育运动的男子 → 男运动员"
+    },
+    "clergyman": {
+      "roots": [
+        {
+          "root": "clergy",
+          "meaning": "神职人员（总称）"
+        },
+        {
+          "root": "man",
+          "meaning": "男子"
+        }
+      ],
+      "composition": "clergy（神职人员（总称）） + man（男子） → 男性神职人员，如牧师"
+    },
+    "tradesman": {
+      "roots": [
+        {
+          "root": "trade",
+          "meaning": "手艺、买卖"
+        },
+        {
+          "root": "-s-",
+          "meaning": "源自属格的连接成分"
+        },
+        {
+          "root": "man",
+          "meaning": "人"
+        }
+      ],
+      "composition": "trade（手艺、买卖） + -s- + man（人） → 从事某门手艺或经营生意的人 → 手艺人、商人"
+    },
+    "inside": {
+      "roots": [
+        {
+          "root": "in",
+          "meaning": "在内"
+        },
+        {
+          "root": "side",
+          "meaning": "一面、一侧"
+        }
+      ],
+      "composition": "in（在内） + side（一面、一侧） → 内侧、内部，也可表示“在…里面”"
+    },
+    "outside": {
+      "roots": [
+        {
+          "root": "out",
+          "meaning": "在外"
+        },
+        {
+          "root": "side",
+          "meaning": "一面、一侧"
+        }
+      ],
+      "composition": "out（在外） + side（一面、一侧） → 外侧、外部，也可表示“在…外面”"
+    },
+    "throughout": {
+      "roots": [
+        {
+          "root": "through",
+          "meaning": "穿过、贯穿"
+        },
+        {
+          "root": "out",
+          "meaning": "直至尽头"
+        }
+      ],
+      "composition": "through（穿过、贯穿） + out（直至尽头） → 贯穿整个范围 → 遍及各处、在整个期间"
+    },
+    "therein": {
+      "roots": [
+        {
+          "root": "there",
+          "meaning": "所提及的事物"
+        },
+        {
+          "root": "in",
+          "meaning": "在…中"
+        }
+      ],
+      "composition": "there（所提及的事物） + in（在…中） → 相当于 in it 或 in that → 在其中、在那一点上"
+    },
+    "thereby": {
+      "roots": [
+        {
+          "root": "there",
+          "meaning": "所提及的事情"
+        },
+        {
+          "root": "by",
+          "meaning": "通过、凭借"
+        }
+      ],
+      "composition": "there（所提及的事情） + by（通过、凭借） → 通过上述方式 → 借此、从而"
+    },
+    "online": {
+      "roots": [
+        {
+          "root": "on",
+          "meaning": "接通"
+        },
+        {
+          "root": "line",
+          "meaning": "线路"
+        }
+      ],
+      "composition": "on（接通） + line（线路） → 连接到网络的 → 在线的、在网上"
+    },
+    "offline": {
+      "roots": [
+        {
+          "root": "off",
+          "meaning": "断开"
+        },
+        {
+          "root": "line",
+          "meaning": "线路"
+        }
+      ],
+      "composition": "off（断开） + line（线路） → 未连接到网络的 → 离线的，也可指在线下"
+    },
+    "goodnight": {
+      "roots": [
+        {
+          "root": "good",
+          "meaning": "美好的"
+        },
+        {
+          "root": "night",
+          "meaning": "夜晚"
+        }
+      ],
+      "composition": "good（美好的） + night（夜晚） → 祝对方夜晚安好 → 晚安，道别时常分写为 good night"
+    },
+    "grandma": {
+      "roots": [
+        {
+          "root": "grand-",
+          "meaning": "隔一代的亲属关系"
+        },
+        {
+          "root": "ma",
+          "meaning": "妈妈"
+        }
+      ],
+      "composition": "grand-（隔一代的亲属关系） + ma（妈妈） → 父亲或母亲的妈妈 → 奶奶、外婆，是 grandmother 的口语说法"
+    },
+    "thereof": {
+      "roots": [
+        {
+          "root": "there",
+          "meaning": "前面提到的事物"
+        },
+        {
+          "root": "of",
+          "meaning": "属于、关于"
+        }
+      ],
+      "composition": "there（前面提到的事物） + of（属于、关于） → 相当于 of it 或 of that → 其、它的，常见于正式文体"
+    },
+    "unwise": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不"
+        },
+        {
+          "root": "wise",
+          "meaning": "明智的"
+        }
+      ],
+      "composition": "un-（不） + wise（明智的） → 不明智的、欠考虑的"
+    },
+    "unsafe": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不"
+        },
+        {
+          "root": "safe",
+          "meaning": "安全的"
+        }
+      ],
+      "composition": "un-（不） + safe（安全的） → 不安全的、危险的"
+    },
+    "untidy": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不"
+        },
+        {
+          "root": "tidy",
+          "meaning": "整洁的"
+        }
+      ],
+      "composition": "un-（不） + tidy（整洁的） → 不整洁的、凌乱的"
+    },
+    "unfit": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不"
+        },
+        {
+          "root": "fit",
+          "meaning": "合适的、健康的"
+        }
+      ],
+      "composition": "un-（不） + fit（合适的、健康的） → 不合适的、不胜任的，也可指身体状况不佳的"
+    },
+    "unlike": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不"
+        },
+        {
+          "root": "like",
+          "meaning": "像、相似的"
+        }
+      ],
+      "composition": "un-（不） + like（像、相似的） → 不像、与…不同"
+    },
+    "unease": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "缺乏"
+        },
+        {
+          "root": "ease",
+          "meaning": "自在、安心"
+        }
+      ],
+      "composition": "un-（缺乏） + ease（自在、安心） → 难以安心 → 不安、忧虑"
+    },
+    "unleash": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "解除"
+        },
+        {
+          "root": "leash",
+          "meaning": "用牵绳拴住"
+        }
+      ],
+      "composition": "un-（解除） + leash（用牵绳拴住） → 解开牵绳放开 → 释放、使爆发"
+    },
+    "unravel": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "解除"
+        },
+        {
+          "root": "ravel",
+          "meaning": "使缠结"
+        }
+      ],
+      "composition": "un-（解除） + ravel（使缠结） → 解开缠结的线，引申为解开谜团、理清头绪"
+    },
+    "overcome": {
+      "roots": [
+        {
+          "root": "over-",
+          "meaning": "越过、胜过"
+        },
+        {
+          "root": "come",
+          "meaning": "来、到达"
+        }
+      ],
+      "composition": "over-（越过、胜过） + come（来、到达） → 越过阻碍 → 克服、战胜。be overcome with emotion 表示“激动得难以自持”"
+    },
+    "awesome": {
+      "roots": [
+        {
+          "root": "awe",
+          "meaning": "敬畏、惊叹"
+        },
+        {
+          "root": "-some",
+          "meaning": "引起…的"
+        }
+      ],
+      "composition": "awe（敬畏、惊叹） + -some → 令人敬畏的、令人惊叹的，口语中也表示“极好的”"
+    },
+    "drainage": {
+      "roots": [
+        {
+          "root": "drain",
+          "meaning": "排水"
+        },
+        {
+          "root": "-age",
+          "meaning": "过程或系统"
+        }
+      ],
+      "composition": "drain（排水） + -age → 排水、排水系统"
+    },
+    "budgetary": {
+      "roots": [
+        {
+          "root": "budget",
+          "meaning": "预算"
+        },
+        {
+          "root": "-ary",
+          "meaning": "与…有关的"
+        }
+      ],
+      "composition": "budget（预算） + -ary → 与预算有关的，如 budgetary constraints（预算限制）"
+    },
+    "wreckage": {
+      "roots": [
+        {
+          "root": "wreck",
+          "meaning": "损毁、失事"
+        },
+        {
+          "root": "-age",
+          "meaning": "事物的集合"
+        }
+      ],
+      "composition": "wreck（损毁、失事） + -age → 事故或破坏后留下的碎片 → 残骸"
+    },
+    "allotment": {
+      "roots": [
+        {
+          "root": "allot",
+          "meaning": "分配"
+        },
+        {
+          "root": "-ment",
+          "meaning": "行为或结果"
+        }
+      ],
+      "composition": "allot（分配） + -ment → 分配、分得的份额，英式英语中也指分租给个人种植的小块土地"
+    },
+    "harassment": {
+      "roots": [
+        {
+          "root": "harass",
+          "meaning": "骚扰、侵扰"
+        },
+        {
+          "root": "-ment",
+          "meaning": "行为或状态"
+        }
+      ],
+      "composition": "harass（骚扰、侵扰） + -ment → 骚扰、侵扰"
+    },
+    "bereavement": {
+      "roots": [
+        {
+          "root": "bereave",
+          "meaning": "使丧失亲人"
+        },
+        {
+          "root": "-ment",
+          "meaning": "状态或经历"
+        }
+      ],
+      "composition": "bereave（使丧失亲人） + -ment → 丧亲之痛、亲人离世的经历"
+    },
+    "starvation": {
+      "roots": [
+        {
+          "root": "starve",
+          "meaning": "挨饿"
+        },
+        {
+          "root": "-ation",
+          "meaning": "过程或状态"
+        }
+      ],
+      "composition": "starve（挨饿） + -ation → 长期缺乏食物 → 严重饥饿、饿死（starve 去掉词尾 e 再加 -ation）"
+    },
+    "slavery": {
+      "roots": [
+        {
+          "root": "slave",
+          "meaning": "做苦工"
+        },
+        {
+          "root": "-ery",
+          "meaning": "状态或制度"
+        }
+      ],
+      "composition": "slave（做苦工） + -ery → 受奴役的状态、奴隶制度（slave 去掉词尾 e 再加 -ery）"
+    },
+    "cookery": {
+      "roots": [
+        {
+          "root": "cook",
+          "meaning": "烹饪"
+        },
+        {
+          "root": "-ery",
+          "meaning": "技艺或活动"
+        }
+      ],
+      "composition": "cook（烹饪） + -ery → 烹饪术、烹调方法"
+    },
+    "hostess": {
+      "roots": [
+        {
+          "root": "host",
+          "meaning": "主人、主持人"
+        },
+        {
+          "root": "-ess",
+          "meaning": "女性"
+        }
+      ],
+      "composition": "host（主人、主持人） + -ess → 女主人、女主持人"
+    },
+    "building": {
+      "roots": [
+        {
+          "root": "build",
+          "meaning": "建造"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或成果"
+        }
+      ],
+      "composition": "build（建造） + -ing → 建造的过程或建成的房屋 → 建筑施工、建筑物"
+    },
+    "meeting": {
+      "roots": [
+        {
+          "root": "meet",
+          "meaning": "会面"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或事件"
+        }
+      ],
+      "composition": "meet（会面） + -ing → 人们聚在一起 → 会面、会议"
+    },
+    "writing": {
+      "roots": [
+        {
+          "root": "write",
+          "meaning": "书写、创作"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或成果"
+        }
+      ],
+      "composition": "write（书写、创作） + -ing → 写作、笔迹、作品（write 去掉词尾 e 再加 -ing）"
+    },
+    "reading": {
+      "roots": [
+        {
+          "root": "read",
+          "meaning": "读"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或结果"
+        }
+      ],
+      "composition": "read（读） + -ing → 阅读、读物，也可指从仪表上读出的数值"
+    },
+    "opening": {
+      "roots": [
+        {
+          "root": "open",
+          "meaning": "打开、开始"
+        },
+        {
+          "root": "-ing",
+          "meaning": "动作或结果"
+        }
+      ],
+      "composition": "open（打开、开始） + -ing → 打开的地方 → 开口、缺口，也指开端、开幕"
+    },
+    "teaching": {
+      "roots": [
+        {
+          "root": "teach",
+          "meaning": "教、传授"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或内容"
+        }
+      ],
+      "composition": "teach（教、传授） + -ing → 教学、教导，复数 teachings 常指学说、教义"
+    },
+    "learning": {
+      "roots": [
+        {
+          "root": "learn",
+          "meaning": "学习"
+        },
+        {
+          "root": "-ing",
+          "meaning": "过程或成果"
+        }
+      ],
+      "composition": "learn（学习） + -ing → 学习的过程或学到的知识 → 学习、学问"
+    },
+    "thinking": {
+      "roots": [
+        {
+          "root": "think",
+          "meaning": "思考"
+        },
+        {
+          "root": "-ing",
+          "meaning": "过程或结果"
+        }
+      ],
+      "composition": "think（思考） + -ing → 思考、想法、思维方式"
+    },
+    "feeling": {
+      "roots": [
+        {
+          "root": "feel",
+          "meaning": "感受、触摸"
+        },
+        {
+          "root": "-ing",
+          "meaning": "状态或结果"
+        }
+      ],
+      "composition": "feel（感受、触摸） + -ing → 感觉、触觉，也指情感或看法"
+    },
+    "hearing": {
+      "roots": [
+        {
+          "root": "hear",
+          "meaning": "听、听取"
+        },
+        {
+          "root": "-ing",
+          "meaning": "能力或事件"
+        }
+      ],
+      "composition": "hear（听、听取） + -ing → 听声音的能力 → 听力，也指正式听取意见或证词的听证会、庭审"
+    },
+    "gathering": {
+      "roots": [
+        {
+          "root": "gather",
+          "meaning": "聚集"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或群体"
+        }
+      ],
+      "composition": "gather（聚集） + -ing → 人们聚集在一起 → 聚会、集会，也可指聚集的人群"
+    },
+    "shopping": {
+      "roots": [
+        {
+          "root": "shop",
+          "meaning": "购物"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或所得物品"
+        }
+      ],
+      "composition": "shop（购物） + -ing → 购物，也可指买回来的东西（shop 双写 p 再加 -ing）"
+    },
+    "parking": {
+      "roots": [
+        {
+          "root": "park",
+          "meaning": "停车"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或相关场地"
+        }
+      ],
+      "composition": "park（停车） + -ing → 停车，也可指停车位或停车场地"
+    },
+    "booking": {
+      "roots": [
+        {
+          "root": "book",
+          "meaning": "预订"
+        },
+        {
+          "root": "-ing",
+          "meaning": "行为或结果"
+        }
+      ],
+      "composition": "book（预订） + -ing → 预订、预约，也指已预订的座位或房间等"
+    },
+    "setting": {
+      "roots": [
+        {
+          "root": "set",
+          "meaning": "设置、放置"
+        },
+        {
+          "root": "-ing",
+          "meaning": "状态或结果"
+        }
+      ],
+      "composition": "set（设置、放置） + -ing → 事物所处的环境、故事背景，也指设备的设置（set 双写 t 再加 -ing）"
+    },
+    "heading": {
+      "roots": [
+        {
+          "root": "head",
+          "meaning": "位居…之首、朝…行进"
+        },
+        {
+          "root": "-ing",
+          "meaning": "名词后缀"
+        }
+      ],
+      "composition": "head（位居…之首、朝…行进） + -ing → 位于一段文字开头的标题，也可指行进方向、航向"
+    },
+    "ending": {
+      "roots": [
+        {
+          "root": "end",
+          "meaning": "结束"
+        },
+        {
+          "root": "-ing",
+          "meaning": "结果或部分"
+        }
+      ],
+      "composition": "end（结束） + -ing → 结尾、结局，也可指单词的词尾"
+    },
+    "greeting": {
+      "roots": [
+        {
+          "root": "greet",
+          "meaning": "问候"
+        },
+        {
+          "root": "-ing",
+          "meaning": "行为或言辞"
+        }
+      ],
+      "composition": "greet（问候） + -ing → 问候、招呼，复数 greetings 也可表示祝福"
+    },
+    "saying": {
+      "roots": [
+        {
+          "root": "say",
+          "meaning": "说"
+        },
+        {
+          "root": "-ing",
+          "meaning": "说出的内容"
+        }
+      ],
+      "composition": "say（说） + -ing → 人们常说的话 → 谚语、格言"
+    },
+    "spelling": {
+      "roots": [
+        {
+          "root": "spell",
+          "meaning": "拼写"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或方式"
+        }
+      ],
+      "composition": "spell（拼写） + -ing → 拼写、拼写方式"
+    },
+    "wording": {
+      "roots": [
+        {
+          "root": "word",
+          "meaning": "措辞、用言语表达"
+        },
+        {
+          "root": "-ing",
+          "meaning": "方式或结果"
+        }
+      ],
+      "composition": "word（措辞、用言语表达） + -ing → 表达某个意思时选用的字句 → 措辞、用语"
+    },
+    "listing": {
+      "roots": [
+        {
+          "root": "list",
+          "meaning": "列出"
+        },
+        {
+          "root": "-ing",
+          "meaning": "行为或结果"
+        }
+      ],
+      "composition": "list（列出） + -ing → 列出的项目或清单，也可指证券上市"
+    },
+    "lighting": {
+      "roots": [
+        {
+          "root": "light",
+          "meaning": "照亮"
+        },
+        {
+          "root": "-ing",
+          "meaning": "作用或设备"
+        }
+      ],
+      "composition": "light（照亮） + -ing → 照明、灯光，也指照明设备"
+    },
+    "coating": {
+      "roots": [
+        {
+          "root": "coat",
+          "meaning": "在表面涂一层"
+        },
+        {
+          "root": "-ing",
+          "meaning": "形成的覆盖物"
+        }
+      ],
+      "composition": "coat（在表面涂一层） + -ing → 覆盖在物体表面的一层物质 → 涂层、覆盖层"
+    },
+    "filling": {
+      "roots": [
+        {
+          "root": "fill",
+          "meaning": "填满"
+        },
+        {
+          "root": "-ing",
+          "meaning": "动作或所用材料"
+        }
+      ],
+      "composition": "fill（填满） + -ing → 填充、填充物，如食物的馅料或补牙材料"
+    },
+    "bedding": {
+      "roots": [
+        {
+          "root": "bed",
+          "meaning": "床"
+        },
+        {
+          "root": "-ing",
+          "meaning": "相关物品的集合"
+        }
+      ],
+      "composition": "bed（床） + -ing → 床上使用的物品 → 寝具、被褥（bed 双写 d 再加 -ing）"
+    },
+    "knitting": {
+      "roots": [
+        {
+          "root": "knit",
+          "meaning": "编织"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或成果"
+        }
+      ],
+      "composition": "knit（编织） + -ing → 针织、编织，也指正在编织的物品（knit 双写 t 再加 -ing）"
+    },
+    "heating": {
+      "roots": [
+        {
+          "root": "heat",
+          "meaning": "加热"
+        },
+        {
+          "root": "-ing",
+          "meaning": "过程或设备"
+        }
+      ],
+      "composition": "heat（加热） + -ing → 加热、供暖，也指供暖系统"
+    },
+    "sewing": {
+      "roots": [
+        {
+          "root": "sew",
+          "meaning": "缝制"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动或成果"
+        }
+      ],
+      "composition": "sew（缝制） + -ing → 缝纫、针线活，也指正在缝制的物品"
+    },
+    "swimming": {
+      "roots": [
+        {
+          "root": "swim",
+          "meaning": "游泳"
+        },
+        {
+          "root": "-ing",
+          "meaning": "活动"
+        }
+      ],
+      "composition": "swim（游泳） + -ing → 游泳这项运动（swim 双写 m 再加 -ing）"
     }
   }
 }
