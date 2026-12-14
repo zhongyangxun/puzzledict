@@ -3,7 +3,7 @@
     "description": "高频词词根词缀标注",
     "version": "3.1.0",
     "totalWords": 10000,
-    "annotatedWords": 5754,
+    "annotatedWords": 5854,
     "checkedNoRoots": [
       "the",
       "be",
@@ -321,7 +321,6 @@
       "lie",
       "range",
       "trade",
-      "teacher",
       "behind",
       "watch",
       "arm",
@@ -349,10 +348,8 @@
       "indeed",
       "someone",
       "everything",
-      "certainly",
       "cut",
       "story",
-      "worker",
       "pound",
       "true",
       "once",
@@ -439,14 +436,11 @@
       "choice",
       "near",
       "couple",
-      "refer",
       "round",
       "hotel",
-      "player",
       "above",
       "forward",
       "village",
-      "station",
       "nine",
       "film",
       "per",
@@ -459,9 +453,7 @@
       "Scotland",
       "thank",
       "cell",
-      "finally",
       "mile",
-      "compare",
       "lady",
       "whom",
       "top",
@@ -483,7 +475,6 @@
       "myself",
       "user",
       "answer",
-      "quickly",
       "nor",
       "forget",
       "peter",
@@ -530,7 +521,6 @@
       "unless",
       "oil",
       "client",
-      "obviously",
       "seat",
       "Soviet",
       "fight",
@@ -572,12 +562,10 @@
       "Sunday",
       "bar",
       "goods",
-      "speaker",
       "check",
       "richard",
       "star",
       "thirty",
-      "easily",
       "western",
       "york",
       "mouth",
@@ -616,17 +604,14 @@
       "target",
       "match",
       "charles",
-      "railway",
       "network",
       "lack",
       "fly",
       "race",
       "finger",
       "mum",
-      "slightly",
       "gain",
       "fully",
-      "afternoon",
       "speech",
       "ball",
       "kitchen",
@@ -640,14 +625,11 @@
       "Christmas",
       "sale",
       "band",
-      "reader",
       "shoulder",
       "fair",
       "truth",
-      "owner",
       "Saturday",
       "trust",
-      "newspaper",
       "smith",
       "Oxford",
       "length",
@@ -700,7 +682,6 @@
       "henry",
       "dad",
       "clothes",
-      "weekend",
       "somebody",
       "hole",
       "mary",
@@ -807,7 +788,6 @@
       "fourth",
       "leading",
       "beside",
-      "unlikely",
       "elsewhere",
       "block",
       "brain",
@@ -870,7 +850,6 @@
       "breath",
       "ian",
       "corp",
-      "careful",
       "gather",
       "cope",
       "clean",
@@ -878,7 +857,6 @@
       "jump",
       "shut",
       "border",
-      "winner",
       "Russian",
       "ride",
       "alan",
@@ -950,7 +928,6 @@
       "sick",
       "struggle",
       "Yorkshire",
-      "buyer",
       "anne",
       "steve",
       "kingdom",
@@ -963,7 +940,6 @@
       "alive",
       "angry",
       "pilot",
-      "unknown",
       "jim",
       "simon",
       "African",
@@ -987,7 +963,6 @@
       "glasgow",
       "spokesman",
       "UNIX",
-      "heavily",
       "anywhere",
       "inch",
       "depth",
@@ -1006,7 +981,6 @@
       "glad",
       "unlike",
       "setting",
-      "healthy",
       "net",
       "glance",
       "Italian",
@@ -1100,7 +1074,6 @@
       "throat",
       "dealer",
       "breach",
-      "wooden",
       "lad",
       "cheek",
       "Sarah",
@@ -1118,14 +1091,12 @@
       "hearing",
       "Rome",
       "mail",
-      "birthday",
       "anger",
       "tale",
       "cricket",
       "fun",
       "golf",
       "Birmingham",
-      "darkness",
       "tim",
       "thatcher",
       "nigel",
@@ -1155,8 +1126,6 @@
       "truly",
       "everywhere",
       "proud",
-      "helpful",
-      "workshop",
       "seed",
       "mad",
       "fishing",
@@ -1277,7 +1246,6 @@
       "dave",
       "Berlin",
       "thereby",
-      "pacific",
       "D",
       "lucy",
       "Maggie",
@@ -1985,7 +1953,6 @@
       "samuel",
       "Austria",
       "Denmark",
-      "neatly",
       "somerset",
       "pence",
       "les",
@@ -2290,7 +2257,6 @@
       "waiting",
       "bracket",
       "nicely",
-      "angrily",
       "richards",
       "trent",
       "slot",
@@ -2359,7 +2325,6 @@
       "coral",
       "murphy",
       "brandy",
-      "hunter",
       "screening",
       "maurice",
       "jacques",
@@ -2862,7 +2827,6 @@
       "steering",
       "clearing",
       "starter",
-      "helper",
       "glossy",
       "gloomy",
       "roller",
@@ -3005,7 +2969,6 @@
       "lang",
       "Afghanistan",
       "paisley",
-      "golfer",
       "piper",
       "lesbian",
       "Robson",
@@ -3118,11 +3081,8 @@
       "ordeal",
       "lining",
       "turmoil",
-      "readiness",
-      "dangerously",
       "scattered",
       "muddy",
-      "boredom",
       "bug",
       "plaque",
       "sheltered",
@@ -3134,7 +3094,6 @@
       "pinch",
       "boiling",
       "speedy",
-      "loneliness",
       "streak",
       "wax",
       "sour",
@@ -3188,10 +3147,8 @@
       "lime",
       "dusk",
       "boxer",
-      "shopper",
       "hamlet",
       "polo",
-      "cutter",
       "scrub",
       "Jamaica",
       "sherry",
@@ -3234,7 +3191,6 @@
       "flu",
       "viking",
       "PR",
-      "shipment",
       "stevens",
       "PS",
       "buzz",
@@ -3247,9 +3203,7 @@
       "mercedes",
       "hound",
       "Moses",
-      "cheerfully",
       "bolton",
-      "footballer",
       "dixon",
       "jaguar",
       "brooke",
@@ -3309,7 +3263,6 @@
       "angus",
       "renault",
       "Irene",
-      "bidder",
       "isaac",
       "scum",
       "baxter",
@@ -3333,7 +3286,6 @@
       "Oldham",
       "warsaw",
       "Michelle",
-      "brewer",
       "Ramsay",
       "ache",
       "punk",
@@ -3425,7 +3377,6 @@
       "blunt",
       "shaky",
       "hamper",
-      "skilful",
       "reap",
       "clench",
       "winger",
@@ -3439,7 +3390,6 @@
       "flaw",
       "mar",
       "liner",
-      "sizeable",
       "harness",
       "saga",
       "greed",
@@ -3473,7 +3423,6 @@
       "guise",
       "clumsy",
       "awe",
-      "woollen",
       "tub",
       "striped",
       "jargon",
@@ -3481,13 +3430,10 @@
       "trough",
       "rhyme",
       "lash",
-      "drinker",
       "cabbage",
       "parrot",
       "thankfully",
       "shrewd",
-      "wonderfully",
-      "usefulness",
       "wield",
       "slippery",
       "stained",
@@ -3507,7 +3453,6 @@
       "fiery",
       "dread",
       "grumble",
-      "childish",
       "brittle",
       "jerry",
       "glowing",
@@ -3550,10 +3495,8 @@
       "tan",
       "moss",
       "mint",
-      "lawful",
       "lifting",
       "sparkle",
-      "stylish",
       "ledge",
       "kidnap",
       "mixing",
@@ -3567,7 +3510,6 @@
       "diver",
       "willow",
       "wig",
-      "thinker",
       "quay",
       "scholarly",
       "clump",
@@ -3586,11 +3528,9 @@
       "beckon",
       "hearth",
       "truce",
-      "openness",
       "Hertfordshire",
       "bonnet",
       "slaughter",
-      "freezer",
       "bun",
       "barge",
       "mcdonald",
@@ -3602,7 +3542,6 @@
       "boots",
       "kay",
       "seizure",
-      "breathless",
       "sibling",
       "mustard",
       "Iceland",
@@ -3615,15 +3554,12 @@
       "cole",
       "walnut",
       "nostril",
-      "linkage",
       "wriggle",
       "cartridge",
       "jeffrey",
-      "unskilled",
       "stoop",
       "damned",
       "moth",
-      "darken",
       "Falklands",
       "Normandy",
       "GILLIAN",
@@ -3642,7 +3578,6 @@
       "Franklin",
       "Hindu",
       "dudley",
-      "unpublished",
       "Val",
       "lucas",
       "OP",
@@ -3674,7 +3609,6 @@
       "gull",
       "ranking",
       "snooker",
-      "mouthful",
       "AA",
       "mann",
       "anyhow",
@@ -3688,7 +3622,6 @@
       "muse",
       "challenger",
       "Anglican",
-      "stiffen",
       "quiz",
       "grill",
       "Ethiopia",
@@ -3732,7 +3665,6 @@
       "plump",
       "almond",
       "raider",
-      "cricketer",
       "weaver",
       "wow",
       "barrett",
@@ -3818,7 +3750,6 @@
       "CID",
       "Harlow",
       "doe",
-      "wearily",
       "umpire",
       "mapping",
       "Moira",
@@ -3838,7 +3769,6 @@
       "Nicaragua",
       "ahmed",
       "carson",
-      "reshuffle",
       "McLaren",
       "Cowley",
       "Oecd",
@@ -3854,7 +3784,6 @@
       "ricky",
       "Miguel",
       "siemens",
-      "unbeaten",
       "EE",
       "Kurdish",
       "cruz",
@@ -3915,11 +3844,9 @@
       "staple",
       "lag",
       "utmost",
-      "peacefully",
       "footing",
       "unravel",
       "sealed",
-      "worsen",
       "calibre",
       "wasted",
       "haste",
@@ -3931,8 +3858,6 @@
       "seep",
       "hanging",
       "grossly",
-      "worthless",
-      "unfinished",
       "mistaken",
       "helping",
       "forcibly",
@@ -3956,7 +3881,6 @@
       "fore",
       "flowing",
       "hugely",
-      "forceful",
       "earnest",
       "daring",
       "thriving",
@@ -3964,11 +3888,8 @@
       "rot",
       "sewer",
       "wisely",
-      "unthinkable",
-      "troublesome",
       "ploy",
       "whim",
-      "powerfully",
       "outraged",
       "brink",
       "akin",
@@ -3978,17 +3899,14 @@
       "gambling",
       "buoyant",
       "amazingly",
-      "endlessly",
       "unto",
       "unease",
       "touching",
       "covering",
       "barren",
-      "plentiful",
       "fake",
       "threatened",
       "richly",
-      "thankful",
       "shattered",
       "rusty",
       "rented",
@@ -3999,8 +3917,6 @@
       "beaten",
       "afield",
       "unleash",
-      "hopelessly",
-      "fruitful",
       "boldly",
       "sleepy",
       "parting",
@@ -4010,7 +3926,6 @@
       "cunning",
       "usefully",
       "stern",
-      "lengthen",
       "bolster",
       "den",
       "answering",
@@ -4021,7 +3936,6 @@
       "ghastly",
       "ware",
       "timely",
-      "richness",
       "doubly",
       "rubble",
       "ripple",
@@ -4047,19 +3961,15 @@
       "Bournemouth",
       "locked",
       "fencing",
-      "faithfully",
       "casting",
       "broom",
       "tradesman",
       "Scandinavian",
       "ordering",
       "plum",
-      "unbearable",
       "thinly",
-      "thicken",
       "reel",
       "bust",
-      "brighten",
       "booth",
       "belongings",
       "nudge",
@@ -4085,7 +3995,6 @@
       "Londoner",
       "earner",
       "sticker",
-      "shadowy",
       "limp",
       "dummy",
       "crow",
@@ -4096,7 +4005,6 @@
       "dearly",
       "tow",
       "topple",
-      "suitability",
       "stated",
       "rugged",
       "thrilling",
@@ -4110,7 +4018,6 @@
       "Wight",
       "soda",
       "hostess",
-      "forgiveness",
       "Waterloo",
       "ordnance",
       "allotment",
@@ -4169,7 +4076,6 @@
       "stroll",
       "huddle",
       "stud",
-      "schoolchildren",
       "paving",
       "lush",
       "flask",
@@ -4187,7 +4093,6 @@
       "fried",
       "wooded",
       "swollen",
-      "routinely",
       "rake",
       "porcelain",
       "muck",
@@ -4202,19 +4107,16 @@
       "turtle",
       "raft",
       "riding",
-      "pianist",
       "humphrey",
       "swoop",
       "stalk",
       "ruined",
       "gorge",
       "creamy",
-      "chairmanship",
       "tapestry",
       "soothing",
       "pram",
       "hairy",
-      "brightness",
       "Scandinavia",
       "Miami",
       "Manhattan",
@@ -4227,7 +4129,6 @@
       "harshly",
       "stew",
       "named",
-      "unmistakable",
       "soothe",
       "coconut",
       "blossom",
@@ -4241,7 +4142,6 @@
       "baking",
       "Fulham",
       "Scotch",
-      "affordable",
       "desmond",
       "sullivan",
       "barker",
@@ -85935,6 +85835,1362 @@
         }
       ],
       "composition": "super-（超越）+ nat（出生，拉丁语 natura「本性、自然」，nasci「出生」）+ -ural → 超自然的"
+    },
+    "refer": {
+      "roots": [
+        {
+          "root": "re-",
+          "meaning": "回、向后"
+        },
+        {
+          "root": "fer",
+          "meaning": "带、携带"
+        }
+      ],
+      "composition": "re-（回、向后） + fer（带、携带） → 源自拉丁语 referre，字面义为“带回”。refer to 表示提到、指的是或查阅，refer A to B 可指把 A 转交给 B 处理"
+    },
+    "compare": {
+      "roots": [
+        {
+          "root": "com-",
+          "meaning": "一起"
+        },
+        {
+          "root": "par",
+          "meaning": "相等"
+        }
+      ],
+      "composition": "com-（一起） + par（相等） → 源自拉丁语 comparare，意为“把两者相提并论”（词尾 e 不单独表义） → 比较、对照"
+    },
+    "station": {
+      "roots": [
+        {
+          "root": "stat",
+          "meaning": "站立、停留"
+        },
+        {
+          "root": "-ion",
+          "meaning": "动作或状态"
+        }
+      ],
+      "composition": "stat（站立、停留） + -ion → 源自拉丁语 statio，指站立、停留或驻守的位置 → 站点、车站、驻地"
+    },
+    "railway": {
+      "roots": [
+        {
+          "root": "rail",
+          "meaning": "铁轨"
+        },
+        {
+          "root": "way",
+          "meaning": "道路"
+        }
+      ],
+      "composition": "rail（铁轨） + way（道路） → 铺有铁轨的道路 → 铁路"
+    },
+    "weekend": {
+      "roots": [
+        {
+          "root": "week",
+          "meaning": "周"
+        },
+        {
+          "root": "end",
+          "meaning": "末尾"
+        }
+      ],
+      "composition": "week（周） + end（末尾） → 一周的末尾 → 周末"
+    },
+    "birthday": {
+      "roots": [
+        {
+          "root": "birth",
+          "meaning": "出生"
+        },
+        {
+          "root": "day",
+          "meaning": "日子"
+        }
+      ],
+      "composition": "birth（出生） + day（日子） → 每年纪念出生的日子 → 生日"
+    },
+    "afternoon": {
+      "roots": [
+        {
+          "root": "after",
+          "meaning": "在…之后"
+        },
+        {
+          "root": "noon",
+          "meaning": "正午"
+        }
+      ],
+      "composition": "after（在…之后） + noon（正午） → 正午之后的时段 → 下午"
+    },
+    "newspaper": {
+      "roots": [
+        {
+          "root": "news",
+          "meaning": "新闻"
+        },
+        {
+          "root": "paper",
+          "meaning": "纸、报纸"
+        }
+      ],
+      "composition": "news（新闻） + paper（纸、报纸） → 刊载新闻的报纸"
+    },
+    "workshop": {
+      "roots": [
+        {
+          "root": "work",
+          "meaning": "工作"
+        },
+        {
+          "root": "shop",
+          "meaning": "工场"
+        }
+      ],
+      "composition": "work（工作） + shop（工场） → 从事制作或修理的场所 → 车间、作坊，也指开展实践活动的研讨班"
+    },
+    "schoolchildren": {
+      "roots": [
+        {
+          "root": "school",
+          "meaning": "学校"
+        },
+        {
+          "root": "children",
+          "meaning": "儿童（复数）"
+        }
+      ],
+      "composition": "school（学校） + children（儿童（复数）） → 在校上学的孩子们 → 中小学生（schoolchild 的复数）"
+    },
+    "footballer": {
+      "roots": [
+        {
+          "root": "foot",
+          "meaning": "脚"
+        },
+        {
+          "root": "ball",
+          "meaning": "球"
+        },
+        {
+          "root": "-er",
+          "meaning": "从事某项运动的人"
+        }
+      ],
+      "composition": "foot（脚） + ball（球） + -er → football（足球）+ -er → 足球运动员"
+    },
+    "cricketer": {
+      "roots": [
+        {
+          "root": "cricket",
+          "meaning": "板球"
+        },
+        {
+          "root": "-er",
+          "meaning": "从事某项运动的人"
+        }
+      ],
+      "composition": "cricket（板球） + -er → 板球运动员"
+    },
+    "teacher": {
+      "roots": [
+        {
+          "root": "teach",
+          "meaning": "教"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "teach（教） + -er → 教书的人 → 教师"
+    },
+    "speaker": {
+      "roots": [
+        {
+          "root": "speak",
+          "meaning": "说话"
+        },
+        {
+          "root": "-er",
+          "meaning": "人或器具"
+        }
+      ],
+      "composition": "speak（说话） + -er → 说话的人 → 发言者、演讲者，也指播放声音的扬声器"
+    },
+    "worker": {
+      "roots": [
+        {
+          "root": "work",
+          "meaning": "工作"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "work（工作） + -er → 从事工作的人 → 工人、工作者"
+    },
+    "player": {
+      "roots": [
+        {
+          "root": "play",
+          "meaning": "玩、参加比赛、演奏"
+        },
+        {
+          "root": "-er",
+          "meaning": "人或器具"
+        }
+      ],
+      "composition": "play（玩、参加比赛、演奏） + -er → 参与游戏或比赛的人 → 玩家、选手，也可指演奏者或播放器"
+    },
+    "reader": {
+      "roots": [
+        {
+          "root": "read",
+          "meaning": "阅读"
+        },
+        {
+          "root": "-er",
+          "meaning": "人或器具"
+        }
+      ],
+      "composition": "read（阅读） + -er → 阅读的人 → 读者，也可指读取数据的设备"
+    },
+    "owner": {
+      "roots": [
+        {
+          "root": "own",
+          "meaning": "拥有"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "own（拥有） + -er → 拥有某物的人 → 所有者、物主"
+    },
+    "buyer": {
+      "roots": [
+        {
+          "root": "buy",
+          "meaning": "购买"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "buy（购买） + -er → 购买者、买方"
+    },
+    "helper": {
+      "roots": [
+        {
+          "root": "help",
+          "meaning": "帮助"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "help（帮助） + -er → 提供帮助的人 → 帮手、助手"
+    },
+    "thinker": {
+      "roots": [
+        {
+          "root": "think",
+          "meaning": "思考"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "think（思考） + -er → 思考者、思想家"
+    },
+    "hunter": {
+      "roots": [
+        {
+          "root": "hunt",
+          "meaning": "打猎、搜寻"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "hunt（打猎、搜寻） + -er → 猎人、搜寻者"
+    },
+    "golfer": {
+      "roots": [
+        {
+          "root": "golf",
+          "meaning": "高尔夫球"
+        },
+        {
+          "root": "-er",
+          "meaning": "从事某项运动的人"
+        }
+      ],
+      "composition": "golf（高尔夫球） + -er → 打高尔夫球的人"
+    },
+    "brewer": {
+      "roots": [
+        {
+          "root": "brew",
+          "meaning": "酿造"
+        },
+        {
+          "root": "-er",
+          "meaning": "从业者或厂商"
+        }
+      ],
+      "composition": "brew（酿造） + -er → 啤酒酿造者、啤酒厂商"
+    },
+    "drinker": {
+      "roots": [
+        {
+          "root": "drink",
+          "meaning": "喝、饮酒"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "drink（喝、饮酒） + -er → 喝某种饮料的人，尤指饮酒者"
+    },
+    "shopper": {
+      "roots": [
+        {
+          "root": "shop",
+          "meaning": "购物"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "shop（购物） + -er → 购物者、顾客（shop 双写 p 再加 -er）"
+    },
+    "winner": {
+      "roots": [
+        {
+          "root": "win",
+          "meaning": "获胜"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "win（获胜） + -er → 获胜者、赢家（win 双写 n 再加 -er）"
+    },
+    "freezer": {
+      "roots": [
+        {
+          "root": "freeze",
+          "meaning": "冷冻"
+        },
+        {
+          "root": "-er",
+          "meaning": "器具"
+        }
+      ],
+      "composition": "freeze（冷冻） + -er → 用来冷冻和保存食物的设备 → 冰柜、冷冻室（freeze 去掉词尾 e 再加 -er）"
+    },
+    "cutter": {
+      "roots": [
+        {
+          "root": "cut",
+          "meaning": "切、割"
+        },
+        {
+          "root": "-er",
+          "meaning": "人或器具"
+        }
+      ],
+      "composition": "cut（切、割） + -er → 切割者、切割工具（cut 双写 t 再加 -er）"
+    },
+    "bidder": {
+      "roots": [
+        {
+          "root": "bid",
+          "meaning": "出价、投标"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "bid（出价、投标） + -er → 竞买人、投标人（bid 双写 d 再加 -er）"
+    },
+    "darkness": {
+      "roots": [
+        {
+          "root": "dark",
+          "meaning": "黑暗的"
+        },
+        {
+          "root": "-ness",
+          "meaning": "性质或状态"
+        }
+      ],
+      "composition": "dark（黑暗的） + -ness → 黑暗、漆黑"
+    },
+    "brightness": {
+      "roots": [
+        {
+          "root": "bright",
+          "meaning": "明亮的、聪明的"
+        },
+        {
+          "root": "-ness",
+          "meaning": "性质或状态"
+        }
+      ],
+      "composition": "bright（明亮的、聪明的） + -ness → 明亮程度 → 亮度，也可指聪慧"
+    },
+    "richness": {
+      "roots": [
+        {
+          "root": "rich",
+          "meaning": "丰富的、浓郁的"
+        },
+        {
+          "root": "-ness",
+          "meaning": "性质或状态"
+        }
+      ],
+      "composition": "rich（丰富的、浓郁的） + -ness → 丰富程度、浓郁程度"
+    },
+    "openness": {
+      "roots": [
+        {
+          "root": "open",
+          "meaning": "开放的、坦率的"
+        },
+        {
+          "root": "-ness",
+          "meaning": "性质或状态"
+        }
+      ],
+      "composition": "open（开放的、坦率的） + -ness → 开放性、坦率"
+    },
+    "readiness": {
+      "roots": [
+        {
+          "root": "ready",
+          "meaning": "准备好的、愿意的"
+        },
+        {
+          "root": "-ness",
+          "meaning": "性质或状态"
+        }
+      ],
+      "composition": "ready（准备好的、愿意的） + -ness → 准备就绪、乐意（ready 变 y 为 i 再加 -ness）"
+    },
+    "loneliness": {
+      "roots": [
+        {
+          "root": "lonely",
+          "meaning": "孤独的"
+        },
+        {
+          "root": "-ness",
+          "meaning": "性质或状态"
+        }
+      ],
+      "composition": "lonely（孤独的） + -ness → 孤独感、寂寞（lonely 变 y 为 i 再加 -ness）"
+    },
+    "usefulness": {
+      "roots": [
+        {
+          "root": "use",
+          "meaning": "用途"
+        },
+        {
+          "root": "-ful",
+          "meaning": "具有…的"
+        },
+        {
+          "root": "-ness",
+          "meaning": "性质或状态"
+        }
+      ],
+      "composition": "use（用途） + -ful + -ness → useful（有用的）+ -ness → 用处、实用性"
+    },
+    "forgiveness": {
+      "roots": [
+        {
+          "root": "forgive",
+          "meaning": "原谅"
+        },
+        {
+          "root": "-ness",
+          "meaning": "状态或行为"
+        }
+      ],
+      "composition": "forgive（原谅） + -ness → 宽恕、原谅（古英语中由 forgive 的过去分词形式加名词后缀构成）"
+    },
+    "shipment": {
+      "roots": [
+        {
+          "root": "ship",
+          "meaning": "装运"
+        },
+        {
+          "root": "-ment",
+          "meaning": "行为或结果"
+        }
+      ],
+      "composition": "ship（装运） + -ment → 装运、运输，也指一批运送的货物"
+    },
+    "chairmanship": {
+      "roots": [
+        {
+          "root": "chairman",
+          "meaning": "主席、主持人"
+        },
+        {
+          "root": "-ship",
+          "meaning": "职位或任期"
+        }
+      ],
+      "composition": "chairman（主席、主持人） + -ship → 主席一职、主席任期"
+    },
+    "careful": {
+      "roots": [
+        {
+          "root": "care",
+          "meaning": "留心、注意"
+        },
+        {
+          "root": "-ful",
+          "meaning": "充满…的"
+        }
+      ],
+      "composition": "care（留心、注意） + -ful → 做事留心的 → 小心的、仔细的"
+    },
+    "helpful": {
+      "roots": [
+        {
+          "root": "help",
+          "meaning": "帮助"
+        },
+        {
+          "root": "-ful",
+          "meaning": "能给人…的"
+        }
+      ],
+      "composition": "help（帮助） + -ful → 能提供帮助的 → 有帮助的、乐于助人的"
+    },
+    "skilful": {
+      "roots": [
+        {
+          "root": "skill",
+          "meaning": "技能"
+        },
+        {
+          "root": "-ful",
+          "meaning": "具有…的"
+        }
+      ],
+      "composition": "skill（技能） + -ful → 技艺娴熟的（英式拼法中 skill 只保留一个 l，美式常写 skillful）"
+    },
+    "forceful": {
+      "roots": [
+        {
+          "root": "force",
+          "meaning": "力量"
+        },
+        {
+          "root": "-ful",
+          "meaning": "充满…的"
+        }
+      ],
+      "composition": "force（力量） + -ful → 有力量的 → 强有力的、有说服力的"
+    },
+    "fruitful": {
+      "roots": [
+        {
+          "root": "fruit",
+          "meaning": "果实、成果"
+        },
+        {
+          "root": "-ful",
+          "meaning": "富有…的"
+        }
+      ],
+      "composition": "fruit（果实、成果） + -ful → 结出许多果实的 → 多产的、富有成效的"
+    },
+    "thankful": {
+      "roots": [
+        {
+          "root": "thank",
+          "meaning": "感谢"
+        },
+        {
+          "root": "-ful",
+          "meaning": "充满…的"
+        }
+      ],
+      "composition": "thank（感谢） + -ful → 心怀感激的，也指为某事感到庆幸的"
+    },
+    "lawful": {
+      "roots": [
+        {
+          "root": "law",
+          "meaning": "法律"
+        },
+        {
+          "root": "-ful",
+          "meaning": "符合…的"
+        }
+      ],
+      "composition": "law（法律） + -ful → 符合法律的 → 合法的"
+    },
+    "worthless": {
+      "roots": [
+        {
+          "root": "worth",
+          "meaning": "价值"
+        },
+        {
+          "root": "-less",
+          "meaning": "没有…的"
+        }
+      ],
+      "composition": "worth（价值） + -less → 没有价值的、无用的"
+    },
+    "breathless": {
+      "roots": [
+        {
+          "root": "breath",
+          "meaning": "呼吸、气息"
+        },
+        {
+          "root": "-less",
+          "meaning": "缺少…的"
+        }
+      ],
+      "composition": "breath（呼吸、气息） + -less → 喘不过气的，也可形容紧张或激动得屏住呼吸的"
+    },
+    "mouthful": {
+      "roots": [
+        {
+          "root": "mouth",
+          "meaning": "口"
+        },
+        {
+          "root": "-ful",
+          "meaning": "装满时的量"
+        }
+      ],
+      "composition": "mouth（口） + -ful → 嘴里一次能容纳的量 → 一口（食物或饮料）"
+    },
+    "childish": {
+      "roots": [
+        {
+          "root": "child",
+          "meaning": "孩子"
+        },
+        {
+          "root": "-ish",
+          "meaning": "像…的"
+        }
+      ],
+      "composition": "child（孩子） + -ish → 像小孩子的 → 幼稚的，常含贬义"
+    },
+    "stylish": {
+      "roots": [
+        {
+          "root": "style",
+          "meaning": "风格、格调"
+        },
+        {
+          "root": "-ish",
+          "meaning": "具有…特点的"
+        }
+      ],
+      "composition": "style（风格、格调） + -ish → 有格调的、时髦的（style 去掉词尾 e 再加 -ish）"
+    },
+    "wooden": {
+      "roots": [
+        {
+          "root": "wood",
+          "meaning": "木材"
+        },
+        {
+          "root": "-en",
+          "meaning": "由…制成的"
+        }
+      ],
+      "composition": "wood（木材） + -en → 木制的，也可形容表情或动作僵硬"
+    },
+    "woollen": {
+      "roots": [
+        {
+          "root": "wool",
+          "meaning": "羊毛"
+        },
+        {
+          "root": "-en",
+          "meaning": "由…制成的"
+        }
+      ],
+      "composition": "wool（羊毛） + -en → 羊毛制的，也可作名词指毛织品（英式拼法双写 l，美式常写 woolen）"
+    },
+    "healthy": {
+      "roots": [
+        {
+          "root": "health",
+          "meaning": "健康"
+        },
+        {
+          "root": "-y",
+          "meaning": "具有…的"
+        }
+      ],
+      "composition": "health（健康） + -y → 身体健康的，也指有益健康的"
+    },
+    "shadowy": {
+      "roots": [
+        {
+          "root": "shadow",
+          "meaning": "阴影"
+        },
+        {
+          "root": "-y",
+          "meaning": "多…的、像…的"
+        }
+      ],
+      "composition": "shadow（阴影） + -y → 多阴影的、昏暗的，也指模糊不清的"
+    },
+    "troublesome": {
+      "roots": [
+        {
+          "root": "trouble",
+          "meaning": "麻烦"
+        },
+        {
+          "root": "-some",
+          "meaning": "易引起…的"
+        }
+      ],
+      "composition": "trouble（麻烦） + -some → 令人烦恼的、棘手的"
+    },
+    "plentiful": {
+      "roots": [
+        {
+          "root": "plenty",
+          "meaning": "充足、大量"
+        },
+        {
+          "root": "-ful",
+          "meaning": "富有…的"
+        }
+      ],
+      "composition": "plenty（充足、大量） + -ful → 数量丰富的、充足的（plenty 变 y 为 i 再加 -ful）"
+    },
+    "sizeable": {
+      "roots": [
+        {
+          "root": "size",
+          "meaning": "大小、规模"
+        },
+        {
+          "root": "-able",
+          "meaning": "具有…特点的"
+        }
+      ],
+      "composition": "size（大小、规模） + -able → 规模或数量相当大的，也写作 sizable"
+    },
+    "affordable": {
+      "roots": [
+        {
+          "root": "afford",
+          "meaning": "负担得起"
+        },
+        {
+          "root": "-able",
+          "meaning": "能够被…的"
+        }
+      ],
+      "composition": "afford（负担得起） + -able → 价格在承受范围内的 → 买得起的、负担得起的"
+    },
+    "darken": {
+      "roots": [
+        {
+          "root": "dark",
+          "meaning": "暗的"
+        },
+        {
+          "root": "-en",
+          "meaning": "使变得、变得"
+        }
+      ],
+      "composition": "dark（暗的） + -en → 变暗、使光线变暗"
+    },
+    "brighten": {
+      "roots": [
+        {
+          "root": "bright",
+          "meaning": "明亮的、愉快的"
+        },
+        {
+          "root": "-en",
+          "meaning": "使变得、变得"
+        }
+      ],
+      "composition": "bright（明亮的、愉快的） + -en → 使变亮、变亮，也指使振作或高兴起来"
+    },
+    "stiffen": {
+      "roots": [
+        {
+          "root": "stiff",
+          "meaning": "僵硬的"
+        },
+        {
+          "root": "-en",
+          "meaning": "使变得、变得"
+        }
+      ],
+      "composition": "stiff（僵硬的） + -en → 变僵硬、使变硬"
+    },
+    "thicken": {
+      "roots": [
+        {
+          "root": "thick",
+          "meaning": "厚的、浓的"
+        },
+        {
+          "root": "-en",
+          "meaning": "使变得、变得"
+        }
+      ],
+      "composition": "thick（厚的、浓的） + -en → 变厚、变浓，也指使液体变稠"
+    },
+    "lengthen": {
+      "roots": [
+        {
+          "root": "length",
+          "meaning": "长度"
+        },
+        {
+          "root": "-en",
+          "meaning": "使增加、增加"
+        }
+      ],
+      "composition": "length（长度） + -en → 长度或持续时间增加 → 加长、延长"
+    },
+    "worsen": {
+      "roots": [
+        {
+          "root": "worse",
+          "meaning": "更糟的"
+        },
+        {
+          "root": "-en",
+          "meaning": "使变得、变得"
+        }
+      ],
+      "composition": "worse（更糟的） + -en → 恶化、使变得更糟（worse 去掉词尾 e 再加 -en）"
+    },
+    "reshuffle": {
+      "roots": [
+        {
+          "root": "re-",
+          "meaning": "重新"
+        },
+        {
+          "root": "shuffle",
+          "meaning": "洗牌、打乱次序"
+        }
+      ],
+      "composition": "re-（重新） + shuffle（洗牌、打乱次序） → 重新洗牌 → 改组、重新安排"
+    },
+    "unknown": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不、未"
+        },
+        {
+          "root": "known",
+          "meaning": "已知的"
+        }
+      ],
+      "composition": "un-（不、未） + known（已知的） → 未知的、不为人知的"
+    },
+    "unlikely": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不"
+        },
+        {
+          "root": "likely",
+          "meaning": "可能的"
+        }
+      ],
+      "composition": "un-（不） + likely（可能的） → 不太可能的"
+    },
+    "unskilled": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "没有、不"
+        },
+        {
+          "root": "skilled",
+          "meaning": "有技能的"
+        }
+      ],
+      "composition": "un-（没有、不） + skilled（有技能的） → 缺乏专门技能的，也指无需专门技能的工作"
+    },
+    "unpublished": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "未"
+        },
+        {
+          "root": "published",
+          "meaning": "已发表的"
+        }
+      ],
+      "composition": "un-（未） + published（已发表的） → 未发表的、未出版的"
+    },
+    "unfinished": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "未"
+        },
+        {
+          "root": "finished",
+          "meaning": "已完成的"
+        }
+      ],
+      "composition": "un-（未） + finished（已完成的） → 尚未完成的"
+    },
+    "unbeaten": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "未"
+        },
+        {
+          "root": "beaten",
+          "meaning": "被击败的"
+        }
+      ],
+      "composition": "un-（未） + beaten（被击败的） → 未被击败的 → 保持不败的"
+    },
+    "unthinkable": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不"
+        },
+        {
+          "root": "think",
+          "meaning": "想、设想"
+        },
+        {
+          "root": "-able",
+          "meaning": "能够被…的"
+        }
+      ],
+      "composition": "un-（不） + think（想、设想） + -able → un- + thinkable（可以想象的）→ 难以想象的、不可思议的"
+    },
+    "unbearable": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不"
+        },
+        {
+          "root": "bear",
+          "meaning": "忍受"
+        },
+        {
+          "root": "-able",
+          "meaning": "能够被…的"
+        }
+      ],
+      "composition": "un-（不） + bear（忍受） + -able → un- + bearable（可忍受的）→ 令人无法忍受的"
+    },
+    "unmistakable": {
+      "roots": [
+        {
+          "root": "un-",
+          "meaning": "不"
+        },
+        {
+          "root": "mistake",
+          "meaning": "认错、误认"
+        },
+        {
+          "root": "-able",
+          "meaning": "能够被…的"
+        }
+      ],
+      "composition": "un-（不） + mistake（认错、误认） + -able → un- + mistakable（可能被认错的）→ 不会认错的、显而易见的（mistake 去掉词尾 e）"
+    },
+    "suitability": {
+      "roots": [
+        {
+          "root": "suit",
+          "meaning": "适合"
+        },
+        {
+          "root": "-able",
+          "meaning": "适于…的"
+        },
+        {
+          "root": "-ity",
+          "meaning": "性质或状态"
+        }
+      ],
+      "composition": "suit（适合） + -able + -ity → suitable（合适的）加 -ity 时，-able 变为 -ability → 适合程度、适宜性"
+    },
+    "cheerfully": {
+      "roots": [
+        {
+          "root": "cheer",
+          "meaning": "愉快"
+        },
+        {
+          "root": "-ful",
+          "meaning": "充满…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "cheer（愉快） + -ful + -ly → cheerful（愉快的）+ -ly → 愉快地、乐呵呵地"
+    },
+    "faithfully": {
+      "roots": [
+        {
+          "root": "faith",
+          "meaning": "信任、忠诚"
+        },
+        {
+          "root": "-ful",
+          "meaning": "具有…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "faith（信任、忠诚） + -ful + -ly → faithful（忠实的）+ -ly → 忠诚地、忠实地"
+    },
+    "peacefully": {
+      "roots": [
+        {
+          "root": "peace",
+          "meaning": "和平、宁静"
+        },
+        {
+          "root": "-ful",
+          "meaning": "充满…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "peace（和平、宁静） + -ful + -ly → peaceful（和平的、安宁的）+ -ly → 和平地、安详地"
+    },
+    "certainly": {
+      "roots": [
+        {
+          "root": "certain",
+          "meaning": "确定的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "certain（确定的） + -ly → 肯定地、无疑，答话时也表示“当然”"
+    },
+    "finally": {
+      "roots": [
+        {
+          "root": "final",
+          "meaning": "最后的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "final（最后的） + -ly → 最后、终于"
+    },
+    "obviously": {
+      "roots": [
+        {
+          "root": "obvious",
+          "meaning": "明显的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "obvious（明显的） + -ly → 显然、明显地"
+    },
+    "quickly": {
+      "roots": [
+        {
+          "root": "quick",
+          "meaning": "快的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "quick（快的） + -ly → 快速地、迅速地"
+    },
+    "slightly": {
+      "roots": [
+        {
+          "root": "slight",
+          "meaning": "轻微的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "slight（轻微的） + -ly → 略微、稍微"
+    },
+    "neatly": {
+      "roots": [
+        {
+          "root": "neat",
+          "meaning": "整齐的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "neat（整齐的） + -ly → 整齐地、利落地"
+    },
+    "pacific": {
+      "roots": [
+        {
+          "root": "pac",
+          "meaning": "和平"
+        },
+        {
+          "root": "-ific",
+          "meaning": "产生…的"
+        }
+      ],
+      "composition": "pac（和平） + -ific → 源自拉丁语 pacificus，意为“促成和平的” → 爱好和平的、温和的。the Pacific 指太平洋"
+    },
+    "boredom": {
+      "roots": [
+        {
+          "root": "bore",
+          "meaning": "使厌烦"
+        },
+        {
+          "root": "-dom",
+          "meaning": "状态"
+        }
+      ],
+      "composition": "bore（使厌烦） + -dom → 感到无聊的状态 → 无聊、厌倦"
+    },
+    "pianist": {
+      "roots": [
+        {
+          "root": "piano",
+          "meaning": "钢琴"
+        },
+        {
+          "root": "-ist",
+          "meaning": "从事某种活动的人"
+        }
+      ],
+      "composition": "piano（钢琴） + -ist → 演奏钢琴的人 → 钢琴家、钢琴演奏者（piano 去掉词尾 o 再加 -ist）"
+    },
+    "linkage": {
+      "roots": [
+        {
+          "root": "link",
+          "meaning": "连接"
+        },
+        {
+          "root": "-age",
+          "meaning": "行为、结果或集合"
+        }
+      ],
+      "composition": "link（连接） + -age → 连接、联系，在机械中也指连杆机构"
+    },
+    "angrily": {
+      "roots": [
+        {
+          "root": "angry",
+          "meaning": "生气的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "angry（生气的） + -ly → 愤怒地（angry 变 y 为 i 再加 -ly）"
+    },
+    "easily": {
+      "roots": [
+        {
+          "root": "easy",
+          "meaning": "容易的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "easy（容易的） + -ly → 容易地、轻松地（easy 变 y 为 i 再加 -ly）"
+    },
+    "heavily": {
+      "roots": [
+        {
+          "root": "heavy",
+          "meaning": "重的、大量的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "heavy（重的、大量的） + -ly → 沉重地、大量地，形容雨雪时表示“下得很大”（heavy 变 y 为 i 再加 -ly）"
+    },
+    "wearily": {
+      "roots": [
+        {
+          "root": "weary",
+          "meaning": "疲倦的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "weary（疲倦的） + -ly → 疲惫地、倦怠地（weary 变 y 为 i 再加 -ly）"
+    },
+    "dangerously": {
+      "roots": [
+        {
+          "root": "danger",
+          "meaning": "危险"
+        },
+        {
+          "root": "-ous",
+          "meaning": "具有…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "danger（危险） + -ous + -ly → dangerous（危险的）+ -ly → 危险地、达到危险程度"
+    },
+    "powerfully": {
+      "roots": [
+        {
+          "root": "power",
+          "meaning": "力量"
+        },
+        {
+          "root": "-ful",
+          "meaning": "充满…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "power（力量） + -ful + -ly → powerful（强有力的）+ -ly → 强有力地、强烈地"
+    },
+    "wonderfully": {
+      "roots": [
+        {
+          "root": "wonder",
+          "meaning": "惊叹"
+        },
+        {
+          "root": "-ful",
+          "meaning": "令人感到…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "wonder（惊叹） + -ful + -ly → wonderful（极好的）+ -ly → 极好地，也可表示“非常”"
+    },
+    "endlessly": {
+      "roots": [
+        {
+          "root": "end",
+          "meaning": "结束、尽头"
+        },
+        {
+          "root": "-less",
+          "meaning": "没有…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "end（结束、尽头） + -less + -ly → endless（无尽的）+ -ly → 无休止地、不断地"
+    },
+    "hopelessly": {
+      "roots": [
+        {
+          "root": "hope",
+          "meaning": "希望"
+        },
+        {
+          "root": "-less",
+          "meaning": "没有…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "hope（希望） + -less + -ly → hopeless（无望的）+ -ly → 绝望地、无可挽回地"
+    },
+    "routinely": {
+      "roots": [
+        {
+          "root": "routine",
+          "meaning": "例行的、常规的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "routine（例行的、常规的） + -ly → 按惯例、例行地"
     }
   }
 }
