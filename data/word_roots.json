@@ -3,7 +3,7 @@
     "description": "高频词词根词缀标注",
     "version": "3.1.0",
     "totalWords": 10000,
-    "annotatedWords": 5854,
+    "annotatedWords": 5954,
     "checkedNoRoots": [
       "the",
       "be",
@@ -502,7 +502,6 @@
       "summer",
       "throughout",
       "chairman",
-      "nearly",
       "throw",
       "baby",
       "sorry",
@@ -600,7 +599,6 @@
       "edge",
       "stock",
       "blue",
-      "highly",
       "target",
       "match",
       "charles",
@@ -611,7 +609,6 @@
       "finger",
       "mum",
       "gain",
-      "fully",
       "speech",
       "ball",
       "kitchen",
@@ -619,7 +616,6 @@
       "travel",
       "otherwise",
       "hill",
-      "hardly",
       "below",
       "tea",
       "Christmas",
@@ -809,7 +805,6 @@
       "Monday",
       "map",
       "crowd",
-      "widely",
       "Darlington",
       "wild",
       "heat",
@@ -936,7 +931,6 @@
       "ref",
       "thinking",
       "taste",
-      "badly",
       "alive",
       "angry",
       "pilot",
@@ -958,7 +952,6 @@
       "bother",
       "yours",
       "jane",
-      "lucky",
       "coat",
       "glasgow",
       "spokesman",
@@ -971,7 +964,6 @@
       "ice",
       "dear",
       "string",
-      "holder",
       "yellow",
       "wheel",
       "boot",
@@ -999,7 +991,6 @@
       "boss",
       "wilson",
       "willing",
-      "mostly",
       "slight",
       "silver",
       "autumn",
@@ -1072,7 +1063,6 @@
       "apple",
       "landlord",
       "throat",
-      "dealer",
       "breach",
       "lad",
       "cheek",
@@ -1105,7 +1095,6 @@
       "nov",
       "longer",
       "pack",
-      "greatly",
       "rush",
       "joke",
       "sake",
@@ -1123,7 +1112,6 @@
       "whenever",
       "split",
       "altogether",
-      "truly",
       "everywhere",
       "proud",
       "seed",
@@ -1232,7 +1220,6 @@
       "belt",
       "storm",
       "rid",
-      "dirty",
       "ceiling",
       "sail",
       "pride",
@@ -2040,7 +2027,6 @@
       "fond",
       "spur",
       "scared",
-      "seemingly",
       "snatch",
       "crush",
       "baron",
@@ -2121,7 +2107,6 @@
       "bargaining",
       "grouping",
       "rising",
-      "noisy",
       "ending",
       "coming",
       "frozen",
@@ -2256,7 +2241,6 @@
       "blast",
       "waiting",
       "bracket",
-      "nicely",
       "richards",
       "trent",
       "slot",
@@ -2310,7 +2294,6 @@
       "roar",
       "mug",
       "Geneva",
-      "waiter",
       "maths",
       "socket",
       "disco",
@@ -2336,7 +2319,6 @@
       "denis",
       "ant",
       "wallace",
-      "bowler",
       "allan",
       "richardson",
       "fraser",
@@ -2739,7 +2721,6 @@
       "col",
       "elaine",
       "saudi",
-      "borrower",
       "Martha",
       "rosa",
       "crawford",
@@ -2774,11 +2755,9 @@
       "worse",
       "heated",
       "foul",
-      "loser",
       "marking",
       "sweeping",
       "haven",
-      "risky",
       "heave",
       "scarce",
       "sow",
@@ -2820,16 +2799,11 @@
       "donkey",
       "hare",
       "cosy",
-      "tricky",
       "span",
       "caring",
       "singing",
       "steering",
       "clearing",
-      "starter",
-      "glossy",
-      "gloomy",
-      "roller",
       "stagger",
       "scar",
       "hollow",
@@ -2839,27 +2813,21 @@
       "linger",
       "dim",
       "smiling",
-      "filthy",
       "sorrow",
       "slash",
       "shuffle",
       "massacre",
-      "beginner",
       "raising",
       "pamphlet",
       "plight",
       "Belgian",
       "puzzle",
       "groove",
-      "smoker",
       "perch",
-      "oddly",
-      "markedly",
       "foam",
       "scarlet",
       "luggage",
       "daft",
-      "freshly",
       "steak",
       "viewing",
       "schooling",
@@ -2874,7 +2842,6 @@
       "mattress",
       "drip",
       "moustache",
-      "jumper",
       "granny",
       "drought",
       "jug",
@@ -2936,7 +2903,6 @@
       "Cairo",
       "basil",
       "saunders",
-      "faintly",
       "Madonna",
       "Tottenham",
       "Hudson",
@@ -2964,7 +2930,6 @@
       "Philippines",
       "Marxism",
       "auntie",
-      "cooker",
       "heather",
       "lang",
       "Afghanistan",
@@ -2995,7 +2960,6 @@
       "font",
       "Gandhi",
       "Charlton",
-      "angler",
       "Frankie",
       "jessica",
       "QC",
@@ -3046,7 +3010,6 @@
       "higher",
       "idle",
       "guiding",
-      "wrongly",
       "taking",
       "stark",
       "saying",
@@ -3055,11 +3018,9 @@
       "nearer",
       "starve",
       "shocking",
-      "loosely",
       "packed",
       "dwell",
       "cram",
-      "mildly",
       "listening",
       "scare",
       "said",
@@ -3073,7 +3034,6 @@
       "blur",
       "merry",
       "hinder",
-      "warmly",
       "shining",
       "bout",
       "furnishing",
@@ -3082,7 +3042,6 @@
       "lining",
       "turmoil",
       "scattered",
-      "muddy",
       "bug",
       "plaque",
       "sheltered",
@@ -3093,7 +3052,6 @@
       "dub",
       "pinch",
       "boiling",
-      "speedy",
       "streak",
       "wax",
       "sour",
@@ -3103,9 +3061,7 @@
       "Portuguese",
       "winding",
       "ramp",
-      "caller",
       "thrill",
-      "rocky",
       "loaf",
       "heathrow",
       "wretched",
@@ -3130,7 +3086,6 @@
       "dye",
       "Lincolnshire",
       "hart",
-      "pointer",
       "Austrian",
       "startle",
       "hatch",
@@ -3146,13 +3101,11 @@
       "hans",
       "lime",
       "dusk",
-      "boxer",
       "hamlet",
       "polo",
       "scrub",
       "Jamaica",
       "sherry",
-      "toddler",
       "Tudor",
       "judith",
       "luxembourg",
@@ -3172,13 +3125,11 @@
       "ronald",
       "pebble",
       "upheld",
-      "settler",
       "bruise",
       "lager",
       "clap",
       "loft",
       "austin",
-      "tanker",
       "Scots",
       "crab",
       "mast",
@@ -3236,7 +3187,6 @@
       "dangle",
       "sprinkle",
       "clan",
-      "trailer",
       "mickey",
       "beetle",
       "Chile",
@@ -3296,7 +3246,6 @@
       "lou",
       "Salvador",
       "bugger",
-      "grimly",
       "carlos",
       "henley",
       "locke",
@@ -3306,7 +3255,6 @@
       "Darren",
       "antonio",
       "piss",
-      "coldly",
       "Finn",
       "Hague",
       "yugoslav",
@@ -3334,7 +3282,6 @@
       "cor",
       "fen",
       "serbia",
-      "glider",
       "hmm",
       "tsar",
       "jake",
@@ -3375,11 +3322,9 @@
       "chuckle",
       "changed",
       "blunt",
-      "shaky",
       "hamper",
       "reap",
       "clench",
-      "winger",
       "pi",
       "sampling",
       "Atkinson",
@@ -3409,13 +3354,11 @@
       "welcoming",
       "slum",
       "crook",
-      "cheaply",
       "roam",
       "greedy",
       "gifted",
       "sturdy",
       "starvation",
-      "willingly",
       "understandably",
       "clamp",
       "bachelor",
@@ -3432,7 +3375,6 @@
       "lash",
       "cabbage",
       "parrot",
-      "thankfully",
       "shrewd",
       "wield",
       "slippery",
@@ -3507,7 +3449,6 @@
       "foil",
       "spear",
       "Caesar",
-      "diver",
       "willow",
       "wig",
       "quay",
@@ -3534,7 +3475,6 @@
       "bun",
       "barge",
       "mcdonald",
-      "hurriedly",
       "thereof",
       "leon",
       "playing",
@@ -3584,7 +3524,6 @@
       "weaving",
       "condom",
       "gleaming",
-      "folder",
       "Cumbria",
       "notwithstanding",
       "flutter",
@@ -3620,7 +3559,6 @@
       "benson",
       "davidson",
       "muse",
-      "challenger",
       "Anglican",
       "quiz",
       "grill",
@@ -3664,16 +3602,12 @@
       "gala",
       "plump",
       "almond",
-      "raider",
-      "weaver",
       "wow",
       "barrett",
       "sly",
       "wheeler",
       "colliery",
       "jon",
-      "payer",
-      "breeder",
       "parkinson",
       "stratford",
       "boycott",
@@ -3707,13 +3641,11 @@
       "SAS",
       "marjorie",
       "nought",
-      "briskly",
       "Lt",
       "lowe",
       "nan",
       "Rochester",
       "mario",
-      "fatty",
       "kg",
       "cunningham",
       "Weber",
@@ -3733,9 +3665,7 @@
       "MacGregor",
       "Ashton",
       "Marian",
-      "scorer",
       "grunt",
-      "stiffly",
       "chopped",
       "mortimer",
       "Algeria",
@@ -3851,13 +3781,11 @@
       "wasted",
       "haste",
       "stray",
-      "stormy",
       "refreshing",
       "livelihood",
       "abide",
       "seep",
       "hanging",
-      "grossly",
       "mistaken",
       "helping",
       "forcibly",
@@ -3877,17 +3805,14 @@
       "failed",
       "rogue",
       "thwart",
-      "messy",
       "fore",
       "flowing",
-      "hugely",
       "earnest",
       "daring",
       "thriving",
       "smuggle",
       "rot",
       "sewer",
-      "wisely",
       "ploy",
       "whim",
       "outraged",
@@ -3906,25 +3831,18 @@
       "barren",
       "fake",
       "threatened",
-      "richly",
       "shattered",
-      "rusty",
       "rented",
       "placing",
       "pedigree",
-      "bearer",
       "brew",
       "beaten",
       "afield",
       "unleash",
-      "boldly",
-      "sleepy",
       "parting",
       "nip",
       "maze",
-      "lastly",
       "cunning",
-      "usefully",
       "stern",
       "bolster",
       "den",
@@ -3936,16 +3854,13 @@
       "ghastly",
       "ware",
       "timely",
-      "doubly",
       "rubble",
       "ripple",
       "mini",
-      "windy",
       "lighter",
       "jumble",
       "cradle",
       "untidy",
-      "chilly",
       "flawed",
       "stately",
       "puff",
@@ -3967,7 +3882,6 @@
       "Scandinavian",
       "ordering",
       "plum",
-      "thinly",
       "reel",
       "bust",
       "booth",
@@ -3983,26 +3897,20 @@
       "squire",
       "landed",
       "dove",
-      "robber",
       "cod",
       "clothe",
       "churn",
-      "bulky",
       "hoist",
       "gym",
       "thorn",
       "showing",
       "Londoner",
-      "earner",
-      "sticker",
       "limp",
       "dummy",
       "crow",
       "wreckage",
       "bereavement",
       "hub",
-      "witty",
-      "dearly",
       "tow",
       "topple",
       "stated",
@@ -4023,10 +3931,8 @@
       "allotment",
       "dizzy",
       "spawn",
-      "tasty",
       "staggering",
       "treacherous",
-      "thriller",
       "stale",
       "oust",
       "mesh",
@@ -4037,7 +3943,6 @@
       "tack",
       "woo",
       "oyster",
-      "greasy",
       "flip",
       "Alps",
       "clyde",
@@ -4061,7 +3966,6 @@
       "hamburg",
       "Greenwich",
       "swirl",
-      "randomly",
       "cuff",
       "cub",
       "berry",
@@ -4112,11 +4016,9 @@
       "stalk",
       "ruined",
       "gorge",
-      "creamy",
       "tapestry",
       "soothing",
       "pram",
-      "hairy",
       "Scandinavia",
       "Miami",
       "Manhattan",
@@ -4126,7 +4028,6 @@
       "flake",
       "SS",
       "Oscar",
-      "harshly",
       "stew",
       "named",
       "soothe",
@@ -4149,7 +4050,6 @@
       "bra",
       "Hampstead",
       "Granada",
-      "weakly",
       "scalp"
     ]
   },
@@ -87191,6 +87091,1314 @@
         }
       ],
       "composition": "routine（例行的、常规的） + -ly → 按惯例、例行地"
+    },
+    "nearly": {
+      "roots": [
+        {
+          "root": "near",
+          "meaning": "接近的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "near（接近的） + -ly → 接近某一程度 → 几乎、差不多"
+    },
+    "highly": {
+      "roots": [
+        {
+          "root": "high",
+          "meaning": "高的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "high（高的） + -ly → 程度高 → 高度地、非常。如 highly recommended 表示“极力推荐的”"
+    },
+    "fully": {
+      "roots": [
+        {
+          "root": "full",
+          "meaning": "完全的、充分的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "full（完全的、充分的） + -ly → 完全地、充分地（full 加 -ly 时只保留两个 l）"
+    },
+    "hardly": {
+      "roots": [
+        {
+          "root": "hard",
+          "meaning": "困难的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "hard（困难的） + -ly → 从“好不容易才”引申为“几乎不、勉强才”。hardly ever 表示“几乎从不”"
+    },
+    "widely": {
+      "roots": [
+        {
+          "root": "wide",
+          "meaning": "广的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "wide（广的） + -ly → 范围广 → 广泛地，也可表示相差很大"
+    },
+    "badly": {
+      "roots": [
+        {
+          "root": "bad",
+          "meaning": "坏的、糟糕的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "bad（坏的、糟糕的） + -ly → 糟糕地、严重地。badly need 表示“迫切需要”"
+    },
+    "mostly": {
+      "roots": [
+        {
+          "root": "most",
+          "meaning": "大部分"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "most（大部分） + -ly → 主要地、大多"
+    },
+    "greatly": {
+      "roots": [
+        {
+          "root": "great",
+          "meaning": "很大的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "great（很大的） + -ly → 程度很深 → 大大地、非常"
+    },
+    "truly": {
+      "roots": [
+        {
+          "root": "true",
+          "meaning": "真实的、真诚的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "true（真实的、真诚的） + -ly → 真正地、真诚地（true 去掉词尾 e 再加 -ly）"
+    },
+    "nicely": {
+      "roots": [
+        {
+          "root": "nice",
+          "meaning": "好的、友善的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "nice（好的、友善的） + -ly → 很好地、友善地，也可指恰到好处"
+    },
+    "oddly": {
+      "roots": [
+        {
+          "root": "odd",
+          "meaning": "奇怪的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "odd（奇怪的） + -ly → 奇怪地、反常地"
+    },
+    "freshly": {
+      "roots": [
+        {
+          "root": "fresh",
+          "meaning": "新鲜的、新近的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "fresh（新鲜的、新近的） + -ly → 刚刚、新近。freshly baked 表示“刚烤好的”"
+    },
+    "faintly": {
+      "roots": [
+        {
+          "root": "faint",
+          "meaning": "微弱的、模糊的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "faint（微弱的、模糊的） + -ly → 微弱地、隐约地"
+    },
+    "wrongly": {
+      "roots": [
+        {
+          "root": "wrong",
+          "meaning": "错误的、不公正的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "wrong（错误的、不公正的） + -ly → 错误地、不公正地。如 wrongly accused 表示“受到不实指控”"
+    },
+    "loosely": {
+      "roots": [
+        {
+          "root": "loose",
+          "meaning": "松的、不严密的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "loose（松的、不严密的） + -ly → 松散地、宽松地。loosely speaking 表示“大致说来”"
+    },
+    "mildly": {
+      "roots": [
+        {
+          "root": "mild",
+          "meaning": "温和的、轻微的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "mild（温和的、轻微的） + -ly → 温和地、稍微"
+    },
+    "warmly": {
+      "roots": [
+        {
+          "root": "warm",
+          "meaning": "温暖的、热情的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "warm（温暖的、热情的） + -ly → 热情地、亲切地。dress warmly 表示“穿得暖和”"
+    },
+    "grimly": {
+      "roots": [
+        {
+          "root": "grim",
+          "meaning": "严峻的、冷酷的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "grim（严峻的、冷酷的） + -ly → 神情严肃地、冷酷地，也可指坚定地"
+    },
+    "coldly": {
+      "roots": [
+        {
+          "root": "cold",
+          "meaning": "冷的、冷淡的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "cold（冷的、冷淡的） + -ly → 态度冷淡地、冷冷地"
+    },
+    "cheaply": {
+      "roots": [
+        {
+          "root": "cheap",
+          "meaning": "便宜的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "cheap（便宜的） + -ly → 以低价、低成本，也可指做工粗劣"
+    },
+    "briskly": {
+      "roots": [
+        {
+          "root": "brisk",
+          "meaning": "轻快的、利落的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "brisk（轻快的、利落的） + -ly → 轻快地、干脆利落地"
+    },
+    "stiffly": {
+      "roots": [
+        {
+          "root": "stiff",
+          "meaning": "僵硬的、拘谨的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "stiff（僵硬的、拘谨的） + -ly → 僵硬地、拘谨地"
+    },
+    "grossly": {
+      "roots": [
+        {
+          "root": "gross",
+          "meaning": "严重的、明显的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "gross（严重的、明显的） + -ly → 极其、严重地，常修饰负面评价，如 grossly unfair（极不公平）"
+    },
+    "hugely": {
+      "roots": [
+        {
+          "root": "huge",
+          "meaning": "巨大的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "huge（巨大的） + -ly → 程度很大 → 极其、非常"
+    },
+    "wisely": {
+      "roots": [
+        {
+          "root": "wise",
+          "meaning": "明智的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "wise（明智的） + -ly → 明智地、审慎地"
+    },
+    "richly": {
+      "roots": [
+        {
+          "root": "rich",
+          "meaning": "丰富的、华丽的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "rich（丰富的、华丽的） + -ly → 丰富地、华丽地。richly deserved 表示“完全应得的”"
+    },
+    "boldly": {
+      "roots": [
+        {
+          "root": "bold",
+          "meaning": "大胆的、醒目的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "bold（大胆的、醒目的） + -ly → 大胆地、醒目地"
+    },
+    "lastly": {
+      "roots": [
+        {
+          "root": "last",
+          "meaning": "最后的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "last（最后的） + -ly → 最后，用于引出最后一点"
+    },
+    "thinly": {
+      "roots": [
+        {
+          "root": "thin",
+          "meaning": "薄的、稀疏的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "thin（薄的、稀疏的） + -ly → 薄薄地、稀疏地。thinly sliced 表示“切成薄片的”"
+    },
+    "dearly": {
+      "roots": [
+        {
+          "root": "dear",
+          "meaning": "亲爱的、昂贵的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "dear（亲爱的、昂贵的） + -ly → love dearly 表示“深爱”，pay dearly 表示“付出高昂代价”"
+    },
+    "randomly": {
+      "roots": [
+        {
+          "root": "random",
+          "meaning": "随机的、随意的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "random（随机的、随意的） + -ly → 随机地、随意地"
+    },
+    "harshly": {
+      "roots": [
+        {
+          "root": "harsh",
+          "meaning": "严厉的、刺耳的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "harsh（严厉的、刺耳的） + -ly → 严厉地、粗暴地，也可形容声音刺耳"
+    },
+    "weakly": {
+      "roots": [
+        {
+          "root": "weak",
+          "meaning": "虚弱的、微弱的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词或形容词后缀"
+        }
+      ],
+      "composition": "weak（虚弱的、微弱的） + -ly → 作副词指无力地、微弱地，作形容词指体弱的"
+    },
+    "doubly": {
+      "roots": [
+        {
+          "root": "double",
+          "meaning": "双倍的、双重的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "double（双倍的、双重的） + -ly → 加倍地、在两方面（double 的词尾 -le 变为 -ly）"
+    },
+    "willingly": {
+      "roots": [
+        {
+          "root": "willing",
+          "meaning": "愿意的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "willing（愿意的） + -ly → 心甘情愿地、欣然"
+    },
+    "hurriedly": {
+      "roots": [
+        {
+          "root": "hurried",
+          "meaning": "匆忙的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "hurried（匆忙的） + -ly → 匆忙地、仓促地"
+    },
+    "markedly": {
+      "roots": [
+        {
+          "root": "marked",
+          "meaning": "显著的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "marked（显著的） + -ly → 明显地、显著地"
+    },
+    "seemingly": {
+      "roots": [
+        {
+          "root": "seeming",
+          "meaning": "表面上的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "seeming（表面上的） + -ly → 从表面来看 → 看似、貌似"
+    },
+    "usefully": {
+      "roots": [
+        {
+          "root": "use",
+          "meaning": "用处"
+        },
+        {
+          "root": "-ful",
+          "meaning": "具有…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "use（用处） + -ful + -ly → useful（有用的）+ -ly → 有成效地、有效地"
+    },
+    "thankfully": {
+      "roots": [
+        {
+          "root": "thank",
+          "meaning": "感谢"
+        },
+        {
+          "root": "-ful",
+          "meaning": "充满…的"
+        },
+        {
+          "root": "-ly",
+          "meaning": "副词后缀"
+        }
+      ],
+      "composition": "thank（感谢） + -ful + -ly → thankful（感激的）+ -ly → 感激地，也常用来表示“幸好”"
+    },
+    "dirty": {
+      "roots": [
+        {
+          "root": "dirt",
+          "meaning": "污垢"
+        },
+        {
+          "root": "-y",
+          "meaning": "沾有…的"
+        }
+      ],
+      "composition": "dirt（污垢） + -y → 沾有污垢的 → 肮脏的，也可指手段卑鄙的"
+    },
+    "lucky": {
+      "roots": [
+        {
+          "root": "luck",
+          "meaning": "运气"
+        },
+        {
+          "root": "-y",
+          "meaning": "具有…的"
+        }
+      ],
+      "composition": "luck（运气） + -y → 有好运的 → 幸运的、走运的"
+    },
+    "noisy": {
+      "roots": [
+        {
+          "root": "noise",
+          "meaning": "噪声"
+        },
+        {
+          "root": "-y",
+          "meaning": "充满…的"
+        }
+      ],
+      "composition": "noise（噪声） + -y → 嘈杂的、吵闹的（noise 去掉词尾 e 再加 -y）"
+    },
+    "risky": {
+      "roots": [
+        {
+          "root": "risk",
+          "meaning": "风险"
+        },
+        {
+          "root": "-y",
+          "meaning": "带有…的"
+        }
+      ],
+      "composition": "risk（风险） + -y → 有风险的、冒险的"
+    },
+    "tricky": {
+      "roots": [
+        {
+          "root": "trick",
+          "meaning": "诡计、窍门"
+        },
+        {
+          "root": "-y",
+          "meaning": "具有…特点的"
+        }
+      ],
+      "composition": "trick（诡计、窍门） + -y → 需要技巧才能处理的 → 棘手的，也可指狡猾的"
+    },
+    "glossy": {
+      "roots": [
+        {
+          "root": "gloss",
+          "meaning": "光泽"
+        },
+        {
+          "root": "-y",
+          "meaning": "具有…的"
+        }
+      ],
+      "composition": "gloss（光泽） + -y → 表面光亮的、有光泽的"
+    },
+    "gloomy": {
+      "roots": [
+        {
+          "root": "gloom",
+          "meaning": "昏暗、忧郁"
+        },
+        {
+          "root": "-y",
+          "meaning": "充满…的"
+        }
+      ],
+      "composition": "gloom（昏暗、忧郁） + -y → 光线昏暗的，也可指心情低落的、前景黯淡的"
+    },
+    "filthy": {
+      "roots": [
+        {
+          "root": "filth",
+          "meaning": "污物"
+        },
+        {
+          "root": "-y",
+          "meaning": "沾满…的"
+        }
+      ],
+      "composition": "filth（污物） + -y → 极其肮脏的，也可形容言语下流"
+    },
+    "muddy": {
+      "roots": [
+        {
+          "root": "mud",
+          "meaning": "泥"
+        },
+        {
+          "root": "-y",
+          "meaning": "多…的"
+        }
+      ],
+      "composition": "mud（泥） + -y → 泥泞的、浑浊的（mud 双写 d 再加 -y）"
+    },
+    "speedy": {
+      "roots": [
+        {
+          "root": "speed",
+          "meaning": "速度"
+        },
+        {
+          "root": "-y",
+          "meaning": "具有…特点的"
+        }
+      ],
+      "composition": "speed（速度） + -y → 速度快的 → 迅速的、快速的"
+    },
+    "rocky": {
+      "roots": [
+        {
+          "root": "rock",
+          "meaning": "岩石"
+        },
+        {
+          "root": "-y",
+          "meaning": "多…的"
+        }
+      ],
+      "composition": "rock（岩石） + -y → 多岩石的，引申为坎坷的、不顺利的"
+    },
+    "shaky": {
+      "roots": [
+        {
+          "root": "shake",
+          "meaning": "摇晃、颤抖"
+        },
+        {
+          "root": "-y",
+          "meaning": "有…倾向的"
+        }
+      ],
+      "composition": "shake（摇晃、颤抖） + -y → 摇晃的、颤抖的，也指不稳固的（shake 去掉词尾 e 再加 -y）"
+    },
+    "fatty": {
+      "roots": [
+        {
+          "root": "fat",
+          "meaning": "脂肪"
+        },
+        {
+          "root": "-y",
+          "meaning": "含有…的"
+        }
+      ],
+      "composition": "fat（脂肪） + -y → 含脂肪多的、油腻的，也可指与脂肪有关的（fat 双写 t 再加 -y）"
+    },
+    "stormy": {
+      "roots": [
+        {
+          "root": "storm",
+          "meaning": "暴风雨"
+        },
+        {
+          "root": "-y",
+          "meaning": "多…的"
+        }
+      ],
+      "composition": "storm（暴风雨） + -y → 有暴风雨的，也可形容争论激烈或关系动荡"
+    },
+    "messy": {
+      "roots": [
+        {
+          "root": "mess",
+          "meaning": "杂乱、混乱"
+        },
+        {
+          "root": "-y",
+          "meaning": "充满…的"
+        }
+      ],
+      "composition": "mess（杂乱、混乱） + -y → 凌乱的，也可指局面复杂难处理的"
+    },
+    "rusty": {
+      "roots": [
+        {
+          "root": "rust",
+          "meaning": "锈"
+        },
+        {
+          "root": "-y",
+          "meaning": "覆有…的"
+        }
+      ],
+      "composition": "rust（锈） + -y → 生锈的，也形容技能因久未练习而生疏"
+    },
+    "sleepy": {
+      "roots": [
+        {
+          "root": "sleep",
+          "meaning": "睡眠"
+        },
+        {
+          "root": "-y",
+          "meaning": "有…倾向的"
+        }
+      ],
+      "composition": "sleep（睡眠） + -y → 想睡的、困倦的，也可形容地方安静、少有活动"
+    },
+    "windy": {
+      "roots": [
+        {
+          "root": "wind",
+          "meaning": "风"
+        },
+        {
+          "root": "-y",
+          "meaning": "多…的"
+        }
+      ],
+      "composition": "wind（风） + -y → 多风的、风大的"
+    },
+    "chilly": {
+      "roots": [
+        {
+          "root": "chill",
+          "meaning": "寒意"
+        },
+        {
+          "root": "-y",
+          "meaning": "带有…的"
+        }
+      ],
+      "composition": "chill（寒意） + -y → 令人感到冷的，也可指态度冷淡的"
+    },
+    "bulky": {
+      "roots": [
+        {
+          "root": "bulk",
+          "meaning": "体积"
+        },
+        {
+          "root": "-y",
+          "meaning": "具有…特点的"
+        }
+      ],
+      "composition": "bulk（体积） + -y → 体积大而不便搬动的 → 庞大的、笨重的"
+    },
+    "witty": {
+      "roots": [
+        {
+          "root": "wit",
+          "meaning": "机智、风趣"
+        },
+        {
+          "root": "-y",
+          "meaning": "富有…的"
+        }
+      ],
+      "composition": "wit（机智、风趣） + -y → 机智幽默的（wit 双写 t 再加 -y）"
+    },
+    "tasty": {
+      "roots": [
+        {
+          "root": "taste",
+          "meaning": "味道"
+        },
+        {
+          "root": "-y",
+          "meaning": "具有…特点的"
+        }
+      ],
+      "composition": "taste（味道） + -y → 味道好的 → 美味的、可口的（taste 去掉词尾 e 再加 -y）"
+    },
+    "greasy": {
+      "roots": [
+        {
+          "root": "grease",
+          "meaning": "油脂"
+        },
+        {
+          "root": "-y",
+          "meaning": "含有或沾有…的"
+        }
+      ],
+      "composition": "grease（油脂） + -y → 油腻的、沾满油污的（grease 去掉词尾 e 再加 -y）"
+    },
+    "creamy": {
+      "roots": [
+        {
+          "root": "cream",
+          "meaning": "奶油"
+        },
+        {
+          "root": "-y",
+          "meaning": "含有或像…的"
+        }
+      ],
+      "composition": "cream（奶油） + -y → 含奶油的、像奶油般细滑的，也可指奶油色的"
+    },
+    "hairy": {
+      "roots": [
+        {
+          "root": "hair",
+          "meaning": "毛发"
+        },
+        {
+          "root": "-y",
+          "meaning": "多…的"
+        }
+      ],
+      "composition": "hair（毛发） + -y → 毛发浓密的、多毛的"
+    },
+    "holder": {
+      "roots": [
+        {
+          "root": "hold",
+          "meaning": "持有、支撑"
+        },
+        {
+          "root": "-er",
+          "meaning": "人或器具"
+        }
+      ],
+      "composition": "hold（持有、支撑） + -er → 持有某物的人 → 持有人，也可指固定物品的支架"
+    },
+    "dealer": {
+      "roots": [
+        {
+          "root": "deal",
+          "meaning": "经营、发牌"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "deal（经营、发牌） + -er → 从事买卖的人 → 经销商，也指牌局中的发牌人"
+    },
+    "waiter": {
+      "roots": [
+        {
+          "root": "wait",
+          "meaning": "侍候、服务"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "wait（侍候、服务） + -er → 在餐桌旁为客人服务的人 → 餐厅服务员"
+    },
+    "bowler": {
+      "roots": [
+        {
+          "root": "bowl",
+          "meaning": "投球、打保龄球"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "bowl（投球、打保龄球） + -er → 板球投球手、打保龄球的人"
+    },
+    "borrower": {
+      "roots": [
+        {
+          "root": "borrow",
+          "meaning": "借入"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "borrow（借入） + -er → 借入钱或物品的人 → 借款人、借用者"
+    },
+    "loser": {
+      "roots": [
+        {
+          "root": "lose",
+          "meaning": "输掉"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "lose（输掉） + -er → 输家、失败者（lose 去掉词尾 e 再加 -er）"
+    },
+    "starter": {
+      "roots": [
+        {
+          "root": "start",
+          "meaning": "开始、启动"
+        },
+        {
+          "root": "-er",
+          "meaning": "人或装置"
+        }
+      ],
+      "composition": "start（开始、启动） + -er → 起跑者、首发队员，也可指启动装置"
+    },
+    "roller": {
+      "roots": [
+        {
+          "root": "roll",
+          "meaning": "滚动"
+        },
+        {
+          "root": "-er",
+          "meaning": "器具"
+        }
+      ],
+      "composition": "roll（滚动） + -er → 能滚动的圆柱形部件 → 滚筒、滚轮"
+    },
+    "beginner": {
+      "roots": [
+        {
+          "root": "begin",
+          "meaning": "开始"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "begin（开始） + -er → 刚开始学某事的人 → 初学者（begin 双写 n 再加 -er）"
+    },
+    "smoker": {
+      "roots": [
+        {
+          "root": "smoke",
+          "meaning": "吸烟"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "smoke（吸烟） + -er → 吸烟者（smoke 去掉词尾 e 再加 -er）"
+    },
+    "jumper": {
+      "roots": [
+        {
+          "root": "jump",
+          "meaning": "跳跃"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "jump（跳跃） + -er → 跳跃者，如 high jumper（跳高运动员）。英式英语中 jumper 另有“套头毛衣”一义"
+    },
+    "cooker": {
+      "roots": [
+        {
+          "root": "cook",
+          "meaning": "烹饪"
+        },
+        {
+          "root": "-er",
+          "meaning": "器具"
+        }
+      ],
+      "composition": "cook（烹饪） + -er → 用来烹饪的设备 → 炉灶、炊具"
+    },
+    "caller": {
+      "roots": [
+        {
+          "root": "call",
+          "meaning": "打电话、拜访"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "call（打电话、拜访） + -er → 打电话的人、来访者"
+    },
+    "pointer": {
+      "roots": [
+        {
+          "root": "point",
+          "meaning": "指向、指出"
+        },
+        {
+          "root": "-er",
+          "meaning": "起某种作用的事物"
+        }
+      ],
+      "composition": "point（指向、指出） + -er → 指示方向或位置的东西 → 指针、指示器，也可指提示"
+    },
+    "boxer": {
+      "roots": [
+        {
+          "root": "box",
+          "meaning": "打拳击"
+        },
+        {
+          "root": "-er",
+          "meaning": "从事某项运动的人"
+        }
+      ],
+      "composition": "box（打拳击） + -er → 拳击手"
+    },
+    "settler": {
+      "roots": [
+        {
+          "root": "settle",
+          "meaning": "定居"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "settle（定居） + -er → 移居到某地并定居的人 → 移民、定居者（settle 去掉词尾 e 再加 -er）"
+    },
+    "trailer": {
+      "roots": [
+        {
+          "root": "trail",
+          "meaning": "跟在后面"
+        },
+        {
+          "root": "-er",
+          "meaning": "具有某种用途的事物"
+        }
+      ],
+      "composition": "trail（跟在后面） + -er → 跟在牵引车后面的车辆 → 拖车、挂车"
+    },
+    "glider": {
+      "roots": [
+        {
+          "root": "glide",
+          "meaning": "滑翔"
+        },
+        {
+          "root": "-er",
+          "meaning": "人或器具"
+        }
+      ],
+      "composition": "glide（滑翔） + -er → 靠滑翔飞行的航空器 → 滑翔机（glide 去掉词尾 e 再加 -er）"
+    },
+    "winger": {
+      "roots": [
+        {
+          "root": "wing",
+          "meaning": "球场边路"
+        },
+        {
+          "root": "-er",
+          "meaning": "在某位置活动的人"
+        }
+      ],
+      "composition": "wing（球场边路） + -er → 在球场边路活动的进攻队员 → 边锋"
+    },
+    "diver": {
+      "roots": [
+        {
+          "root": "dive",
+          "meaning": "潜水、跳水"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "dive（潜水、跳水） + -er → 潜水员、跳水运动员（dive 去掉词尾 e 再加 -er）"
+    },
+    "folder": {
+      "roots": [
+        {
+          "root": "fold",
+          "meaning": "折叠"
+        },
+        {
+          "root": "-er",
+          "meaning": "器具或物品"
+        }
+      ],
+      "composition": "fold（折叠） + -er → 折起来夹放文件的封套 → 文件夹，也指电脑中存放文件的目录"
+    },
+    "challenger": {
+      "roots": [
+        {
+          "root": "challenge",
+          "meaning": "挑战"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "challenge（挑战） + -er → 挑战者（challenge 去掉词尾 e 再加 -er）"
+    },
+    "raider": {
+      "roots": [
+        {
+          "root": "raid",
+          "meaning": "突袭、劫掠"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "raid（突袭、劫掠） + -er → 突袭者、劫掠者"
+    },
+    "weaver": {
+      "roots": [
+        {
+          "root": "weave",
+          "meaning": "织布、编织"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "weave（织布、编织） + -er → 织工、编织者（weave 去掉词尾 e 再加 -er）"
+    },
+    "payer": {
+      "roots": [
+        {
+          "root": "pay",
+          "meaning": "支付"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "pay（支付） + -er → 付款人、支付方"
+    },
+    "breeder": {
+      "roots": [
+        {
+          "root": "breed",
+          "meaning": "繁育"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "breed（繁育） + -er → 繁育动物或培育植物品种的人 → 饲育者、育种者"
+    },
+    "scorer": {
+      "roots": [
+        {
+          "root": "score",
+          "meaning": "得分、记分"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "score（得分、记分） + -er → 得分的选手，也指记分员（score 去掉词尾 e 再加 -er）"
+    },
+    "bearer": {
+      "roots": [
+        {
+          "root": "bear",
+          "meaning": "携带、持有"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "bear（携带、持有） + -er → 携带者、持有人，如票据的持有人"
+    },
+    "robber": {
+      "roots": [
+        {
+          "root": "rob",
+          "meaning": "抢劫"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "rob（抢劫） + -er → 抢劫者、强盗（rob 双写 b 再加 -er）"
+    },
+    "earner": {
+      "roots": [
+        {
+          "root": "earn",
+          "meaning": "赚取"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "earn（赚取） + -er → 挣钱的人，如 high earner（高收入者）"
+    },
+    "sticker": {
+      "roots": [
+        {
+          "root": "stick",
+          "meaning": "粘贴"
+        },
+        {
+          "root": "-er",
+          "meaning": "具有某种用途的事物"
+        }
+      ],
+      "composition": "stick（粘贴） + -er → 可以贴在物体表面的东西 → 贴纸、不干胶标签"
+    },
+    "thriller": {
+      "roots": [
+        {
+          "root": "thrill",
+          "meaning": "使激动、使紧张"
+        },
+        {
+          "root": "-er",
+          "meaning": "引起某种感受的事物"
+        }
+      ],
+      "composition": "thrill（使激动、使紧张） + -er → 使人紧张兴奋的作品 → 惊险小说、惊悚片"
+    },
+    "angler": {
+      "roots": [
+        {
+          "root": "angle",
+          "meaning": "用钩线钓鱼"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "angle（用钩线钓鱼） + -er → 垂钓者（angle 去掉词尾 e 再加 -er）"
+    },
+    "toddler": {
+      "roots": [
+        {
+          "root": "toddle",
+          "meaning": "蹒跚学步"
+        },
+        {
+          "root": "-er",
+          "meaning": "做某事的人"
+        }
+      ],
+      "composition": "toddle（蹒跚学步） + -er → 刚会走路的幼儿（toddle 去掉词尾 e 再加 -er）"
+    },
+    "tanker": {
+      "roots": [
+        {
+          "root": "tank",
+          "meaning": "储液罐"
+        },
+        {
+          "root": "-er",
+          "meaning": "运输工具"
+        }
+      ],
+      "composition": "tank（储液罐） + -er → 装有大容量储罐、运输液体的船或车辆 → 油轮、罐车"
     }
   }
 }
