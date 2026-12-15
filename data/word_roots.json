@@ -85761,10 +85761,10 @@
         },
         {
           "root": "children",
-          "meaning": "儿童（复数）"
+          "meaning": "孩子们"
         }
       ],
-      "composition": "school（学校） + children（儿童（复数）） → 在校上学的孩子们 → 中小学生（schoolchild 的复数）"
+      "composition": "school（学校）+ children（孩子们）→ 中小学生，是 schoolchild 的复数形式"
     },
     "footballer": {
       "roots": [
@@ -86136,7 +86136,7 @@
           "meaning": "状态或行为"
         }
       ],
-      "composition": "forgive（原谅） + -ness → 宽恕、原谅（古英语中由 forgive 的过去分词形式加名词后缀构成）"
+      "composition": "forgive（原谅）+ -ness → 宽恕、原谅"
     },
     "shipment": {
       "roots": [
@@ -86154,15 +86154,19 @@
     "chairmanship": {
       "roots": [
         {
-          "root": "chairman",
-          "meaning": "主席、主持人"
+          "root": "chair",
+          "meaning": "主席职位"
+        },
+        {
+          "root": "man",
+          "meaning": "人"
         },
         {
           "root": "-ship",
           "meaning": "职位或任期"
         }
       ],
-      "composition": "chairman（主席、主持人） + -ship → 主席一职、主席任期"
+      "composition": "chair（主席职位）+ man（人）→ chairman（主席）+ -ship → 主席一职、主席任期"
     },
     "careful": {
       "roots": [
@@ -86526,7 +86530,7 @@
           "meaning": "已知的"
         }
       ],
-      "composition": "un-（不、未） + known（已知的） → 未知的、不为人知的"
+      "composition": "un-（未）+ known（已知的，know 的过去分词）→ 未知的、不为人知的"
     },
     "unlikely": {
       "roots": [
@@ -86548,11 +86552,15 @@
           "meaning": "没有、不"
         },
         {
-          "root": "skilled",
-          "meaning": "有技能的"
+          "root": "skill",
+          "meaning": "技能"
+        },
+        {
+          "root": "-ed",
+          "meaning": "具有…的"
         }
       ],
-      "composition": "un-（没有、不） + skilled（有技能的） → 缺乏专门技能的，也指无需专门技能的工作"
+      "composition": "skill（技能）+ -ed → skilled（有技能的）→ 加 un- 指人缺乏专门技能，或工作无需专门技能"
     },
     "unpublished": {
       "roots": [
@@ -86561,11 +86569,15 @@
           "meaning": "未"
         },
         {
-          "root": "published",
-          "meaning": "已发表的"
+          "root": "publish",
+          "meaning": "发表、出版"
+        },
+        {
+          "root": "-ed",
+          "meaning": "过去分词后缀"
         }
       ],
-      "composition": "un-（未） + published（已发表的） → 未发表的、未出版的"
+      "composition": "publish（发表、出版）+ -ed → published（已发表的）→ 加 un- 表示“未发表的、未出版的”"
     },
     "unfinished": {
       "roots": [
@@ -86574,11 +86586,15 @@
           "meaning": "未"
         },
         {
-          "root": "finished",
-          "meaning": "已完成的"
+          "root": "finish",
+          "meaning": "完成"
+        },
+        {
+          "root": "-ed",
+          "meaning": "过去分词后缀"
         }
       ],
-      "composition": "un-（未） + finished（已完成的） → 尚未完成的"
+      "composition": "finish（完成）+ -ed → finished（已完成的）→ 加 un- 表示“尚未完成的”"
     },
     "unbeaten": {
       "roots": [
@@ -86591,7 +86607,7 @@
           "meaning": "被击败的"
         }
       ],
-      "composition": "un-（未） + beaten（被击败的） → 未被击败的 → 保持不败的"
+      "composition": "un-（未）+ beaten（被击败的，beat 的过去分词）→ 保持不败的"
     },
     "unthinkable": {
       "roots": [
@@ -86797,11 +86813,11 @@
           "meaning": "和平"
         },
         {
-          "root": "-ific",
-          "meaning": "产生…的"
+          "root": "fic",
+          "meaning": "做、使产生"
         }
       ],
-      "composition": "pac（和平） + -ific → 源自拉丁语 pacificus，意为“促成和平的” → 爱好和平的、温和的。the Pacific 指太平洋"
+      "composition": "pac（和平）+ i（连接元音）+ fic（使产生，源自拉丁语 facere）→ 促成和平的 → 爱好和平的、温和的。the Pacific 指太平洋"
     },
     "boredom": {
       "roots": [
