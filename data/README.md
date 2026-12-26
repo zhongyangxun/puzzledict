@@ -118,15 +118,15 @@ node ./script/extract-priority_test_words.js
 
 ## 高频词词根词缀标注
 
-数据：[word_roots.json](./word_roots.json)
+[word_roots.json](./word_roots.json) 覆盖[常用词表](./high_freq_words.json)中的 10,000 个词。标注由 AI 辅助生成，列出各个词素及其含义，也可附上构词说明。
 
-对常用词数据中前 10000 个高频词进行 AI 词根词缀标注，记录每个词的构词成分及其语源含义。其中约 5700 个词有可拆解的词根词缀（收入 `words`），其余功能词、专有名词、基础日耳曼词等无明显词根的词收入 `_meta.checkedNoRoots`。
+数据版本 `3.2.0` 为 100 个此前未标注的词补充了拆解，包括 `daily`、`footballer` 和 `whatever`。目前 `words` 收录 5,854 个已标注的词，`_meta.checkedNoRoots` 收录 4,146 个经检查暂未标注的词。每个高频词只出现在其中一处。
 
 ### 数据说明
 
 数据分为两个顶层字段：
 
-- `_meta`：元信息，包括版本号、总词数、已标注词数，以及已确认无词根（功能词、专有名词等）的词列表 `checkedNoRoots`。
+- `_meta`：元信息，包括标注数据版本 `version`、总词数 `totalWords`、已标注词数 `annotatedWords` 和暂未标注的词列表 `checkedNoRoots`。
 - `words`：标注结果，以单词为键，值包含以下字段：
 
 | 字段          | 含义                                                     | 是否必填 |
@@ -162,7 +162,7 @@ node ./script/extract-priority_test_words.js
 
 CSV 数据：[roots](./roots/)
 
-JSON 数据：[root.json](./roots.json)
+JSON 数据：[roots.json](./roots.json)
 
 数据来源：[Wikipedia: List of Greek and Latin roots in English](https://en.wikipedia.org/wiki/List_of_Greek_and_Latin_roots_in_English)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，归属说明见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md#word-roots-wikipedia)）
 

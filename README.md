@@ -25,7 +25,7 @@ So learning word-roots can deepen our understanding of English words, and improv
 ### Dictionary and translate
 
 - 10,000 high-frequency words are built in locally, allowing for instant lookups
-- The root database covers more than half of all high-frequency words and is continuously expanding
+- [Word-root breakdowns](./data/README.md#高频词词根词缀标注) are available for 5,854 of these words
 - Word lookup results display definitions and phonetic symbols, with support for pronunciation
 - Translation results support pronunciation and copying
 - Both word lookups and translations are cached locally, ensuring rapid response for repeated queries
