@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 import { chromium, expect, test as base } from '@playwright/test';
@@ -74,20 +75,28 @@ async function click(page, read, selector) {
 }
 
 export const test = base.extend({
-  context: async ({}, use) => {
+  context: async ({ headless }, use) => {
     const path = process.env.E2E_EXTENSION_PATH;
-    const local = process.env.E2E_BROWSER === 'chrome';
+    const browser = process.env.E2E_BROWSER;
+    // Windows developers can use their installed Chrome before downloading Chromium.
+    const useChrome =
+      browser === 'chrome' ||
+      (!browser &&
+        !process.env.CI &&
+        process.platform === 'win32' &&
+        !existsSync(chromium.executablePath()));
     const context = await chromium.launchPersistentContext('', {
-      headless: true,
-      channel: local ? 'chrome' : 'chromium',
+      headless,
+      slowMo: headless ? 0 : 250,
+      channel: useChrome ? 'chrome' : 'chromium',
       chromiumSandbox: process.platform === 'win32',
       reducedMotion: 'reduce',
       viewport: { width: 1200, height: 800 },
-      ignoreDefaultArgs: local ? ['--disable-extensions'] : [],
+      ignoreDefaultArgs: useChrome ? ['--disable-extensions'] : [],
       // No outbound traffic even if a browser version misses a route.
       args: [
         '--proxy-server=http://127.0.0.1:1',
-        ...(local
+        ...(useChrome
           ? ['--enable-unsafe-extension-debugging']
           : [
               '--disable-extensions-except=' + path,
@@ -96,7 +105,7 @@ export const test = base.extend({
       ],
     });
     try {
-      if (local) {
+      if (useChrome) {
         // CDP pipe only, temporary Chrome profile. Do not attach to an existing browser.
         const browser = await context.browser().newBrowserCDPSession();
         await browser.send('Extensions.loadUnpacked', { path });
@@ -154,7 +163,15 @@ export const test = base.extend({
     });
     const cdp = await context.newCDPSession(page);
     let readPanel, readLogo;
+    const frames = () =>
+      page.evaluate(
+        () =>
+          new Promise((done) =>
+            requestAnimationFrame(() => requestAnimationFrame(() => done())),
+          ),
+      );
     async function visit() {
+      await page.bringToFront();
       await page.goto(url);
       await page.locator('#puzzledict-panel').waitFor({ state: 'attached' });
       readLogo = await shadow(cdp, '#puzzledict-logo-button');
@@ -169,29 +186,56 @@ export const test = base.extend({
         await input.press('Enter');
       }
       // Measure the actual glyph bounds, not the whole paragraph.
-      const [start, end] = await sample.evaluate((el) => {
+      const { start, end, center } = await sample.evaluate((el) => {
         el.scrollIntoView({ block: 'center', behavior: 'instant' });
         const range = document.createRange();
         range.selectNodeContents(el);
         const rects = [...range.getClientRects()];
         const a = rects[0],
           b = rects.at(-1);
-        return [
-          [a.left + 1, a.top + a.height / 2],
-          [b.right - 1, b.top + b.height / 2],
-        ];
+        // Start inside the first glyph and finish just beyond the last one.
+        // Exact edges can miss the text after device-pixel rounding.
+        return {
+          start: [a.left + 2, a.top + a.height / 2],
+          end: [
+            Math.min(
+              Math.ceil(b.right) + 3,
+              document.documentElement.clientWidth - 1,
+            ),
+            b.top + b.height / 2,
+          ],
+          center: [(a.left + a.right) / 2, a.top + a.height / 2],
+        };
       });
+      const selected = () =>
+        page.evaluate(() => getSelection().toString().trim());
       if (gesture === 'double') {
-        await page.mouse.dblclick((start[0] + end[0]) / 2, start[1]);
-      } else {
-        await page.mouse.move(...start);
-        await page.mouse.down();
-        await page.mouse.move(...end, { steps: 8 });
-        await page.mouse.up();
+        await page.mouse.dblclick(...center);
+        await expect.poll(selected).toBe(text);
+        return;
       }
-      expect(await page.evaluate(() => getSelection().toString().trim())).toBe(
-        text,
-      );
+
+      let needsReset = false;
+      await expect
+        .poll(
+          async () => {
+            // Reposition the caret if Chromium left the first drag incomplete.
+            if (needsReset) await page.mouse.click(...start);
+            needsReset = true;
+            await page.mouse.move(...start);
+            await page.mouse.down();
+            try {
+              await page.mouse.move(...end, { steps: 8 });
+              // Let Chromium apply the final position before mouseup.
+              await frames();
+            } finally {
+              await page.mouse.up();
+            }
+            return selected();
+          },
+          { message: 'Dragged text' },
+        )
+        .toBe(text);
     }
     async function lookup(text, gesture) {
       await select(text, gesture);
@@ -204,13 +248,6 @@ export const test = base.extend({
       expect.poll(async () => (await readPanel(selector))?.text ?? null, {
         message: 'Visible panel text for ' + selector,
       });
-    const frames = () =>
-      page.evaluate(
-        () =>
-          new Promise((done) =>
-            requestAnimationFrame(() => requestAnimationFrame(() => done())),
-          ),
-      );
     try {
       await use({
         calls,
@@ -226,8 +263,10 @@ export const test = base.extend({
         click: (selector) => click(page, readPanel, selector),
         outside: () => page.mouse.click(16, 16),
       });
-      expect(unexpected, 'Unmocked traffic').toEqual([]);
-      expect(replies, 'Unused responses').toHaveLength(0);
+      if (info.errors.length === 0) {
+        expect(unexpected, 'Unmocked traffic').toEqual([]);
+        expect(replies, 'Unused responses').toHaveLength(0);
+      }
     } finally {
       await info.attach('requests.json', {
         contentType: 'application/json',
