@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 import { chromium, expect, test as base } from '@playwright/test';
@@ -76,19 +77,26 @@ async function click(page, read, selector) {
 export const test = base.extend({
   context: async ({ headless }, use) => {
     const path = process.env.E2E_EXTENSION_PATH;
-    const local = process.env.E2E_BROWSER === 'chrome';
+    const browser = process.env.E2E_BROWSER;
+    // Windows developers can use their installed Chrome before downloading Chromium.
+    const useChrome =
+      browser === 'chrome' ||
+      (!browser &&
+        !process.env.CI &&
+        process.platform === 'win32' &&
+        !existsSync(chromium.executablePath()));
     const context = await chromium.launchPersistentContext('', {
       headless,
       slowMo: headless ? 0 : 250,
-      channel: local ? 'chrome' : 'chromium',
+      channel: useChrome ? 'chrome' : 'chromium',
       chromiumSandbox: process.platform === 'win32',
       reducedMotion: 'reduce',
       viewport: { width: 1200, height: 800 },
-      ignoreDefaultArgs: local ? ['--disable-extensions'] : [],
+      ignoreDefaultArgs: useChrome ? ['--disable-extensions'] : [],
       // No outbound traffic even if a browser version misses a route.
       args: [
         '--proxy-server=http://127.0.0.1:1',
-        ...(local
+        ...(useChrome
           ? ['--enable-unsafe-extension-debugging']
           : [
               '--disable-extensions-except=' + path,
@@ -97,7 +105,7 @@ export const test = base.extend({
       ],
     });
     try {
-      if (local) {
+      if (useChrome) {
         // CDP pipe only, temporary Chrome profile. Do not attach to an existing browser.
         const browser = await context.browser().newBrowserCDPSession();
         await browser.send('Extensions.loadUnpacked', { path });

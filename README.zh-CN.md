@@ -91,7 +91,7 @@ npx playwright install --no-shell chromium
 | `npm run test:smoke` | 4 条浏览器用例，覆盖本地查词、短语查词、整句翻译和查词失败后的翻译。                   |
 | `npm run test:e2e`   | 全部浏览器用例。PR 和推送到 `main` 时，GitHub Actions 会运行单元测试和全量浏览器用例。 |
 
-浏览器测试会临时构建扩展并模拟远端接口，无需生产密钥。失败时可在 `test-results/` 查看截图和追踪记录。若要使用本机已安装的 Chrome，可在运行浏览器测试前设置环境变量 `E2E_BROWSER=chrome`，测试会使用独立的临时浏览器配置。
+浏览器测试会临时构建扩展并模拟远端接口，无需生产密钥。失败时可在 `test-results/` 查看截图和追踪记录。Windows 本地缺少 Playwright 配套的 Chromium 时，测试会使用已安装的 Chrome 和独立的临时浏览器配置。也可以设置 `E2E_BROWSER=chrome` 显式选择 Chrome。
 
 发布工作流会在打包前运行全量测试。真实接口可在发布前用发布构建手动联调，查一个不在内置词典中的词，再翻译一个句子。
 

@@ -92,7 +92,7 @@ npx playwright install --no-shell chromium
 | `npm run test:smoke` | Four browser tests for local lookup, phrase lookup, sentence translation, and dictionary fallback.     |
 | `npm run test:e2e`   | All browser tests. GitHub Actions runs these and the unit tests on pull requests and pushes to `main`. |
 
-Browser tests use a temporary extension build and mock the remote APIs, so they need no production credentials. On failure, see the screenshots and traces under `test-results/`. To use an installed Chrome with a temporary profile, set `E2E_BROWSER=chrome` before running a browser test.
+Browser tests use a temporary extension build and mock the remote APIs, so they need no production credentials. On failure, see the screenshots and traces under `test-results/`. If Playwright's Chromium is missing on Windows, local tests use an installed Chrome with a temporary profile. Set `E2E_BROWSER=chrome` to choose Chrome explicitly.
 
 The release workflow runs the full suite before packaging. For a manual check against the real services, use a release build to look up a word outside the bundled dictionary and translate a sentence.
 
