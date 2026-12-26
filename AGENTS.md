@@ -1,8 +1,10 @@
-# Word root annotations
+# AGENTS.md
+
+## Word root annotations
 
 Before creating, editing, or reviewing annotations, read the [word root annotation specification](docs/word-root-annotation-spec.md) in full. Follow it when breaking words down into roots and affixes, explaining morpheme meanings, or writing `composition` entries. These requirements also apply when generating or merging batches of annotations for `data/word_roots.json`.
 
-## Checks after editing annotations
+### Checks after editing annotations
 
 Whenever you modify `data/word_roots.json`, complete all three checks before finishing the task. Update all affected files as part of the same change.
 
@@ -12,7 +14,7 @@ Whenever you modify `data/word_roots.json`, complete all three checks before fin
 
 In your final response, briefly report the validation results and list the files you updated. If the documentation is still accurate, leave it as is and explain why.
 
-# Testing
+## Testing
 
 Before handing off changes, run the tests for the broadest applicable scope.
 
