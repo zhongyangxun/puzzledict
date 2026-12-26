@@ -1,0 +1,191 @@
+import { expect, test } from './extension.js';
+
+const sentence = 'She paused… then left.';
+const query = 'She paused... then left.';
+const translation = '她停顿了一下，然后离开了。';
+const translateCall = ['/translate', { text: query }];
+const lookupCall = (lookup_key) => ['/lookup', { lookup_key }];
+
+test(
+  '双击本地词，显示释义和词根区域，关闭后清除选区',
+  { tag: '@smoke' },
+  async ({ app, page }) => {
+    await app.lookup('interesting', 'double');
+    await app.panel('.word').toBe('interesting');
+    await app.panel('.def-text').toContain('有趣');
+    await app.panel('.phonetic').toMatch(/^\/.+\/$/);
+    await app.panel('.root-item').toMatch(/\S/);
+    await app.panel('.composition').toMatch(/\S/);
+    expect(app.calls).toEqual([]);
+    await app.click('.dict-section .close-btn');
+    await expect(page.locator('#puzzledict-panel')).toHaveCSS(
+      'display',
+      'none',
+    );
+    expect(await page.evaluate(() => getSelection().toString())).toBe('');
+  },
+);
+
+test('选中中文为主的文本或纯数字符号，不显示图标', async ({ app }) => {
+  for (const sample of ['这个 word 的意思', '2026 · ±≈→']) {
+    await app.select(sample);
+    // The extension handles mouseup in a later task. Do not assert before that task.
+    await app.frames();
+    expect(await app.logo()).toBeNull();
+  }
+  expect(app.calls).toEqual([]);
+  expect(app.warmups).toEqual([]);
+  await app.lookup('hello');
+  await app.panel('.word').toBe('hello');
+});
+
+test('不规则动词与变体走本地词库，重新划词会重置面板', async ({ app }) => {
+  await app.lookup('go');
+  await app.panel('.forms-text').toMatch(/过去式 went.*过去分词 gone/);
+  await app.outside();
+  await app.lookup('went');
+  await app.panel('.word').toBe('went');
+  await app.panel('.variant-info').toBe('go 的过去式');
+  await app.panel('.forms-text').toBeNull();
+  expect(app.calls).toEqual([]);
+});
+
+test(
+  '短语先查词典，重新打开网页后命中词典缓存',
+  { tag: '@smoke' },
+  async ({ app }) => {
+    app.reply(200, {
+      word: 'look up',
+      translation: 'v. 查阅',
+      phonetic: '',
+      exchange: '',
+    });
+    for (let i = 0; i < 2; i++) {
+      if (i) await app.visit();
+      await app.lookup('look up');
+      await app.panel('.word').toBe('look up');
+      await app.panel('.def-text').toBe('查阅');
+      expect(app.calls).toEqual([lookupCall('look up')]);
+    }
+  },
+);
+
+test('远端词条保留规范大小写', async ({ app }) => {
+  app.reply(200, {
+    word: 'PuzzleDict',
+    translation: 'n. 示例词典',
+    phonetic: '',
+    exchange: '',
+  });
+  await app.lookup('puzzledict');
+  await app.panel('.word').toBe('PuzzleDict');
+  await app.panel('.def-text').toBe('示例词典');
+  expect(app.calls).toEqual([lookupCall('puzzledict')]);
+});
+
+test(
+  '整句规范化后直接翻译，显示原文、译文和复制按钮，复查读缓存',
+  { tag: '@smoke' },
+  async ({ app }) => {
+    app.reply(200, { query, translation });
+    for (let i = 0; i < 2; i++) {
+      await app.lookup(sentence);
+      await app.panel('.source-text').toBe(query);
+      await app.panel('.translation').toBe(translation);
+      await app.panel('.copy-btn').toContain('复制译文');
+      expect(app.calls).toEqual([translateCall]);
+      await app.click('.translate-section .close-btn');
+    }
+  },
+);
+
+test(
+  '原型词性不符时查接口，404 后切换翻译，复查跳过两个接口',
+  { tag: '@smoke' },
+  async ({ app }) => {
+    app.reply(404, { message: 'Word not found' });
+    app.reply(200, { query: 'bicycled', translation: '骑了自行车' });
+    for (let i = 0; i < 2; i++) {
+      if (i) await app.visit();
+      await app.lookup('bicycled');
+      await app.panel('.translation').toBe('骑了自行车');
+      await app.panel('.word').toBeNull();
+      expect(app.calls).toEqual([
+        lookupCall('bicycled'),
+        ['/translate', { text: 'bicycled' }],
+      ]);
+    }
+  },
+);
+
+test('每日配额耗尽给出提示，允许重试且不缓存错误', async ({ app }) => {
+  app.reply(429, { code: 'DAILY_QUOTA_EXCEEDED' });
+  await app.lookup(sentence);
+  await app
+    .panel('.failed-text-content')
+    .toBe('每日翻译次数已用完，请明天再试');
+  await app.panel('.copy-btn').toBeNull();
+  await app.outside();
+  app.reply(200, { query, translation });
+  await app.lookup(sentence);
+  await app.panel('.translation').toBe(translation);
+  await app.panel('.failed-text-content').toBeNull();
+  expect(app.calls).toEqual([translateCall, translateCall]);
+});
+
+test('兜底译文等于原文时保留查无结果提示，重试仍请求词典', async ({ app }) => {
+  app.reply(404, { message: 'Word not found' });
+  app.reply(200, { query: 'qzsample', translation: ' QZSAMPLE ' });
+  await app.lookup('qzsample');
+  await app.panel('.not-found-text-content').toBe('未找到相关释义');
+  await app.outside();
+  app.reply(200, {
+    word: 'qzsample',
+    translation: 'n. 示例',
+    phonetic: '',
+    exchange: '',
+  });
+  await app.lookup('qzsample');
+  await app.panel('.def-text').toBe('示例');
+  expect(app.calls).toEqual([
+    lookupCall('qzsample'),
+    ['/translate', { text: 'qzsample' }],
+    lookupCall('qzsample'),
+  ]);
+});
+
+test('第二次翻译先返回，旧译文不能覆盖当前结果', async ({ app, context }) => {
+  const pending = Promise.withResolvers();
+  app.defer(() => pending.promise);
+  // Keep both queries in the same panel mode so that stale writes would be visible.
+  app.reply(200, { query: 'café', translation: '咖啡' });
+  try {
+    await app.lookup(sentence);
+    await expect.poll(() => app.calls).toEqual([translateCall]);
+    await app.panel('.loading.mode-translate').not.toBeNull();
+    await app.outside();
+    await app.lookup('café');
+    await app.panel('.translation').toBe('咖啡');
+  } finally {
+    pending.resolve({ status: 200, json: { query, translation } });
+  }
+  // Use the cache write as a completion signal before re-checking the visible UI.
+  const worker = context
+    .serviceWorkers()
+    .find((w) => w.url().endsWith('/background.js'));
+  await expect
+    .poll(() =>
+      worker.evaluate(
+        async (key) =>
+          (await chrome.storage.local.get('translate-cache'))[
+            'translate-cache'
+          ]?.[key]?.translation,
+        query,
+      ),
+    )
+    .toBe(translation);
+  await app.frames();
+  await app.panel('.source-text').toBe('café');
+  await app.panel('.translation').toBe('咖啡');
+  expect(app.calls).toEqual([translateCall, ['/translate', { text: 'café' }]]);
+});

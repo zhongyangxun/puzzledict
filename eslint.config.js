@@ -5,7 +5,7 @@ import globals from 'globals';
 export default [
   // 通用 ignores
   {
-    ignores: ['dist/**', 'node_modules/**', 'data/**'],
+    ignores: ['dist/**', 'node_modules/**', 'data/**', 'test-results/**'],
   },
 
   // 源码：浏览器/扩展环境
@@ -50,6 +50,17 @@ export default [
     rules: {
       'no-unused-vars': ['warn', { argsIgnorePattern: '^_' }],
       'no-undef': 'error',
+    },
+  },
+
+  // Playwright callbacks also run in page and extension contexts.
+  {
+    files: ['test/e2e/**/*.js'],
+    languageOptions: {
+      globals: {
+        ...globals.browser,
+        ...globals.webextensions,
+      },
     },
   },
 
