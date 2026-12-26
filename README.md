@@ -77,6 +77,25 @@ Dark mode - translation
 - ESLint + Prettier: code linting and formatting
 - lint-staged + husky + commitlint: commit-related checks
 
+## Running tests
+
+Install the project dependencies and Playwright's Chromium once.
+
+```sh
+npm ci
+npx playwright install --no-shell chromium
+```
+
+| Command              | Coverage                                                                                               |
+| -------------------- | ------------------------------------------------------------------------------------------------------ |
+| `npm test`           | Unit tests. Also runs from the pre-commit hook.                                                        |
+| `npm run test:smoke` | Four browser tests for local lookup, phrase lookup, sentence translation, and dictionary fallback.     |
+| `npm run test:e2e`   | All browser tests. GitHub Actions runs these and the unit tests on pull requests and pushes to `main`. |
+
+Browser tests use a temporary extension build and mock the remote APIs, so they need no production credentials. On failure, see the screenshots and traces under `test-results/`. To use an installed Chrome with a temporary profile, set `E2E_BROWSER=chrome` before running a browser test.
+
+The release workflow runs the full suite before packaging. For a manual check against the real services, use a release build to look up a word outside the bundled dictionary and translate a sentence.
+
 ## Architecture
 
 **Selecting text**

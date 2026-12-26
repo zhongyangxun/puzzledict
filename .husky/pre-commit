@@ -1,7 +1,9 @@
+set -e
+
 echo "🔍 Running pre-commit hooks..."
 
 # gitleaks 扫描当前的未提交改动，确保没有泄露密钥
-if command -v gitleaks &> /dev/null; then
+if command -v gitleaks >/dev/null 2>&1; then
   echo "🛡️  Checking for secrets..."
   gitleaks protect --staged --verbose
 else
@@ -10,6 +12,7 @@ else
 fi
 
 npx lint-staged
+npm test
 
 echo "✅ Pre-commit hooks completed successfully"
 exit 0

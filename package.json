@@ -15,8 +15,11 @@
     "format": "prettier . --write",
     "format:check": "prettier . --check",
     "log:server": "node scripts/remote-log-server.js",
+    "test": "node --test --test-reporter=dot test/selection-text.js test/verb-forms.js",
     "test:dict-api": "node test/dict-api.js",
+    "test:e2e": "playwright test",
     "test:selection-text": "node --test test/selection-text.js",
+    "test:smoke": "playwright test --grep @smoke",
     "test:verb-forms": "node --test test/verb-forms.js",
     "icons": "node scripts/generate-icons.js"
   },
@@ -43,6 +46,7 @@
   "devDependencies": {
     "@commitlint/cli": "^20.5.3",
     "@commitlint/config-conventional": "^20.5.3",
+    "@playwright/test": "1.66.1",
     "@rollup/plugin-replace": "^6.0.3",
     "@rollup/plugin-terser": "^1.0.0",
     "csv-parse": "^6.2.1",
