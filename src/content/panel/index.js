@@ -41,6 +41,8 @@ const VALID_POS_TAGS = new Set([
 
 const ATTR_PRONUNCIATION = 'data-pronunciation';
 
+const SUPPLEMENTAL_DEFINITION_LIMIT = 3;
+
 // 内容区至少保留约 3 行文本（padding-top 12 + 3 × 22.75）
 const MIN_CONTENT_HEIGHT = 80;
 
@@ -344,10 +346,10 @@ export default class Panel {
     return this;
   }
 
-  processTranslation(translation, lineLimit = 3) {
-    const lines = translation.split('\n');
+  processTranslation(translation, lineLimit) {
+    const lines = translation.split('\n', lineLimit);
 
-    return lines.slice(0, lineLimit).map((line) => {
+    return lines.map((line) => {
       const spaceIndex = line.indexOf(' ');
 
       if (spaceIndex === -1) {
@@ -458,7 +460,12 @@ export default class Panel {
         ? this.processTranslation(translation)
         : [];
       if (supplementalTranslation) {
-        translations.push(...this.processTranslation(supplementalTranslation));
+        translations.push(
+          ...this.processTranslation(
+            supplementalTranslation,
+            SUPPLEMENTAL_DEFINITION_LIMIT,
+          ),
+        );
       }
       const forms = verbFormsForLookup({
         word,

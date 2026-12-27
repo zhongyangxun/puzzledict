@@ -150,9 +150,9 @@ const variantNames = [
   '复数',
 ].join('|');
 const variantSeparator = /\s*[和与/／]\s*/;
-// 匹配独立的词形说明，例如 "say的过去式和过去分词"。
+// 匹配独立的词形说明，词典有时省略“的”，例如 "bind过去式和过去分词"。
 const variantLineReg = new RegExp(
-  `^([a-zA-Z]+)\\s*的\\s*((?:${variantNames})(?:${variantSeparator.source}(?:${variantNames}))*)$`,
+  `^([a-zA-Z]+)\\s*的?\\s*((?:${variantNames})(?:${variantSeparator.source}(?:${variantNames}))*)$`,
 );
 
 function cleanTranslation(translation) {
