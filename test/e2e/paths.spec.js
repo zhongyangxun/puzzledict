@@ -47,7 +47,107 @@ test('不规则动词与变体走本地词库，重新划词会重置面板', as
   await app.panel('.word').toBe('went');
   await app.panel('.variant-info').toBe('go 的过去式');
   await app.panel('.forms-text').toBeNull();
+  await app.panel('.def-row:nth-child(3) .def-text').toBeNull();
   expect(app.calls).toEqual([]);
+});
+
+test('本地缺词或清洗后无释义时，只借用原型中匹配的词性', async ({ app }) => {
+  const cases = [
+    ['meant', 'mean 的过去式/过去分词', 'vt.', '意谓', 'vi.'],
+    ['stuck', 'stick 的过去式/过去分词', 'vt.', '插进', 'vi.'],
+    ['leaves', 'leaf 的复数形式', 'n.', '树叶', null],
+  ];
+  for (const [word, hint, firstPos, gloss, secondPos] of cases) {
+    await app.lookup(word);
+    await app.panel('.word').toBe(word);
+    await app.panel('.variant-info').toBe(hint);
+    await app.panel('.def-row:nth-child(1) .pos-label').toBe(firstPos);
+    await app.panel('.def-row:nth-child(1) .def-text').toContain(gloss);
+    await app.panel('.def-row:nth-child(2) .pos-label').toBe(secondPos);
+    await app.panel('.def-row:nth-child(3) .def-text').toBeNull();
+    if (word === 'stuck') await app.panel('.phonetic').toBe('/stʌk/');
+    await app.outside();
+  }
+  await app.lookup('mean');
+  await app.panel('.def-row:nth-child(1) .pos-label').toBe('a.');
+  expect(app.calls).toEqual([]);
+});
+
+test('保留变体自身释义，并从原型补充缺失的词性', async ({ app }) => {
+  const cases = [
+    ['written', '书面的, 写成文字的', 2, '书写'],
+    ['said', '上述的', 2, '说, 讲'],
+    ['closed', '关闭的, 限于少数人的', 3, '关, 结束'],
+  ];
+  for (const [word, adjective, verbRow, verb] of cases) {
+    await app.lookup(word);
+    await app.panel('.def-row:nth-child(1) .pos-label').toBe('a.');
+    await app.panel('.def-row:nth-child(1) .def-text').toBe(adjective);
+    if (word === 'closed') {
+      await app.panel('.def-row:nth-child(2) .def-text').toContain('关闭指令');
+    }
+    await app.panel(`.def-row:nth-child(${verbRow}) .pos-label`).toBe('vt.');
+    await app.panel(`.def-row:nth-child(${verbRow}) .def-text`).toContain(verb);
+    await app
+      .panel(`.def-row:nth-child(${verbRow + 1}) .pos-label`)
+      .toBe('vi.');
+    await app.panel(`.def-row:nth-child(${verbRow + 2}) .def-text`).toBeNull();
+    await app.outside();
+  }
+  await app.lookup('harder');
+  await app.panel('.def-row:nth-child(1) .def-text').toContain('更难的');
+  await app.panel('.def-row:nth-child(2) .pos-label').toBe('adv.');
+  await app.panel('.def-row:nth-child(3) .def-text').toBeNull();
+  await app.outside();
+  await app.lookup('found');
+  await app.panel('.def-row:nth-child(1) .def-text').toBe('建立, 创立, 铸造');
+  await app.panel('.def-row:nth-child(2) .def-text').toBeNull();
+  expect(app.calls).toEqual([]);
+});
+
+test('词形提示采用原型确认后的去重结果，与是否补充释义无关', async ({
+  app,
+}) => {
+  await app.lookup('programming');
+  await app.panel('.variant-info').toBe('program 的现在分词');
+  await app.panel('.def-row:nth-child(1) .pos-label').toBe('n.');
+  await app.panel('.def-row:nth-child(3) .pos-label').toBe('vt.');
+
+  await app.outside();
+  await app.lookup('ruined');
+  await app.panel('.variant-info').toBe('ruine 的过去式/过去分词');
+  await app.panel('.def-text').toBe('毁灭的, 没落的, 荒废的');
+  await app.panel('.def-row:nth-child(2) .def-text').toBeNull();
+  expect(app.calls).toEqual([]);
+});
+
+test('远端及缓存中的词形说明与面板提示重复时只显示一次', async ({ app }) => {
+  app.reply(200, {
+    word: 'bicycled',
+    translation: 'bicycle 的过去分词和过去式',
+    phonetic: '',
+    exchange: '0:bicycle/1:pd',
+  });
+  for (let i = 0; i < 2; i++) {
+    if (i) await app.visit();
+    await app.lookup('bicycled');
+    await app.panel('.variant-info').toBe('bicycle 的过去式/过去分词');
+    await app.panel('.def-text').toBeNull();
+    expect(app.calls).toEqual([lookupCall('bicycled')]);
+  }
+});
+
+test('远端词形说明与面板提示不同则保留', async ({ app }) => {
+  app.reply(200, {
+    word: 'bicycled',
+    translation: 'bicycle 的过去式',
+    phonetic: '',
+    exchange: '0:bicycle/1:p',
+  });
+  await app.lookup('bicycled');
+  await app.panel('.variant-info').toBe('bicycle 的过去式/过去分词');
+  await app.panel('.def-text').toBe('bicycle 的过去式');
+  expect(app.calls).toEqual([lookupCall('bicycled')]);
 });
 
 test(

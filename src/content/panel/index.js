@@ -453,8 +453,13 @@ export default class Panel {
   }) {
     this.#wordEl.textContent = word;
     if (definition) {
-      const { phonetic, translation } = definition;
-      const translations = this.processTranslation(translation);
+      const { phonetic, translation, supplementalTranslation } = definition;
+      const translations = translation
+        ? this.processTranslation(translation)
+        : [];
+      if (supplementalTranslation) {
+        translations.push(...this.processTranslation(supplementalTranslation));
+      }
       const forms = verbFormsForLookup({
         word,
         exchange: definition.exchange,
@@ -467,7 +472,7 @@ export default class Panel {
       this.#definitionSectionEl.innerHTML = this.generateDefSectionHTML(rows);
       this.#phoneticEl.textContent = phoneticText;
 
-      if (variantInfo && !forms) {
+      if (variantInfo && (!forms || !translation)) {
         const { exchangeWord, typeNames } = variantInfo;
         this.#variantInfoEl.textContent = `${exchangeWord} 的${typeNames.join('/')}`;
       } else {

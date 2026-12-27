@@ -1,3 +1,5 @@
+import { VERB_POS_TAGS } from './verb-forms.js';
+
 /** ECDict `exchange` 字段 type → 中文名（与 data/README 一致） */
 export const EXCHANGES = {
   0: { name: '原型' },
@@ -11,61 +13,65 @@ export const EXCHANGES = {
   1: { name: '拼写变体' },
 };
 
-const verbExchanges = new Set(['p', 'd', 'i', '3']);
-const nounExchanges = new Set(['s']);
-const adjExchanges = new Set(['r', 't']);
+const nounTags = new Set(['n.', 'pl.']);
+const adjectiveTags = new Set(['a.', 's.a.', 'pl.a.', 'adj.']);
+const degreeGroups = ['adjective', 'adverb'];
+const posByExchange = {
+  p: ['verb'],
+  d: ['verb'],
+  i: ['verb'],
+  3: ['verb'],
+  s: ['noun'],
+  r: degreeGroups,
+  t: degreeGroups,
+};
 
-const VERB_POS_TAGS = new Set(['v.', 'vi.', 'vt.', 'vi.vt.', 'vt.vi.', 'aux.']);
-const NOUN_POS_TAGS = new Set(['n.', 'pl.']);
-const ADJ_POS_TAGS = new Set(['a.', 's.a.', 'pl.a.', 'adj.']);
+function getPosGroup(line) {
+  const pos = line.trim().split(/\s+/, 1)[0];
+  if (VERB_POS_TAGS.has(pos)) return 'verb';
+  if (nounTags.has(pos)) return 'noun';
+  if (adjectiveTags.has(pos)) return 'adjective';
+  if (pos === 'adv.') return 'adverb';
+  return null;
+}
 
-// remove parts of speech from the variant information if they are not present in the definition.
-export function filterVariantInfo(definition, variantInfo) {
-  if (!definition || !variantInfo) return null;
+export function confirmVariantInfo(variantInfo, base, word) {
+  if (!base?.exchange) return null;
 
-  const definitionLines = definition.translation.split('\n');
-  const posList = definitionLines.map((line) => line.split('.')[0] + '.');
-  let allowVerb = false;
-  let allowNoun = false;
-  let allowAdj = false;
-  for (const pos of posList) {
-    if (!allowVerb && VERB_POS_TAGS.has(pos)) {
-      allowVerb = true;
-    }
-    if (!allowNoun && NOUN_POS_TAGS.has(pos)) {
-      allowNoun = true;
-    }
-    if (!allowAdj && ADJ_POS_TAGS.has(pos)) {
-      allowAdj = true;
-    }
-
-    if (allowVerb && allowNoun && allowAdj) {
-      return variantInfo;
-    }
-  }
-
-  const typeSet = new Set(variantInfo.types);
-
-  typeSet.forEach((type) => {
-    if (
-      (!allowVerb && verbExchanges.has(type)) ||
-      (!allowNoun && nounExchanges.has(type)) ||
-      (!allowAdj && adjExchanges.has(type))
-    ) {
-      typeSet.delete(type);
-    }
-  });
-
-  if (typeSet.size === 0) {
-    return null;
-  }
-
-  const newTypes = Array.from(typeSet);
-  const newTypeNames = newTypes.map((type) => EXCHANGES[type]?.name);
+  // 反向索引可能合并多个原型的标记，只采用当前原型明确记录的词形关系。
+  const confirmedTypes = new Set(
+    base.exchange
+      .split('/')
+      .map((item) => item.split(':'))
+      .filter(([type, form]) => form === word && Object.hasOwn(EXCHANGES, type))
+      .map(([type]) => type),
+  );
+  const types = [
+    ...new Set(variantInfo.types.filter((type) => confirmedTypes.has(type))),
+  ];
+  if (!types.length) return null;
 
   return {
     ...variantInfo,
-    types: newTypes,
-    typeNames: newTypeNames,
+    types,
+    typeNames: types.map((type) => EXCHANGES[type].name),
   };
+}
+
+export function filterBaseTranslation(
+  translation,
+  types,
+  localTranslation = '',
+) {
+  const allowedGroups = new Set(
+    types.flatMap((type) => posByExchange[type] ?? []),
+  );
+  const existingGroups = new Set(localTranslation.split('\n').map(getPosGroup));
+  return translation
+    .split('\n')
+    .filter((line) => {
+      const pos = getPosGroup(line);
+      return allowedGroups.has(pos) && !existingGroups.has(pos);
+    })
+    .join('\n');
 }
