@@ -1,6 +1,10 @@
 import { initLogger } from './remote-log-client.js';
 import { FORCE_API } from '../lib/build-env.js';
-import { EXCHANGES, filterVariantInfo } from '../lib/exchanges.js';
+import {
+  EXCHANGES,
+  confirmVariantInfo,
+  filterBaseTranslation,
+} from '../lib/exchanges.js';
 import {
   PRECONNECT,
   QUERY_DICT,
@@ -141,24 +145,26 @@ async function loadReverseIndexImpl() {
   return reverseIndex;
 }
 
+const variantNames = [
+  ...Object.values(EXCHANGES).map((x) => x.name),
+  '复数',
+].join('|');
+const variantSeparator = /\s*[和与/／]\s*/;
+// 匹配独立的词形说明，例如 "say的过去式和过去分词"。
+const variantLineReg = new RegExp(
+  `^([a-zA-Z]+)\\s*的\\s*((?:${variantNames})(?:${variantSeparator.source}(?:${variantNames}))*)$`,
+);
+
 function cleanTranslation(translation) {
-  const variants = [
-    ...new Set([...Object.values(EXCHANGES).map((x) => x.name), '复数']),
-  ];
-  // 匹配变体信息释义行
-  // 例如释义行："say的过去式和过去分词"
-  const variantLineReg = new RegExp(
-    `^[a-zA-Z]+的(${variants.join('|')})(和(${variants.join('|')}))?$`,
-  );
   // 匹配变体信息在释义行中的情况
   // 例如释义行："v. 承认；认出；辨别（recognise的过去分词）"
   const variantWithBracketReg = new RegExp(
-    `（[a-zA-Z]+的[^）]*[${variants.join('|')}].*?）`,
+    `（[a-zA-Z]+的[^）]*[${variantNames}].*?）`,
   );
 
   const result = [];
   translation.split('\n').forEach((line) => {
-    const variant = line.match(variantLineReg)?.[0];
+    const variant = variantLineReg.test(line.trim());
     const variantWithBracket = line.match(variantWithBracketReg)?.[0];
     if (variant) {
       // 滤去变体信息释义行
@@ -177,12 +183,27 @@ function cleanTranslation(translation) {
   return result.join('\n');
 }
 
-function cleanDefinition(definition) {
+function duplicatesVariantHint(translation, variantInfo) {
+  if (!variantInfo) return false;
+  const match = translation.trim().match(variantLineReg);
+  if (!match || match[1] !== variantInfo.exchangeWord) return false;
+  const names = new Set(match[2].split(variantSeparator));
+  return (
+    names.size === variantInfo.typeNames.length &&
+    variantInfo.typeNames.every((name) => names.has(name))
+  );
+}
+
+function cleanDefinition(definition, variantInfo) {
   if (!definition) return null;
 
   const { translation } = definition;
-  let newTranslation = cleanTranslation(translation);
-  if (newTranslation && newTranslation !== translation) {
+  const cleaned = cleanTranslation(translation).trim();
+  // 远端只有词形说明时保留原文，除非面板已有相同的提示。
+  const newTranslation =
+    cleaned ||
+    (duplicatesVariantHint(translation, variantInfo) ? '' : translation);
+  if (newTranslation !== translation) {
     return {
       ...definition,
       translation: newTranslation,
@@ -204,7 +225,6 @@ async function handleQueryDictionary(text) {
 
   let lookupKey = text;
   let definition = dict[lookupKey];
-  let variantInfo = null;
   let errMessage = '';
 
   if (!definition) {
@@ -212,11 +232,11 @@ async function handleQueryDictionary(text) {
     definition = dict[lookupKey];
   }
 
-  // 查询变体信息
-  variantInfo = reverseIndex[lookupKey];
-
-  // 获取原型词
-  const exchangeWord = variantInfo?.exchangeWord ?? lookupKey;
+  const indexedVariant = reverseIndex[lookupKey];
+  const exchangeWord = indexedVariant?.exchangeWord ?? lookupKey;
+  const base = exchangeWord !== lookupKey ? dict[exchangeWord] : null;
+  const variantInfo =
+    base && confirmVariantInfo(indexedVariant, base, lookupKey);
 
   // 逐级降级查找（不用 else if，避免中间层失败时跳过后续降级路径）
   // 1. 本地词库直接命中
@@ -225,39 +245,26 @@ async function handleQueryDictionary(text) {
   // 4. 查询兜底翻译缓存
   // 5. 请求远程词典 API
   // 6. 有道翻译兜底
-  if (definition) {
-    // 清洗`translation` 中可能包含的变体信息（变体信息应只由 `variantInfo` 提供）
-    const { translation } = definition;
-    let newTranslation = cleanTranslation(translation);
-    // 如果清洗后，`translation` 为空，则尝试使用原型词的 `translation`
-    if (!newTranslation && variantInfo) {
-      const exchangeWordDefinition = dict[exchangeWord];
-      if (exchangeWordDefinition) {
-        newTranslation = exchangeWordDefinition.translation;
-      }
-    }
-    // `newTranslation` 不为空，且与原`translation` 不同，则更新`translation`
-    if (newTranslation && newTranslation !== translation) {
-      definition = {
-        ...definition,
-        translation: newTranslation,
-      };
-    }
-  }
+  const localEntry = definition;
+  const localTranslation = localEntry?.translation
+    ? cleanTranslation(localEntry.translation).trim()
+    : '';
+  definition = localTranslation
+    ? { ...localEntry, translation: localTranslation }
+    : null;
 
-  // 本地词库未命中，尝试使用原型词的本地释义
-  if (!definition && variantInfo) {
-    definition = dict[exchangeWord];
-
-    if (definition) {
-      // 如果这里能查询到定义，意味着面板需要展示该词为其原型词某种词性的变体
-      // 需要检查词典原型词释义中是否有该词性
-      // 例如 bicycled 为 bicyle 的过去式，但本地词典 bicycle 的释义中没有动词词性，则不能用该释义
-      variantInfo = filterVariantInfo(definition, variantInfo);
-
-      // 如原型释义中没有该词性，则不能使用该释义
-      if (!variantInfo) {
-        definition = null;
+  // 只从原型补充词形关系允许、且变体自身缺少的词性。
+  if (variantInfo && base.translation) {
+    const translation = filterBaseTranslation(
+      base.translation,
+      variantInfo.types,
+      localTranslation,
+    );
+    if (translation) {
+      if (definition) {
+        definition.supplementalTranslation = translation;
+      } else {
+        definition = { ...(localEntry ?? base), translation };
       }
     }
   }
@@ -268,7 +275,7 @@ async function handleQueryDictionary(text) {
       try {
         definition = await getDictCache(text);
         if (definition) {
-          definition = cleanDefinition(definition);
+          definition = cleanDefinition(definition, variantInfo);
         }
       } catch (err) {
         // 缓存仅用于优化，读取失败时不影响后续步骤
@@ -323,7 +330,7 @@ async function handleQueryDictionary(text) {
     }
 
     if (definition) {
-      definition = cleanDefinition(definition);
+      definition = cleanDefinition(definition, variantInfo);
     }
   }
 
