@@ -1,4 +1,4 @@
-import { rmSync } from 'fs';
+import { readFileSync, rmSync } from 'fs';
 
 import replace from '@rollup/plugin-replace';
 import terser from '@rollup/plugin-terser';
@@ -88,7 +88,13 @@ export default [
             src: 'popup.html',
             dest: 'dist',
             transform: (contents) => {
-              const html = contents.toString();
+              const { version } = JSON.parse(
+                readFileSync('manifest.json', 'utf8'),
+              );
+              const popupVersion = version.split('.').slice(0, 2).join('.');
+              const html = contents
+                .toString()
+                .replace('__EXTENSION_VERSION__', () => popupVersion);
               return html.replace(
                 /(<style>)([\s\S]*?)(<\/style>)/g,
                 (_, open, css, close) => open + injectTokens(css) + close,
@@ -129,7 +135,11 @@ export default [
         preventAssignment: true,
       }),
       terserPlugin,
-      watchFilesPlugin(['popup.html', 'src/shared/tokens.css']),
+      watchFilesPlugin([
+        'manifest.json',
+        'popup.html',
+        'src/shared/tokens.css',
+      ]),
     ],
   },
 ];
