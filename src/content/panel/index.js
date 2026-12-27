@@ -6,6 +6,7 @@ import {
 import { createShadowHost } from '../../lib/shadow-host.js';
 import { detectDarkMode, initThemeObserver } from '../../lib/theme.js';
 import {
+  COMBINED_VERB_POS_PREFIX,
   formatIrregularVerbForms,
   verbFormsForLookup,
   withVerbFormRow,
@@ -350,6 +351,14 @@ export default class Panel {
     const lines = translation.split('\n', lineLimit);
 
     return lines.map((line) => {
+      const combinedPos = line.match(COMBINED_VERB_POS_PREFIX)?.[0];
+      if (combinedPos) {
+        return {
+          pos: combinedPos,
+          text: line.slice(combinedPos.length).trimStart(),
+        };
+      }
+
       const spaceIndex = line.indexOf(' ');
 
       if (spaceIndex === -1) {
@@ -374,7 +383,7 @@ export default class Panel {
           const spacer = rows[index - 1].pos;
           return `
       <div class="forms-row">
-        <div class="pos-label">${spacer}</div>
+        <div class="pos-label">${escapeFormLabel(spacer)}</div>
         <div class="forms-text">${escapeFormLabel(row.text)}</div>
       </div>
     `;
@@ -383,7 +392,7 @@ export default class Panel {
         const { pos, text } = row;
         return `
       <div class="def-row">
-        ${pos && `<div class="pos-label">${pos}</div>`}
+        ${pos && `<div class="pos-label">${escapeFormLabel(pos)}</div>`}
         <div class="def-text">${text}</div>
       </div>
     `;

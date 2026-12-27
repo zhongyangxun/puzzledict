@@ -7,6 +7,9 @@ export const VERB_POS_TAGS = new Set([
   'aux.',
 ]);
 
+export const COMBINED_VERB_POS_PREFIX =
+  /^(?:vt\.\s*&\s*vi\.|vi\.\s*&\s*vt\.)(?=\s|$)/;
+
 const parseExchange = (exchange) => {
   const past = [];
   const participle = [];
@@ -41,7 +44,7 @@ const isAnotherWordsInflection = (word, variantLemma, lemmas, forms) => {
   return true;
 };
 
-const predictableForms = (word) => {
+export const predictablePastForms = (word) => {
   const w = word.toLowerCase();
   const forms = new Set([`${w}ed`]);
 
@@ -96,7 +99,7 @@ export const verbFormsForLookup = ({ word, exchange, variantLemma }) => {
     return null;
   }
 
-  const predictable = predictableForms(word);
+  const predictable = predictablePastForms(word);
   const allPredictable = [...past, ...participle].every((value) =>
     predictable.has(value.toLowerCase()),
   );
@@ -126,7 +129,10 @@ export const withVerbFormRow = (lines, formsLabel) => {
 
   let lastVerbIndex = -1;
   for (let i = 0; i < lines.length; i++) {
-    if (VERB_POS_TAGS.has(lines[i].pos)) lastVerbIndex = i;
+    const { pos } = lines[i];
+    if (VERB_POS_TAGS.has(pos) || COMBINED_VERB_POS_PREFIX.test(pos)) {
+      lastVerbIndex = i;
+    }
   }
   if (lastVerbIndex === -1) return rows;
 
