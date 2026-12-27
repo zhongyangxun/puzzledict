@@ -1,9 +1,9 @@
 import { initLogger } from './remote-log-client.js';
 import { FORCE_API } from '../lib/build-env.js';
 import {
-  EXCHANGES,
   confirmVariantInfo,
   filterBaseTranslation,
+  normalizeDefinition,
 } from '../lib/exchanges.js';
 import {
   PRECONNECT,
@@ -145,73 +145,6 @@ async function loadReverseIndexImpl() {
   return reverseIndex;
 }
 
-const variantNames = [
-  ...Object.values(EXCHANGES).map((x) => x.name),
-  '复数',
-].join('|');
-const variantSeparator = /\s*[和与/／]\s*/;
-// 匹配独立的词形说明，词典有时省略“的”，例如 "bind过去式和过去分词"。
-const variantLineReg = new RegExp(
-  `^([a-zA-Z]+)\\s*的?\\s*((?:${variantNames})(?:${variantSeparator.source}(?:${variantNames}))*)$`,
-);
-
-function cleanTranslation(translation) {
-  // 匹配变体信息在释义行中的情况
-  // 例如释义行："v. 承认；认出；辨别（recognise的过去分词）"
-  const variantWithBracketReg = new RegExp(
-    `（[a-zA-Z]+的[^）]*[${variantNames}].*?）`,
-  );
-
-  const result = [];
-  translation.split('\n').forEach((line) => {
-    const variant = variantLineReg.test(line.trim());
-    const variantWithBracket = line.match(variantWithBracketReg)?.[0];
-    if (variant) {
-      // 滤去变体信息释义行
-      return;
-    }
-
-    let newLine = line;
-
-    if (variantWithBracket) {
-      // 滤去变体信息
-      newLine = line.replace(variantWithBracket, '');
-    }
-
-    result.push(newLine);
-  });
-  return result.join('\n');
-}
-
-function duplicatesVariantHint(translation, variantInfo) {
-  if (!variantInfo) return false;
-  const match = translation.trim().match(variantLineReg);
-  if (!match || match[1] !== variantInfo.exchangeWord) return false;
-  const names = new Set(match[2].split(variantSeparator));
-  return (
-    names.size === variantInfo.typeNames.length &&
-    variantInfo.typeNames.every((name) => names.has(name))
-  );
-}
-
-function cleanDefinition(definition, variantInfo) {
-  if (!definition) return null;
-
-  const { translation } = definition;
-  const cleaned = cleanTranslation(translation).trim();
-  // 远端只有词形说明时保留原文，除非面板已有相同的提示。
-  const newTranslation =
-    cleaned ||
-    (duplicatesVariantHint(translation, variantInfo) ? '' : translation);
-  if (newTranslation !== translation) {
-    return {
-      ...definition,
-      translation: newTranslation,
-    };
-  }
-  return definition;
-}
-
 async function handleQueryDictionary(text) {
   const [dict, reverseIndex] = await Promise.all([
     loadDict(),
@@ -235,7 +168,7 @@ async function handleQueryDictionary(text) {
   const indexedVariant = reverseIndex[lookupKey];
   const exchangeWord = indexedVariant?.exchangeWord ?? lookupKey;
   const base = exchangeWord !== lookupKey ? dict[exchangeWord] : null;
-  const variantInfo =
+  const confirmedVariant =
     base && confirmVariantInfo(indexedVariant, base, lookupKey);
 
   // 逐级降级查找（不用 else if，避免中间层失败时跳过后续降级路径）
@@ -246,37 +179,39 @@ async function handleQueryDictionary(text) {
   // 5. 请求远程词典 API
   // 6. 有道翻译兜底
   const localEntry = definition;
-  const localTranslation = localEntry?.translation
-    ? cleanTranslation(localEntry.translation).trim()
-    : '';
-  definition = localTranslation
-    ? { ...localEntry, translation: localTranslation }
+  const local = localEntry?.translation
+    ? normalizeDefinition(localEntry, confirmedVariant, lookupKey, {
+        local: true,
+        getLocalBase: (lemma) => dict[lemma],
+      })
     : null;
+  const localTranslation = local?.definition.translation ?? '';
+  let variantInfo = local?.variantInfo ?? confirmedVariant;
+  definition = localTranslation ? local.definition : null;
 
   // 只从原型补充词形关系允许、且变体自身缺少的词性。
-  if (variantInfo && base.translation) {
+  if (confirmedVariant && base.translation) {
     const translation = filterBaseTranslation(
       base.translation,
-      variantInfo.types,
+      confirmedVariant.types,
       localTranslation,
     );
     if (translation) {
       if (definition) {
-        definition.supplementalTranslation = translation;
+        definition = { ...definition, supplementalTranslation: translation };
       } else {
         definition = { ...(localEntry ?? base), translation };
       }
     }
   }
 
+  const hasLocalDefinition = Boolean(definition);
+
   // 查询词典 API 缓存
   if (!definition) {
     if (!FORCE_API) {
       try {
         definition = await getDictCache(text);
-        if (definition) {
-          definition = cleanDefinition(definition, variantInfo);
-        }
       } catch (err) {
         // 缓存仅用于优化，读取失败时不影响后续步骤
         console.error('读取词典缓存失败', err);
@@ -328,10 +263,14 @@ async function handleQueryDictionary(text) {
     } else {
       errMessage = message;
     }
+  }
 
-    if (definition) {
-      definition = cleanDefinition(definition, variantInfo);
-    }
+  if (definition && !hasLocalDefinition) {
+    ({ definition, variantInfo } = normalizeDefinition(
+      definition,
+      variantInfo,
+      lookupKey,
+    ));
   }
 
   // 兜底：有道翻译。缓存与回声判断由 handleTranslateSentence 负责

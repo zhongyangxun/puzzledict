@@ -161,6 +161,24 @@ test('本地词形说明省略“的”时，只显示标准词形提示', async
   expect(app.calls).toEqual([]);
 });
 
+test('本地变体移除词形括注并保留释义中的中文括注', async ({ app }) => {
+  await app.lookup('policing');
+  await app.panel('.variant-info').toBe('police 的现在分词');
+  await app
+    .panel('.def-text')
+    .toBe('（警察、军队等）巡查; 维护治安; （委员会等）监督; 管制');
+
+  await app.outside();
+  await app.lookup('promised');
+  await app.panel('.def-row:nth-child(1) .pos-label').toBe('vt.& vi.');
+  await app.panel('.def-row:nth-child(1) .def-text').toBe('承诺; 允诺; 答应');
+
+  await app.outside();
+  await app.lookup('changing');
+  await app.panel('.def-text').toBe('交换；兑换；改变');
+  expect(app.calls).toEqual([]);
+});
+
 test('远端词形说明与面板提示不同则保留', async ({ app }) => {
   app.reply(200, {
     word: 'bicycled',
@@ -172,6 +190,131 @@ test('远端词形说明与面板提示不同则保留', async ({ app }) => {
   await app.panel('.variant-info').toBe('bicycle 的过去式/过去分词');
   await app.panel('.def-text').toBe('bicycle 的过去式');
   expect(app.calls).toEqual([lookupCall('bicycled')]);
+});
+
+test('远端变体首次查询和缓存复查都显示词形提示及纯释义', async ({ app }) => {
+  app.reply(200, {
+    word: 'cached',
+    translation: 'v. 贮藏起来；隐藏起来（cache 的过去分词形式）',
+    phonetic: '',
+    exchange: '0:cach/1:pd/p:cached',
+  });
+  for (let i = 0; i < 2; i++) {
+    if (i) await app.visit();
+    await app.lookup('cached');
+    await app.panel('.word').toBe('cached');
+    await app.panel('.pos-label').toBe('v.');
+    await app.panel('.def-text').toBe('贮藏起来；隐藏起来');
+    await app.panel('.variant-info').toBe('cache 的过去式/过去分词');
+    await app.panel('.forms-text').toBeNull();
+    expect(app.calls).toEqual([lookupCall('cached')]);
+  }
+});
+
+test('无本地索引和远端词形字段时保留原文释义', async ({ app }) => {
+  app.reply(200, {
+    word: 'backslid',
+    translation: 'backslide的过去式',
+    phonetic: '',
+    exchange: '',
+  });
+  await app.lookup('backslid');
+  await app.panel('.def-text').toBe('backslide的过去式');
+  await app.panel('.variant-info').toBeNull();
+  expect(app.calls).toEqual([lookupCall('backslid')]);
+});
+
+test('只移除半角括号内的词形说明', async ({ app }) => {
+  app.reply(200, {
+    word: 'cajoled',
+    translation:
+      'v. （用甜言蜜语、虚假诺言等）劝诱, 哄骗( cajole的过去式和过去分词 ); 勾引',
+    phonetic: '',
+    exchange: '0:cajole/1:pd',
+  });
+  await app.lookup('cajoled');
+  await app
+    .panel('.def-text')
+    .toBe('（用甜言蜜语、虚假诺言等）劝诱, 哄骗; 勾引');
+  await app.panel('.variant-info').toBe('cajole 的过去式/过去分词');
+  expect(app.calls).toEqual([lookupCall('cajoled')]);
+});
+
+test('远端词形说明有冲突、指向其他单词或有多个原型时保留释义', async ({
+  app,
+}) => {
+  const cases = [
+    ['sates', '1:s3/0:sate', 'v. 使心满意足, 使饱享（sit 的过去式和过去分词）'],
+    [
+      'asphyxiated',
+      '0:asphyxiate/1:dp/p:asphyxiated',
+      'v. 渴望的, 有抱负的, 追求名誉或地位的( aspirant的过去式和过去分词 ); 有志向或渴望获得…的人',
+    ],
+    [
+      'asphyxiating',
+      '0:asphyxiate/1:i',
+      'v. 渴望的, 有抱负的, 追求名誉或地位的( aspirant的现在分词 ); 有志向或渴望获得…的人',
+    ],
+    ['hld', '', 'abbr. held (hold的过去式); hold 保持; 同步; 成立'],
+    [
+      'cabbies',
+      '0:cabby/1:s',
+      'n. 出租汽车司机( cabbie的复数形式 ); 出租汽车司机( cabby的复数形式 )',
+    ],
+  ];
+  for (const [word, exchange, translation] of cases) {
+    app.reply(200, { word, translation, exchange, phonetic: '' });
+    await app.lookup(word);
+    await app
+      .panel('.def-text')
+      .toBe(translation.slice(translation.indexOf(' ') + 1));
+    await app.panel('.variant-info').toBeNull();
+    await app.outside();
+  }
+  expect(app.calls).toEqual(cases.map(([word]) => lookupCall(word)));
+});
+
+test('本地原型比较忽略大小写，词形提示保留原始大小写', async ({ app }) => {
+  await app.lookup('Serbs');
+  await app.panel('.variant-info').toBe('Serb 的复数形式');
+  await app.panel('.def-text').toBe('塞尔维亚人');
+  expect(app.calls).toEqual([]);
+});
+
+test('本地词形提示取代冲突或重复的独立说明', async ({ app }) => {
+  await app.lookup('drunk');
+  await app.panel('.variant-info').toBe('drink 的过去分词');
+  await app.panel('.def-row:nth-child(1) .def-text').toBe('喝醉了的');
+  await app.panel('.def-row:nth-child(2) .def-text').toBe('喝, 喝酒');
+  await app.panel('.def-row:nth-child(3) .def-text').toBeNull();
+
+  await app.outside();
+  await app.lookup('beat');
+  await app.panel('.forms-text').toMatch(/过去式 beat.*过去分词 beaten/);
+  await app.panel('.def-row:nth-child(5) .def-text').toBe('[计] 拍; 节拍');
+  await app.panel('.def-row:nth-child(6) .def-text').toBeNull();
+  expect(app.calls).toEqual([]);
+});
+
+test('本地原型的正向词形排除错误说明，即使没有反向索引', async ({ app }) => {
+  await app.lookup('past');
+  await app.panel('.def-row:nth-child(3) .pos-label').toBe('prep.');
+  await app.panel('.def-row:nth-child(4) .def-text').toBeNull();
+  await app.panel('.variant-info').toBeNull();
+  expect(app.calls).toEqual([]);
+});
+
+test('远端释义开头有空格时仍高亮词性', async ({ app }) => {
+  app.reply(200, {
+    word: 'inthrall',
+    translation: ' vt. 奴役（等于inthral） ',
+    exchange: '',
+    phonetic: "in'θrɔ:l",
+  });
+  await app.lookup('inthrall');
+  await app.panel('.pos-label').toBe('vt.');
+  await app.panel('.def-text').toBe('奴役（等于inthral）');
+  expect(app.calls).toEqual([lookupCall('inthrall')]);
 });
 
 test(
