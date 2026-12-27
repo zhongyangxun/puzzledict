@@ -26,6 +26,22 @@ test(
   },
 );
 
+test('查词时直接显示全部主释义', { tag: '@smoke' }, async ({ app }) => {
+  await app.lookup('well');
+  await app.panel('.def-row:nth-child(4) .pos-label').toBe('adv.');
+  await app.panel('.def-row:nth-child(5) .pos-label').toBe('interj.');
+
+  await app.outside();
+  await app.lookup('like');
+  await app.panel('.def-row:nth-child(5) .pos-label').toBe('prep.');
+  await app.panel('.def-row:nth-child(6) .def-text').toBe('可能');
+
+  await app.outside();
+  await app.lookup('off');
+  await app.panel('.def-row:nth-child(7) .def-text').toContain('清屏命令');
+  expect(app.calls).toEqual([]);
+});
+
 test('选中中文为主的文本或纯数字符号，不显示图标', async ({ app }) => {
   for (const sample of ['这个 word 的意思', '2026 · ±≈→']) {
     await app.select(sample);
@@ -135,6 +151,14 @@ test('远端及缓存中的词形说明与面板提示重复时只显示一次',
     await app.panel('.def-text').toBeNull();
     expect(app.calls).toEqual([lookupCall('bicycled')]);
   }
+});
+
+test('本地词形说明省略“的”时，只显示标准词形提示', async ({ app }) => {
+  await app.lookup('bound');
+  await app.panel('.variant-info').toBe('bind 的过去分词/过去式');
+  await app.panel('.def-row:nth-child(5) .def-text').toBe('[计] 装订的');
+  await app.panel('.def-row:nth-child(6) .def-text').toBeNull();
+  expect(app.calls).toEqual([]);
 });
 
 test('远端词形说明与面板提示不同则保留', async ({ app }) => {
