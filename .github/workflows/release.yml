@@ -1,0 +1,52 @@
+name: GitHub Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_run_id:
+        description: Approved build-and-package run ID
+        required: true
+        type: string
+      artifact_id:
+        description: Approved release candidate artifact ID
+        required: true
+        type: string
+      version:
+        description: Approved version without the v prefix
+        required: true
+        type: string
+      sha256:
+        description: Approved ZIP SHA-256
+        required: true
+        type: string
+      publish:
+        description: Publish the approved candidate. Leave off for a dry run.
+        type: boolean
+        default: false
+
+concurrency:
+  group: github-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: ${{ inputs.publish }}
+
+      - name: Verify approved build and publish if requested
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD_RUN_ID: ${{ inputs.build_run_id }}
+          ARTIFACT_ID: ${{ inputs.artifact_id }}
+          VERSION: ${{ inputs.version }}
+          SHA256: ${{ inputs.sha256 }}
+          PUBLISH: ${{ inputs.publish }}
+        run: bash scripts/release/publish.sh

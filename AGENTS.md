@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## Releases
+
+Use the [release skill](.agents/skills/release/SKILL.md) to prepare, verify, or publish a GitHub release.
+
 ## Word root annotations
 
 Before creating, editing, or reviewing annotations, read the [word root annotation specification](docs/word-root-annotation-spec.md) in full. Follow it when breaking words down into roots and affixes, explaining morpheme meanings, or writing `composition` entries. These requirements also apply when generating or merging batches of annotations for `data/word_roots.json`.
