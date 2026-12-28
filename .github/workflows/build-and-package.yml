@@ -3,6 +3,14 @@ name: build and package
 # 触发条件：手动在 Actions 页面点击触发
 on:
   workflow_dispatch:
+    inputs:
+      release_candidate:
+        description: Build a ZIP and release metadata for a release candidate
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -33,7 +41,12 @@ jobs:
         env:
           NODE_ENV: production
           REQUEST_SIGNATURE_SECRET: ${{ secrets.REQUEST_SIGNATURE_SECRET }}
-        run: npm run build
+        run: |
+          if [[ -z "$REQUEST_SIGNATURE_SECRET" ]]; then
+            echo "REQUEST_SIGNATURE_SECRET is not configured" >&2
+            exit 1
+          fi
+          npm run build
 
       - name: Verify secret was injected
         run: |
@@ -54,9 +67,43 @@ jobs:
         run: echo "version=$(node -p "require('./manifest.json').version")" >> "$GITHUB_OUTPUT"
 
       - name: Upload Artifact
+        if: ${{ !inputs.release_candidate }}
         uses: actions/upload-artifact@v6
         with:
           name: puzzledict-v${{ steps.ver.outputs.version }}-${{ github.run_number }}
           path: dist/
           retention-days: 30
           if-no-files-found: error
+
+      - name: Package release candidate
+        if: inputs.release_candidate
+        run: |
+          set -euo pipefail
+          npm run release:check
+          mkdir release-candidate
+          npm run --silent release:notes -- "$VERSION" > release-candidate/release-notes.md
+          python scripts/release/package.py create "$VERSION" release-candidate
+        env:
+          VERSION: ${{ steps.ver.outputs.version }}
+
+      - name: Upload release candidate
+        if: inputs.release_candidate
+        id: candidate
+        uses: actions/upload-artifact@v6
+        with:
+          name: puzzledict-v${{ steps.ver.outputs.version }}-${{ github.run_number }}-attempt-${{ github.run_attempt }}
+          path: release-candidate/
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Summarize release candidate
+        if: inputs.release_candidate
+        env:
+          ARTIFACT_ID: ${{ steps.candidate.outputs.artifact-id }}
+        run: |
+          {
+            printf 'Build run ID: `%s` · Artifact ID: `%s`\n\n' "$GITHUB_RUN_ID" "$ARTIFACT_ID"
+            printf '\x60\x60\x60json\n'
+            cat release-candidate/release.json
+            printf '\x60\x60\x60\n'
+          } >> "$GITHUB_STEP_SUMMARY"
