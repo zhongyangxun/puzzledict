@@ -12,8 +12,6 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 
 const version = '1.1.1';
-const english = '### English\n\n- Improve dictionary lookups';
-const chinese = '### 简体中文\n\n- 改进词典查询';
 
 function runReleaseNotes(t, notes) {
   const root = mkdtempSync(join(tmpdir(), 'puzzledict-release-notes-'));
@@ -42,36 +40,16 @@ function runReleaseNotes(t, notes) {
 }
 
 const invalidNotes = [
-  ['missing English section', chinese, /exactly one "### English"/],
+  ['an empty section', '', /has no release notes/],
   [
-    'missing Chinese section',
-    `${english}\n\n<!--\n### 简体中文\n- 注释中的说明\n-->`,
-    /exactly one "### 简体中文"/,
+    'a section with only headings and comments',
+    '### Added\n\n<!--\n- Pending change\n-->\n\n### Fixed',
+    /has no release notes/,
   ],
   [
-    'duplicate English sections',
-    `${english}\n\n${chinese}\n\n${english}`,
-    /exactly one "### English"/,
-  ],
-  [
-    'duplicate Chinese sections',
-    `${chinese}\n\n${english}\n\n${chinese}`,
-    /exactly one "### 简体中文"/,
-  ],
-  [
-    'extra level-three heading',
-    `${english}\n\n${chinese}\n\n### Changed\n\n- Another change`,
-    /allows only .* as level-three headings/,
-  ],
-  [
-    'English section with only headings and comments',
-    `### English\n\n#### Added\n\n<!-- Pending -->\n\n${chinese}`,
-    /no release notes under "### English"/,
-  ],
-  [
-    'Chinese section with only headings and comments',
-    `${english}\n\n### 简体中文\n\n<!--\n- 注释中的说明\n-->\n\n#### 新增`,
-    /no release notes under "### 简体中文"/,
+    'duplicate dated sections',
+    `### Added\n\n- Improve dictionary lookups\n\n## [${version}] - 2026-12-28\n\n- Another change`,
+    /exactly one dated changelog section/,
   ],
 ];
 
@@ -84,15 +62,13 @@ for (const [name, notes, error] of invalidNotes) {
   });
 }
 
-test('release notes preserve the requested bilingual section', (t) => {
+test('release notes preserve the requested English changelog section', (t) => {
   const notes = [
-    '### English',
-    '#### Added',
+    '### Added',
     '- Improve dictionary lookups  ',
-    '<!--\n## [1.1.1] - 2026-12-28\n### English\n-->',
-    '### 简体中文',
-    '#### 新增',
-    '- 改进词典查询',
+    '<!--\n## [1.1.1] - 2026-12-28\n### Added\n-->',
+    '### Fixed',
+    '- Preserve dictionary headword capitalization',
   ].join('\n\n');
   const result = runReleaseNotes(t, notes);
   assert.equal(result.status, 0, result.stderr);
