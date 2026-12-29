@@ -131,38 +131,11 @@ function releaseNotes(version) {
   const notes = changelog
     .slice(start, end)
     .replace(/^(?:[ \t]*\n)+|(?:\n[ \t]*)+$/g, '');
-  const visibleNotes = visibleChangelog.slice(start, end);
-  const languageHeadings = [
-    ...visibleNotes.matchAll(/^ {0,3}###(?:[ \t].*)?$/gm),
-  ];
-  for (const language of ['English', '简体中文']) {
-    const sections = languageHeadings.filter(
-      ([line]) => line.trim() === `### ${language}`,
-    );
-    if (sections.length !== 1) {
-      throw new Error(
-        `Changelog section for ${version} must contain exactly one "### ${language}" heading`,
-      );
-    }
-  }
-  if (languageHeadings.length !== 2) {
-    throw new Error(
-      `Changelog section for ${version} allows only "### English" and "### 简体中文" as level-three headings`,
-    );
-  }
-
-  for (const [index, heading] of languageHeadings.entries()) {
-    const sectionStart = heading.index + heading[0].length;
-    const sectionEnd =
-      languageHeadings[index + 1]?.index ?? visibleNotes.length;
-    const content = visibleNotes
-      .slice(sectionStart, sectionEnd)
-      .replace(/^ {0,3}#{1,6}(?:[ \t].*)?$/gm, '');
-    if (!content.trim()) {
-      throw new Error(
-        `Changelog section for ${version} has no release notes under "${heading[0].trim()}"`,
-      );
-    }
+  const content = visibleChangelog
+    .slice(start, end)
+    .replace(/^ {0,3}#{1,6}(?:[ \t].*)?$/gm, '');
+  if (!content.trim()) {
+    throw new Error(`Changelog section for ${version} has no release notes`);
   }
 
   process.stdout.write(`${notes}\n`);

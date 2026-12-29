@@ -9,6 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- Move items here into a new version section when cutting a release. -->
 
+## [1.2.0] - 2026-12-29
+
+### Changed
+
+- Show more primary definitions in the lookup panel.
+- Add word-root breakdowns for 100 more common words, bringing the total to 5,854 annotated words.
+
+### Fixed
+
+- Correct variant information and definitions for some word forms.
+- Preserve dictionary headword capitalization in online lookup results.
+
 ## [1.1.0] - 2026-12-07
 
 ### Added
@@ -112,7 +124,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Show word roots and affixes
 - Pronunciation
 
-[Unreleased]: https://github.com/zhongyangxun/puzzledict/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/zhongyangxun/puzzledict/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/zhongyangxun/puzzledict/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/zhongyangxun/puzzledict/compare/v1.0.9...v1.1.0
 [1.0.9]: https://github.com/zhongyangxun/puzzledict/compare/v1.0.8...v1.0.9
 [1.0.8]: https://github.com/zhongyangxun/puzzledict/compare/v1.0.7...v1.0.8
