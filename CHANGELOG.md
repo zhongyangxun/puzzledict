@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Correct variant information and definitions for some word forms.
 - Preserve dictionary headword capitalization in online lookup results.
+- Fix the popup showing an outdated version number.
 
 ## [1.1.0] - 2026-12-07
 
